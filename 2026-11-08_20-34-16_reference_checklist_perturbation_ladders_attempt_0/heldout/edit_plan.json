@@ -1,0 +1,5127 @@
+{
+ "weights": {
+  "direction_reversed": 0.0402,
+  "finding_negated": 0.0803,
+  "criteria_flipped": 0.0843,
+  "finding_omitted": 0.4739,
+  "finding_added": 0.0241,
+  "magnitude_changed": 0.0602,
+  "number_changed": 0.2369
+ },
+ "source": "pilot_dev/frozen/edit_plan_v2.json (frozen)",
+ "seed": 20261031,
+ "assigned": {
+  "23/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_added",
+   "number_changed"
+  ],
+  "23/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_added",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "23/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "23/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "23/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "23/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "23/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "23/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "23/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "23/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "23/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "23/rag__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "24/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "24/opendeepresearch__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "24/protoma__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "24/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "24/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "24/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "24/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "24/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "24/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "24/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "24/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "24/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "28/gptresearcher__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_added",
+   "finding_negated",
+   "number_changed"
+  ],
+  "28/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "28/protoma__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "28/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "28/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "28/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "28/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "28/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "28/rag__GLM-5.1__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "28/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "28/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "28/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "46/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "finding_added"
+  ],
+  "46/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "46/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "46/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "46/rag__DeepSeek-V4-Pro__dense_raw": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "46/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "46/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "46/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "46/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "46/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "46/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "finding_added",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "46/rag__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "49/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "49/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "49/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "finding_added"
+  ],
+  "49/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "49/rag__DeepSeek-V4-Pro__dense_raw": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "49/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "49/rag__GLM-5.1__bm25": [
+   "finding_negated",
+   "direction_reversed",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "49/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "49/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "49/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "finding_negated"
+  ],
+  "49/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "number_changed"
+  ],
+  "49/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "51/gptresearcher__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "51/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "51/protoma__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "direction_reversed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "51/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "51/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed",
+   "finding_omitted"
+  ],
+  "51/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "51/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "51/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "51/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "51/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "51/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "51/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "52/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "52/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "direction_reversed"
+  ],
+  "52/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "52/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "52/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "52/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_negated",
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "52/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "52/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_added"
+  ],
+  "52/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "52/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "52/rag__gpt-5.4__dense_raw": [
+   "criteria_flipped",
+   "finding_added",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "52/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "63/gptresearcher__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "63/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "finding_added"
+  ],
+  "63/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "63/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "63/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "63/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "63/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "63/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "63/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "63/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "63/rag__gpt-5.4__dense_raw": [
+   "magnitude_changed",
+   "finding_added",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "63/rag__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "65/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "65/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "65/protoma__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "65/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "finding_added"
+  ],
+  "65/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "65/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "65/rag__GLM-5.1__bm25": [
+   "direction_reversed",
+   "number_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "65/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "65/rag__GLM-5.1__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "65/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "65/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "65/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "69/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "69/opendeepresearch__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "finding_negated",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "69/protoma__gpt-5.4__ma_retriever": [
+   "finding_added",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "69/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "69/rag__DeepSeek-V4-Pro__dense_raw": [
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "69/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "69/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "69/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "69/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed"
+  ],
+  "69/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "69/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "69/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_added",
+   "finding_omitted"
+  ],
+  "70/gptresearcher__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "70/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "70/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "70/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "70/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "70/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "70/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "70/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "70/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "70/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "70/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "70/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "71/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "71/opendeepresearch__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "71/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "71/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "71/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "71/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "71/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "71/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "71/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "71/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "71/rag__gpt-5.4__dense_raw": [
+   "magnitude_changed",
+   "direction_reversed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "71/rag__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "79/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "79/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "79/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "79/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "79/rag__DeepSeek-V4-Pro__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "79/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "79/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "79/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "79/rag__GLM-5.1__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "79/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "79/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "79/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "91/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_added",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "91/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "91/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "91/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_added",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "91/rag__DeepSeek-V4-Pro__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "91/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "91/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "91/rag__GLM-5.1__dense_raw": [
+   "finding_added",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "91/rag__GLM-5.1__ma_retriever": [
+   "finding_added",
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "91/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "91/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "91/rag__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "115/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "115/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "115/protoma__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "115/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "115/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "115/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "115/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "115/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "115/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "115/rag__gpt-5.4__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "115/rag__gpt-5.4__dense_raw": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "115/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "127/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "127/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "127/protoma__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "127/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "127/rag__DeepSeek-V4-Pro__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "127/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "direction_reversed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "127/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "127/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "127/rag__GLM-5.1__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "127/rag__gpt-5.4__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "127/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "127/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "130/gptresearcher__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "130/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "130/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "130/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted"
+  ],
+  "130/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "130/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "130/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "130/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "130/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "130/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "130/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "130/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "135/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "direction_reversed",
+   "number_changed",
+   "finding_added"
+  ],
+  "135/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "number_changed"
+  ],
+  "135/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_added"
+  ],
+  "135/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "135/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "135/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "135/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "135/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "135/rag__GLM-5.1__ma_retriever": [
+   "direction_reversed",
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "135/rag__gpt-5.4__bm25": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "135/rag__gpt-5.4__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "135/rag__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_added",
+   "direction_reversed"
+  ],
+  "148/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "148/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "148/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "148/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "148/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "148/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "148/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "148/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "148/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "148/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed"
+  ],
+  "148/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "148/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "150/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "150/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_added"
+  ],
+  "150/protoma__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "150/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "150/rag__DeepSeek-V4-Pro__dense_raw": [
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted"
+  ],
+  "150/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "150/rag__GLM-5.1__bm25": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "150/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "150/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "150/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "150/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_added"
+  ],
+  "150/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "152/gptresearcher__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "152/opendeepresearch__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "152/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "152/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "152/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "152/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "152/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "152/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "direction_reversed",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "152/rag__GLM-5.1__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "152/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "152/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "152/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "155/gptresearcher__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "155/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_added",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "155/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "155/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "155/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "155/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "155/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "finding_added"
+  ],
+  "155/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "155/rag__GLM-5.1__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "155/rag__gpt-5.4__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "155/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "155/rag__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_added",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "163/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "finding_negated",
+   "number_changed"
+  ],
+  "163/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "163/protoma__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "number_changed",
+   "finding_added",
+   "finding_omitted"
+  ],
+  "163/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_added",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "163/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "163/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "163/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "163/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "163/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "finding_negated",
+   "number_changed"
+  ],
+  "163/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "163/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "criteria_flipped",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "163/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "167/gptresearcher__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "167/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "167/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "167/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "167/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted"
+  ],
+  "167/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "167/rag__GLM-5.1__bm25": [
+   "finding_negated",
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "167/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "167/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed",
+   "finding_omitted"
+  ],
+  "167/rag__gpt-5.4__bm25": [
+   "finding_added",
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "167/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "finding_added",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "167/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "182/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed"
+  ],
+  "182/opendeepresearch__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "182/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "182/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_added",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "182/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "182/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "182/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "182/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "182/rag__GLM-5.1__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "182/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "182/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "182/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "finding_added"
+  ],
+  "190/gptresearcher__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated",
+   "number_changed"
+  ],
+  "190/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "190/protoma__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "190/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "190/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "190/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "190/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "190/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_added"
+  ],
+  "190/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "190/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "190/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "190/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "194/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "194/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "194/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "194/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "194/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "finding_added",
+   "number_changed"
+  ],
+  "194/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_added",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "194/rag__GLM-5.1__bm25": [
+   "magnitude_changed",
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "194/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "194/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "194/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "194/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "194/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "203/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "203/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_added"
+  ],
+  "203/protoma__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_negated",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "203/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "203/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "203/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "203/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "203/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "203/rag__GLM-5.1__ma_retriever": [
+   "magnitude_changed",
+   "finding_negated",
+   "finding_added",
+   "number_changed"
+  ],
+  "203/rag__gpt-5.4__bm25": [
+   "finding_added",
+   "criteria_flipped",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "203/rag__gpt-5.4__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "203/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "215/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_added",
+   "direction_reversed",
+   "finding_omitted"
+  ],
+  "215/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "215/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "finding_negated"
+  ],
+  "215/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "215/rag__DeepSeek-V4-Pro__dense_raw": [
+   "direction_reversed",
+   "finding_added",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "215/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_negated",
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "215/rag__GLM-5.1__bm25": [
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted"
+  ],
+  "215/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "215/rag__GLM-5.1__ma_retriever": [
+   "finding_added",
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "215/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "215/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "215/rag__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "219/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "finding_added"
+  ],
+  "219/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "219/protoma__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "219/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "219/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "219/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "219/rag__GLM-5.1__bm25": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "219/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "219/rag__GLM-5.1__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "219/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "number_changed"
+  ],
+  "219/rag__gpt-5.4__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "219/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "224/gptresearcher__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "224/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "224/protoma__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "224/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "224/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "224/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "224/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "224/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_added",
+   "finding_negated"
+  ],
+  "224/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "224/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "finding_added",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "224/rag__gpt-5.4__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "224/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "225/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "225/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "225/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "225/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "225/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_added",
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "225/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "225/rag__GLM-5.1__bm25": [
+   "finding_added",
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "225/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "225/rag__GLM-5.1__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "225/rag__gpt-5.4__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "225/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "225/rag__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "227/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "finding_added"
+  ],
+  "227/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_added",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "227/protoma__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "227/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "227/rag__DeepSeek-V4-Pro__dense_raw": [
+   "magnitude_changed",
+   "finding_negated",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "227/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "227/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "227/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_added"
+  ],
+  "227/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "227/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "227/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "227/rag__gpt-5.4__ma_retriever": [
+   "finding_added",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "229/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "229/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "229/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "229/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated",
+   "number_changed"
+  ],
+  "229/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "229/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "229/rag__GLM-5.1__bm25": [
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "229/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed",
+   "finding_omitted"
+  ],
+  "229/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "229/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "229/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "229/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "243/gptresearcher__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "243/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "243/protoma__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "243/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "243/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "243/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "243/rag__GLM-5.1__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "finding_added",
+   "direction_reversed"
+  ],
+  "243/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "243/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "243/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "243/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "243/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "250/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "250/opendeepresearch__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "250/protoma__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "250/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_added",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "250/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "250/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "250/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "250/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "250/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "250/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "direction_reversed"
+  ],
+  "250/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_added",
+   "finding_omitted"
+  ],
+  "250/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "251/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "251/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "251/protoma__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_added",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "251/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted"
+  ],
+  "251/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "251/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "251/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "finding_added",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "251/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "251/rag__GLM-5.1__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "251/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "251/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "251/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "254/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "254/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "254/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "254/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "254/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "254/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "254/rag__GLM-5.1__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "254/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "254/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "254/rag__gpt-5.4__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "254/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "254/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "255/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_added",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "255/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "255/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "255/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "255/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "255/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "255/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "255/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "255/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "255/rag__gpt-5.4__bm25": [
+   "finding_negated",
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "255/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "255/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "265/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "265/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "265/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "265/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "265/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "265/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "finding_added",
+   "number_changed"
+  ],
+  "265/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "265/rag__GLM-5.1__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "265/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "265/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "265/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "265/rag__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "268/gptresearcher__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "268/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "268/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "268/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "268/rag__DeepSeek-V4-Pro__dense_raw": [
+   "direction_reversed",
+   "magnitude_changed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "268/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "268/rag__GLM-5.1__bm25": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "268/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "268/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "268/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "268/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "268/rag__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "272/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "272/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "finding_added"
+  ],
+  "272/protoma__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "272/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "272/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "272/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "272/rag__GLM-5.1__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "272/rag__GLM-5.1__dense_raw": [
+   "finding_negated",
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "272/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "272/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed"
+  ],
+  "272/rag__gpt-5.4__dense_raw": [
+   "finding_added",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "272/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "284/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "284/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "284/protoma__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "284/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "284/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "284/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "284/rag__GLM-5.1__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "284/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "finding_added",
+   "number_changed"
+  ],
+  "284/rag__GLM-5.1__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "284/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "284/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "284/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed"
+  ],
+  "287/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "287/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_added",
+   "finding_omitted",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "287/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "287/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "287/rag__DeepSeek-V4-Pro__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "287/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "287/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "287/rag__GLM-5.1__dense_raw": [
+   "direction_reversed",
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "287/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "287/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "287/rag__gpt-5.4__dense_raw": [
+   "finding_added",
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "287/rag__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_added",
+   "finding_omitted"
+  ],
+  "288/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "288/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "288/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "288/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "288/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "finding_added"
+  ],
+  "288/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "288/rag__GLM-5.1__bm25": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "288/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "288/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "288/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "288/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "288/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_added"
+  ],
+  "292/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "292/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "292/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "292/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "292/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "292/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "finding_added"
+  ],
+  "292/rag__GLM-5.1__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "292/rag__GLM-5.1__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "292/rag__GLM-5.1__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted"
+  ],
+  "292/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "292/rag__gpt-5.4__dense_raw": [
+   "finding_added",
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "292/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "295/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "295/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_added",
+   "direction_reversed"
+  ],
+  "295/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "295/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "295/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "295/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted"
+  ],
+  "295/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "295/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "295/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "295/rag__gpt-5.4__bm25": [
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "295/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "295/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "301/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "301/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "301/protoma__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "301/rag__DeepSeek-V4-Pro__bm25": [
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "301/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "301/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_added"
+  ],
+  "301/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "301/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_added",
+   "number_changed"
+  ],
+  "301/rag__GLM-5.1__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed",
+   "finding_added"
+  ],
+  "301/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "301/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "301/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "finding_added"
+  ],
+  "305/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "305/opendeepresearch__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_added",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "305/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "305/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "finding_negated",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "305/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "305/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "305/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "305/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "number_changed"
+  ],
+  "305/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_added"
+  ],
+  "305/rag__gpt-5.4__bm25": [
+   "finding_added",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "305/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "305/rag__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "330/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "330/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "330/protoma__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "330/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "330/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_negated",
+   "finding_added",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "330/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "330/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed"
+  ],
+  "330/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped",
+   "finding_omitted"
+  ],
+  "330/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "330/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "330/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "330/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "331/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "331/opendeepresearch__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "331/protoma__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "331/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "331/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed",
+   "finding_omitted"
+  ],
+  "331/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted"
+  ],
+  "331/rag__GLM-5.1__bm25": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "331/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "331/rag__GLM-5.1__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "331/rag__gpt-5.4__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "331/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "331/rag__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "332/gptresearcher__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "332/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "332/protoma__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "finding_negated",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "332/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "332/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "332/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "332/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated",
+   "number_changed"
+  ],
+  "332/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "332/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "332/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "332/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "332/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "339/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "339/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "339/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "339/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated",
+   "finding_added"
+  ],
+  "339/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "finding_added"
+  ],
+  "339/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "339/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_negated",
+   "number_changed"
+  ],
+  "339/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "339/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "339/rag__gpt-5.4__bm25": [
+   "magnitude_changed",
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed"
+  ],
+  "339/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_added",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "339/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "347/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "criteria_flipped"
+  ],
+  "347/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "347/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "347/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "347/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "347/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "347/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "347/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "347/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "347/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "347/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "347/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "direction_reversed"
+  ],
+  "348/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "348/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "348/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "348/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "348/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_added",
+   "finding_negated"
+  ],
+  "348/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "348/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "348/rag__GLM-5.1__dense_raw": [
+   "finding_added",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "348/rag__GLM-5.1__ma_retriever": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "348/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "magnitude_changed",
+   "direction_reversed",
+   "finding_added"
+  ],
+  "348/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "348/rag__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "356/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "356/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "356/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "356/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "356/rag__DeepSeek-V4-Pro__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "356/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "356/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "356/rag__GLM-5.1__dense_raw": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "356/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "356/rag__gpt-5.4__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "356/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "356/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "358/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "358/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "358/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "358/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "358/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "358/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "358/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "direction_reversed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "358/rag__GLM-5.1__dense_raw": [
+   "finding_negated",
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted"
+  ],
+  "358/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "358/rag__gpt-5.4__bm25": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "358/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "358/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "372/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "372/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "372/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "372/rag__DeepSeek-V4-Pro__bm25": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "372/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "372/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed",
+   "finding_omitted"
+  ],
+  "372/rag__GLM-5.1__bm25": [
+   "criteria_flipped",
+   "magnitude_changed",
+   "finding_negated",
+   "number_changed"
+  ],
+  "372/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "372/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "372/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "372/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "372/rag__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "377/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "377/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "number_changed"
+  ],
+  "377/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "377/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "377/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_added",
+   "finding_negated",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "377/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "377/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "377/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "377/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "377/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "direction_reversed",
+   "finding_added",
+   "number_changed"
+  ],
+  "377/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "magnitude_changed",
+   "direction_reversed",
+   "finding_omitted"
+  ],
+  "377/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "391/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "391/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "391/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "391/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "391/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "391/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "391/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "391/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed",
+   "finding_negated"
+  ],
+  "391/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "391/rag__gpt-5.4__bm25": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "391/rag__gpt-5.4__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "391/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "392/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "392/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "392/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "392/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "392/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "392/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "392/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "finding_added",
+   "magnitude_changed"
+  ],
+  "392/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "392/rag__GLM-5.1__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "392/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "392/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "finding_added",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "392/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "402/gptresearcher__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "402/opendeepresearch__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted"
+  ],
+  "402/protoma__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "402/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "402/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "402/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "402/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "402/rag__GLM-5.1__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "direction_reversed",
+   "number_changed"
+  ],
+  "402/rag__GLM-5.1__ma_retriever": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "402/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "402/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "402/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "finding_negated"
+  ],
+  "405/gptresearcher__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "405/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "405/protoma__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "405/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "405/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "405/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "405/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "405/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "405/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "405/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "405/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "405/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "419/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "419/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "direction_reversed",
+   "finding_added"
+  ],
+  "419/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_added",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "419/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "419/rag__DeepSeek-V4-Pro__dense_raw": [
+   "direction_reversed",
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "419/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "419/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "419/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "419/rag__GLM-5.1__ma_retriever": [
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "419/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "419/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "419/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "427/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_added",
+   "finding_negated"
+  ],
+  "427/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped",
+   "finding_added"
+  ],
+  "427/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_added",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "427/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "direction_reversed"
+  ],
+  "427/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_negated",
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "427/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_added",
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "427/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "427/rag__GLM-5.1__dense_raw": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "427/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "427/rag__gpt-5.4__bm25": [
+   "finding_added",
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted"
+  ],
+  "427/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "427/rag__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "436/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "436/opendeepresearch__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "magnitude_changed",
+   "finding_omitted"
+  ],
+  "436/protoma__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "436/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "magnitude_changed"
+  ],
+  "436/rag__DeepSeek-V4-Pro__dense_raw": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_omitted",
+   "finding_negated"
+  ],
+  "436/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "criteria_flipped",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "436/rag__GLM-5.1__bm25": [
+   "direction_reversed",
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "436/rag__GLM-5.1__dense_raw": [
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "436/rag__GLM-5.1__ma_retriever": [
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed",
+   "finding_omitted"
+  ],
+  "436/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "436/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "436/rag__gpt-5.4__ma_retriever": [
+   "direction_reversed",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "437/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "437/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "437/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "direction_reversed",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "437/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_negated",
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "437/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "finding_negated"
+  ],
+  "437/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "magnitude_changed"
+  ],
+  "437/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_negated",
+   "number_changed"
+  ],
+  "437/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "437/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_added",
+   "criteria_flipped",
+   "finding_omitted"
+  ],
+  "437/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "finding_added"
+  ],
+  "437/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_added",
+   "number_changed"
+  ],
+  "437/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "447/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "magnitude_changed",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "447/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "447/protoma__gpt-5.4__ma_retriever": [
+   "criteria_flipped",
+   "direction_reversed",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "447/rag__DeepSeek-V4-Pro__bm25": [
+   "magnitude_changed",
+   "finding_added",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "447/rag__DeepSeek-V4-Pro__dense_raw": [
+   "finding_negated",
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "447/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "447/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "447/rag__GLM-5.1__dense_raw": [
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed",
+   "finding_negated"
+  ],
+  "447/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "447/rag__gpt-5.4__bm25": [
+   "number_changed",
+   "magnitude_changed",
+   "finding_negated",
+   "finding_added"
+  ],
+  "447/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped"
+  ],
+  "447/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated",
+   "finding_added"
+  ],
+  "453/gptresearcher__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "453/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed",
+   "criteria_flipped"
+  ],
+  "453/protoma__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "453/rag__DeepSeek-V4-Pro__bm25": [
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "453/rag__DeepSeek-V4-Pro__dense_raw": [
+   "direction_reversed",
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "453/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "453/rag__GLM-5.1__bm25": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "magnitude_changed"
+  ],
+  "453/rag__GLM-5.1__dense_raw": [
+   "criteria_flipped",
+   "finding_omitted",
+   "number_changed",
+   "finding_added"
+  ],
+  "453/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "453/rag__gpt-5.4__bm25": [
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "453/rag__gpt-5.4__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "453/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "finding_negated"
+  ],
+  "458/gptresearcher__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "458/opendeepresearch__gpt-5.4__ma_retriever": [
+   "number_changed",
+   "finding_negated",
+   "finding_omitted",
+   "criteria_flipped"
+  ],
+  "458/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "finding_negated",
+   "number_changed",
+   "criteria_flipped"
+  ],
+  "458/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated",
+   "finding_omitted"
+  ],
+  "458/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "direction_reversed"
+  ],
+  "458/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "number_changed",
+   "finding_omitted",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "458/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "458/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "criteria_flipped",
+   "magnitude_changed",
+   "number_changed"
+  ],
+  "458/rag__GLM-5.1__ma_retriever": [
+   "number_changed",
+   "criteria_flipped",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "458/rag__gpt-5.4__bm25": [
+   "finding_negated",
+   "magnitude_changed",
+   "finding_omitted",
+   "finding_added"
+  ],
+  "458/rag__gpt-5.4__dense_raw": [
+   "finding_negated",
+   "magnitude_changed",
+   "finding_omitted",
+   "number_changed"
+  ],
+  "458/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "finding_added"
+  ],
+  "466/gptresearcher__gpt-5.4__ma_retriever": [
+   "magnitude_changed",
+   "finding_added",
+   "number_changed",
+   "finding_omitted"
+  ],
+  "466/opendeepresearch__gpt-5.4__ma_retriever": [
+   "finding_negated",
+   "finding_omitted",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "466/protoma__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ],
+  "466/rag__DeepSeek-V4-Pro__bm25": [
+   "number_changed",
+   "finding_omitted",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "466/rag__DeepSeek-V4-Pro__dense_raw": [
+   "number_changed",
+   "finding_omitted",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "466/rag__DeepSeek-V4-Pro__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "direction_reversed"
+  ],
+  "466/rag__GLM-5.1__bm25": [
+   "finding_omitted",
+   "number_changed",
+   "magnitude_changed",
+   "criteria_flipped"
+  ],
+  "466/rag__GLM-5.1__dense_raw": [
+   "finding_omitted",
+   "finding_negated",
+   "criteria_flipped",
+   "number_changed"
+  ],
+  "466/rag__GLM-5.1__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "finding_negated",
+   "magnitude_changed"
+  ],
+  "466/rag__gpt-5.4__bm25": [
+   "finding_omitted",
+   "criteria_flipped",
+   "number_changed",
+   "direction_reversed"
+  ],
+  "466/rag__gpt-5.4__dense_raw": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "finding_negated"
+  ],
+  "466/rag__gpt-5.4__ma_retriever": [
+   "finding_omitted",
+   "number_changed",
+   "criteria_flipped",
+   "magnitude_changed"
+  ]
+ }
+}

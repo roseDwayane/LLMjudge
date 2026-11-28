@@ -1,0 +1,2276 @@
+{
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "prompt_version": "numeric_items_v1",
+  "parts": [
+   "heldout/numeric_parts/part_0.json",
+   "heldout/numeric_parts/part_1.json",
+   "heldout/numeric_parts/part_2.json"
+  ]
+ },
+ "items": {
+  "23": [
+   {
+    "item": "N1",
+    "quantity": "fat mass, ES",
+    "value": "ES=-0.20, 95%CI: -0.28 to -0.13, p<0.001",
+    "source": "TRE with exercise significantly reduced fat mass (ES=-0.20, 95%CI: -0.28 to -0.13, p<0.001)"
+   },
+   {
+    "item": "N2",
+    "quantity": "body fat percentage, ES",
+    "value": "ES=-0.23, 95%CI: -0.35 to -0.11, p<0.001",
+    "source": "body fat percentage (ES=-0.23, 95%CI: -0.35 to -0.11, p<0.001)"
+   },
+   {
+    "item": "N3",
+    "quantity": "fat-free mass, p value",
+    "value": "p=0.07",
+    "source": "while preserving fat-free mass (p=0.07)"
+   },
+   {
+    "item": "N4",
+    "quantity": "fat mass reduction, kg",
+    "value": "~1.3 kg",
+    "source": "small but significant reductions in FM (~1.3 kg) and BF% (~1.3%)"
+   },
+   {
+    "item": "N5",
+    "quantity": "body fat percentage reduction",
+    "value": "~1.3%",
+    "source": "small but significant reductions in FM (~1.3 kg) and BF% (~1.3%)"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of included studies",
+    "value": "15 studies",
+    "source": "based on 15 studies (n=338)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of participants",
+    "value": "n=338",
+    "source": "based on 15 studies (n=338)"
+   }
+  ],
+  "46": [
+   {
+    "item": "N1",
+    "quantity": "studies conducted in the United States",
+    "value": "12 of 17 studies",
+    "source": "Geographic limitation: 12 of 17 studies conducted in the United States"
+   },
+   {
+    "item": "N2",
+    "quantity": "studies including transgender parents",
+    "value": "2",
+    "source": "only 2 included transgender parents and 1 included bisexual parents"
+   },
+   {
+    "item": "N3",
+    "quantity": "studies including bisexual parents",
+    "value": "1",
+    "source": "only 2 included transgender parents and 1 included bisexual parents"
+   },
+   {
+    "item": "N4",
+    "quantity": "longitudinal studies",
+    "value": "only 1 longitudinal study",
+    "source": "mostly cross-sectional designs (only 1 longitudinal study)"
+   },
+   {
+    "item": "N5",
+    "quantity": "quasi-experimental studies",
+    "value": "Only 1 study",
+    "source": "Only 1 study used quasi-experimental methods"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of included studies",
+    "value": "17",
+    "source": "all 17 reviewed studies had serious or critical risk of bias"
+   }
+  ],
+  "52": [
+   {
+    "item": "N1",
+    "quantity": "number of included studies",
+    "value": "8 studies",
+    "source": "This systematic review of 8 studies on hard-flaccid syndrome (HFS)"
+   }
+  ],
+  "69": [
+   {
+    "item": "N1",
+    "quantity": "weight loss effect vs waitlist or standard care",
+    "value": "p=0.001; 95% CI -0.69 to -0.17",
+    "source": "small-to-moderate effect on weight loss compared to waitlist or standard care (p=0.001; 95% CI -0.69 to -0.17) based on 4 studies"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of studies in meta-analysis",
+    "value": "4 studies",
+    "source": "(p=0.001; 95% CI -0.69 to -0.17) based on 4 studies"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of studies in systematic review",
+    "value": "15 studies",
+    "source": "20 papers reporting on 15 studies were included in the systematic review overall"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included papers",
+    "value": "20 papers",
+    "source": "20 papers reporting on 15 studies were included in the systematic review overall"
+   }
+  ],
+  "79": [
+   {
+    "item": "N1",
+    "quantity": "women engaged in research activities",
+    "value": "68.9%, n=91/132",
+    "source": "women were most engaged in research (68.9%, n=91/132)"
+   },
+   {
+    "item": "N2",
+    "quantity": "women engaged in intervention activities",
+    "value": "40.8%, n=49/120",
+    "source": "intervention activities (40.8%, n=49/120)"
+   },
+   {
+    "item": "N3",
+    "quantity": "interventions classified gender unequal",
+    "value": "36.7%",
+    "source": "all interventions classified as gender unequal (36.7%) or gender unaware (63.3%)"
+   },
+   {
+    "item": "N4",
+    "quantity": "interventions classified gender unaware",
+    "value": "63.3%",
+    "source": "all interventions classified as gender unequal (36.7%) or gender unaware (63.3%)"
+   },
+   {
+    "item": "N5",
+    "quantity": "time burden reporting, research activities",
+    "value": "1%",
+    "source": "Time burden reporting was extremely rare: only 1% for research activities and 2.5% for intervention activities"
+   },
+   {
+    "item": "N6",
+    "quantity": "time burden reporting, intervention activities",
+    "value": "2.5%",
+    "source": "only 1% for research activities and 2.5% for intervention activities"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included studies",
+    "value": "133 WASH studies",
+    "source": "Re-review of 133 WASH studies"
+   }
+  ],
+  "127": [
+   {
+    "item": "N1",
+    "quantity": "overall response rate, phase I",
+    "value": "95% CI 8-17%",
+    "source": "substantial ORR (phase I: 95% CI 8-17%; phase II: 95% CI 18-28%)"
+   },
+   {
+    "item": "N2",
+    "quantity": "overall response rate, phase II",
+    "value": "95% CI 18-28%",
+    "source": "substantial ORR (phase I: 95% CI 8-17%; phase II: 95% CI 18-28%)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included studies",
+    "value": "88 studies",
+    "source": "based on 88 studies (61 phase I, 37 phase II) involving 4,479 patients"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of phase I studies",
+    "value": "61 phase I",
+    "source": "based on 88 studies (61 phase I, 37 phase II)"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of phase II studies",
+    "value": "37 phase II",
+    "source": "based on 88 studies (61 phase I, 37 phase II)"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of patients",
+    "value": "4,479 patients",
+    "source": "involving 4,479 patients"
+   }
+  ],
+  "148": [
+   {
+    "item": "N1",
+    "quantity": "renal cell cancer risk, cohort studies, RR",
+    "value": "RR=0.71 (95% CI: 0.63-0.78)",
+    "source": "with cohort studies showing RR=0.71 (95% CI: 0.63-0.78)"
+   },
+   {
+    "item": "N2",
+    "quantity": "renal cell cancer risk, case-control studies, RR",
+    "value": "RR=0.76 (95% CI: 0.68-0.85)",
+    "source": "case-control studies showing RR=0.76 (95% CI: 0.68-0.85)"
+   },
+   {
+    "item": "N3",
+    "quantity": "difference by study design, p value",
+    "value": "P=0.02",
+    "source": "with significant difference by study design (P=0.02)"
+   },
+   {
+    "item": "N4",
+    "quantity": "protective ethanol intake level",
+    "value": "≤15g/day",
+    "source": "Spline analysis showed ≤15g/day of ethanol intake decreased renal cell cancer risk"
+   }
+  ],
+  "155": [
+   {
+    "item": "N1",
+    "quantity": "breast cancer death, HR",
+    "value": "HR=0.81, 95%CI: 0.75-0.87",
+    "source": "reduced breast cancer death (HR=0.81, 95%CI: 0.75-0.87, 21 studies)"
+   },
+   {
+    "item": "N2",
+    "quantity": "breast cancer recurrence, HR",
+    "value": "HR=0.81, 95%CI: 0.74-0.89",
+    "source": "breast cancer recurrence (HR=0.81, 95%CI: 0.74-0.89, 20 studies)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of studies, breast cancer death",
+    "value": "21 studies",
+    "source": "(HR=0.81, 95%CI: 0.75-0.87, 21 studies)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of studies, breast cancer recurrence",
+    "value": "20 studies",
+    "source": "(HR=0.81, 95%CI: 0.74-0.89, 20 studies)"
+   }
+  ],
+  "182": [],
+  "203": [
+   {
+    "item": "N1",
+    "quantity": "TPD in glaucoma vs healthy, p value",
+    "value": "p<0.001",
+    "source": "TPD is significantly higher in glaucoma patients compared with healthy subjects (p<0.001)"
+   },
+   {
+    "item": "N2",
+    "quantity": "TPD ratio in NTG vs controls",
+    "value": "nearly 2 times higher",
+    "source": "with TPD nearly 2 times higher in NTG and nearly 5 times higher in HTG patients"
+   },
+   {
+    "item": "N3",
+    "quantity": "TPD ratio in HTG vs controls",
+    "value": "nearly 5 times higher",
+    "source": "with TPD nearly 2 times higher in NTG and nearly 5 times higher in HTG patients"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included studies",
+    "value": "5 studies",
+    "source": "based on 5 studies (n=396)"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of participants",
+    "value": "n=396",
+    "source": "based on 5 studies (n=396)"
+   }
+  ],
+  "224": [
+   {
+    "item": "N1",
+    "quantity": "systolic blood pressure, MD",
+    "value": "MD=-4.52 mmHg, 95%CI: -8.35 to -0.69, p=0.02",
+    "source": "systolic blood pressure (MD=-4.52 mmHg, 95%CI: -8.35 to -0.69, p=0.02)"
+   },
+   {
+    "item": "N2",
+    "quantity": "diastolic blood pressure, MD",
+    "value": "MD=-5.19 mmHg, 95%CI: -8.07 to -2.32, p=0.0004",
+    "source": "diastolic blood pressure (MD=-5.19 mmHg, 95%CI: -8.07 to -2.32, p=0.0004)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of biofeedback modalities",
+    "value": "Six",
+    "source": "Six different biofeedback modalities were used across studies"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included studies",
+    "value": "20 studies",
+    "source": "in hypertensive patients based on 20 studies"
+   }
+  ],
+  "229": [
+   {
+    "item": "N1",
+    "quantity": "office systolic BP change at 6 months",
+    "value": "-19.8 mmHg, p<0.00001",
+    "source": "significantly reduced systolic BP at 6 months (-19.8 mmHg, p<0.00001)"
+   },
+   {
+    "item": "N2",
+    "quantity": "office systolic BP change at 12 months",
+    "value": "-21.2 mmHg, p<0.00001",
+    "source": "and 12 months (-21.2 mmHg, p<0.00001)"
+   },
+   {
+    "item": "N3",
+    "quantity": "office diastolic BP change at 6 months",
+    "value": "-15.2 mmHg, p<0.00001",
+    "source": "at 6 months (-19.8/-15.2 mmHg, both p<0.00001)"
+   },
+   {
+    "item": "N4",
+    "quantity": "office diastolic BP change at 12 months",
+    "value": "-9.86 mmHg, p<0.0005",
+    "source": "12 months (-21.2/-9.86 mmHg, p<0.00001/p<0.0005)"
+   },
+   {
+    "item": "N5",
+    "quantity": "24-hour ambulatory systolic BP change at 24 months",
+    "value": "-16.30 mmHg, p=0.0002",
+    "source": "24-hour ambulatory blood pressure maintained through 24 months (-16.30/-6.84 mmHg, p=0.0002/p=0.0010)"
+   },
+   {
+    "item": "N6",
+    "quantity": "eGFR change at 24 months",
+    "value": "+7.19 mL/min/1.73 m²",
+    "source": "non-significant changes in eGFR at 6 (+1.60), 12 (+5.27), and 24 months (+7.19 mL/min/1.73 m²)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included studies",
+    "value": "11 studies",
+    "source": "Renal denervation in 226 CKD patients across 11 studies"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of patients",
+    "value": "226 CKD patients",
+    "source": "Renal denervation in 226 CKD patients across 11 studies"
+   }
+  ],
+  "251": [
+   {
+    "item": "N1",
+    "quantity": "symptomatic upper extremity DVT rate",
+    "value": "approximately 5%",
+    "source": "symptomatic upper extremity DVT occurs in approximately 5% of cancer patients"
+   },
+   {
+    "item": "N2",
+    "quantity": "asymptomatic VTE rate",
+    "value": "around 20%",
+    "source": "asymptomatic VTE is detectable in around 20% of cases"
+   },
+   {
+    "item": "N3",
+    "quantity": "INR elevation with fluorouracil interaction",
+    "value": "33-40% INR elevation",
+    "source": "especially with fluorouracil interaction (33-40% INR elevation)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included studies",
+    "value": "9 prospective studies",
+    "source": "Based on 9 prospective studies"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of placebo-controlled trials",
+    "value": "two",
+    "source": "the only two placebo-controlled trials failed to demonstrate beneficial effects"
+   },
+   {
+    "item": "N6",
+    "quantity": "studies enrolling fewer than 125 cancer patients",
+    "value": "6",
+    "source": "with 6 enrolling fewer than 125 cancer patients total"
+   }
+  ],
+  "265": [
+   {
+    "item": "N1",
+    "quantity": "peripheral BDNF, SMD",
+    "value": "SMD=0.024, p=0.64",
+    "source": "no significant effect on peripheral BDNF levels in humans (SMD=0.024, p=0.64)"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of included studies",
+    "value": "29 studies",
+    "source": "(SMD=0.024, p=0.64) based on 29 studies"
+   }
+  ],
+  "284": [
+   {
+    "item": "N1",
+    "quantity": "baseline pTau181 + GFAP prediction of clinical decline in MCI, AUC",
+    "value": "AUC=0.89",
+    "source": "Combination of baseline pTau181 and GFAP levels best predicted clinical decline in individuals with all-cause MCI (AUC=0.89)"
+   },
+   {
+    "item": "N2",
+    "quantity": "plasma GFAP divergence before symptom onset",
+    "value": "16 years",
+    "source": "Plasma GFAP levels diverged 16 years before estimated symptom onset in autosomal-dominant AD mutation carriers"
+   },
+   {
+    "item": "N3",
+    "quantity": "records in CSF GFAP meta-analysis",
+    "value": "31 records",
+    "source": "Meta-analysis of 31 records (n=3,204) showed CSF GFAP significantly increased in AD dementia"
+   },
+   {
+    "item": "N4",
+    "quantity": "participants in CSF GFAP meta-analysis",
+    "value": "n=3,204",
+    "source": "Meta-analysis of 31 records (n=3,204)"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included studies",
+    "value": "54 studies",
+    "source": "This systematic literature review of 54 studies"
+   }
+  ],
+  "292": [
+   {
+    "item": "N1",
+    "quantity": "association strength, periodontitis to NCDs",
+    "value": "1 strong, 8 moderate, 10 weak, 7 absent",
+    "source": "(1 strong, 8 moderate, 10 weak, 7 absent for periodontitis→NCDs"
+   },
+   {
+    "item": "N2",
+    "quantity": "association strength, NCDs to periodontitis",
+    "value": "6 moderate, 3 weak",
+    "source": "6 moderate, 3 weak for NCDs→periodontitis)"
+   },
+   {
+    "item": "N3",
+    "quantity": "included reviews with low risk of bias",
+    "value": "87.5% (21/24)",
+    "source": "87.5% (21/24) of included systematic reviews demonstrated low risk of bias (high quality)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included systematic reviews",
+    "value": "24 systematic reviews",
+    "source": "This umbrella review of 24 systematic reviews covering 32 NCDs"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of NCDs covered",
+    "value": "32 NCDs",
+    "source": "24 systematic reviews covering 32 NCDs"
+   }
+  ],
+  "305": [
+   {
+    "item": "N1",
+    "quantity": "preterm birth, higher odds",
+    "value": "53-57% higher odds",
+    "source": "Offspring of women with PCOS have 53-57% higher odds of preterm birth"
+   },
+   {
+    "item": "N2",
+    "quantity": "low birth weight, higher odds",
+    "value": "28% higher odds",
+    "source": "28% higher odds of low birth weight"
+   },
+   {
+    "item": "N3",
+    "quantity": "mean birthweight difference",
+    "value": "41.52g lower",
+    "source": "41.52g lower mean birthweight"
+   },
+   {
+    "item": "N4",
+    "quantity": "studies with moderate to high risk of bias",
+    "value": "Approximately 82%",
+    "source": "Approximately 82% of included studies had moderate to high risk of bias"
+   },
+   {
+    "item": "N5",
+    "quantity": "confounding bias share",
+    "value": "53.4%",
+    "source": "mainly due to confounding bias (53.4%) and selection bias (38.35%)"
+   },
+   {
+    "item": "N6",
+    "quantity": "selection bias share",
+    "value": "38.35%",
+    "source": "mainly due to confounding bias (53.4%) and selection bias (38.35%)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included studies",
+    "value": "73 studies",
+    "source": "based on 73 studies with 92,881 offspring"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of offspring",
+    "value": "92,881 offspring",
+    "source": "based on 73 studies with 92,881 offspring"
+   }
+  ],
+  "332": [
+   {
+    "item": "N1",
+    "quantity": "pooled proportion of female mpox patients",
+    "value": "17.22% (95% CI: 10.49-25.11, I²=98.86%)",
+    "source": "The pooled proportion of female mpox patients is 17.22% (95% CI: 10.49-25.11, I²=98.86%)"
+   },
+   {
+    "item": "N2",
+    "quantity": "proportion of women, pre-2022",
+    "value": "44.09%",
+    "source": "a significant epidemiological shift from 44.09% pre-2022 to 2.40% from 2022 onwards"
+   },
+   {
+    "item": "N3",
+    "quantity": "proportion of women, 2022 onwards",
+    "value": "2.40%",
+    "source": "from 44.09% pre-2022 to 2.40% from 2022 onwards"
+   },
+   {
+    "item": "N4",
+    "quantity": "proportion of women, endemic countries",
+    "value": "43.13%",
+    "source": "endemic countries show higher proportion (43.13%) compared to non-endemic countries (6.15%)"
+   },
+   {
+    "item": "N5",
+    "quantity": "proportion of women, non-endemic countries",
+    "value": "6.15%",
+    "source": "compared to non-endemic countries (6.15%)"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of included studies",
+    "value": "42 studies",
+    "source": "based on 42 studies with 3,125 women out of 47,407 confirmed cases"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of women with mpox",
+    "value": "3,125 women",
+    "source": "3,125 women out of 47,407 confirmed cases"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of confirmed mpox cases",
+    "value": "47,407 confirmed cases",
+    "source": "3,125 women out of 47,407 confirmed cases"
+   }
+  ],
+  "348": [
+   {
+    "item": "N1",
+    "quantity": "cortisol prediction of MDD onset/relapse/recurrence, OR",
+    "value": "OR=1.294, p=0.024",
+    "source": "Only cortisol showed a predictive effect on MDD onset/relapse/recurrence (N=19, OR=1.294, p=0.024)"
+   },
+   {
+    "item": "N2",
+    "quantity": "cortisol analysis, N",
+    "value": "N=19",
+    "source": "(N=19, OR=1.294, p=0.024)"
+   }
+  ],
+  "372": [
+   {
+    "item": "N1",
+    "quantity": "infectious disease risk with agricultural land-use, OR",
+    "value": "OR=1.74, 95%CI: 1.47-2.07, I²>80%",
+    "source": "significantly increases infectious disease risk by 74% (OR=1.74, 95%CI: 1.47-2.07, I²>80%)"
+   },
+   {
+    "item": "N2",
+    "quantity": "risk with oil palm",
+    "value": ">3x risk",
+    "source": "effects most pronounced for oil palm (>3x risk), rubber (>2x risk), and livestock farming"
+   },
+   {
+    "item": "N3",
+    "quantity": "risk with rubber",
+    "value": ">2x risk",
+    "source": "oil palm (>3x risk), rubber (>2x risk), and livestock farming"
+   },
+   {
+    "item": "N4",
+    "quantity": "hookworm, OR",
+    "value": "OR 2.42",
+    "source": "Significant associations found for hookworm (OR 2.42)"
+   },
+   {
+    "item": "N5",
+    "quantity": "malaria, OR",
+    "value": "OR 2.00",
+    "source": "malaria (OR 2.00)"
+   },
+   {
+    "item": "N6",
+    "quantity": "scrub typhus, OR",
+    "value": "OR 2.37",
+    "source": "scrub typhus (OR 2.37)"
+   },
+   {
+    "item": "N7",
+    "quantity": "spotted fever group diseases, OR",
+    "value": "OR 3.91",
+    "source": "spotted fever group diseases (OR 3.91)"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of included studies",
+    "value": "34 eligible studies",
+    "source": "based on 34 eligible studies from over 15,000 publications"
+   }
+  ],
+  "392": [
+   {
+    "item": "N1",
+    "quantity": "direction of effect extraction, F1",
+    "value": "F1=0.86",
+    "source": "using a two-step extraction method with F1=0.86 for direction of effect"
+   },
+   {
+    "item": "N2",
+    "quantity": "statistical significance extraction, F1",
+    "value": "F1=0.96",
+    "source": "F1=0.96 for statistical significance"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of studies, salt and blood pressure",
+    "value": "942 studies",
+    "source": "a strong excitatory effect of salt intake on blood pressure (942 studies)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of studies, salt and cardiovascular diseases and deaths",
+    "value": "124 studies",
+    "source": "a weak excitatory effect on cardiovascular diseases and deaths (124 studies)"
+   }
+  ],
+  "419": [
+   {
+    "item": "N1",
+    "quantity": "RCTs with significant reduction in depressive symptoms and weight",
+    "value": "2 of 3 RCTs",
+    "source": "with 2 of 3 RCTs achieving significant reduction in both depressive symptoms and weight"
+   },
+   {
+    "item": "N2",
+    "quantity": "RCTs with significant reduction in depressive symptoms only",
+    "value": "1 RCT",
+    "source": "1 RCT showing significant reduction in depressive symptoms only"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included RCTs",
+    "value": "3",
+    "source": "All 3 included interventions aimed to reduce both weight and depressive symptoms"
+   }
+  ],
+  "437": [
+   {
+    "item": "N1",
+    "quantity": "pooled sensitivity without AI",
+    "value": "74.8% (95% CI: 68.6-80.1)",
+    "source": "pooled sensitivity increasing from 74.8% (95% CI: 68.6-80.1)"
+   },
+   {
+    "item": "N2",
+    "quantity": "pooled sensitivity with AI",
+    "value": "81.1% (95% CI: 74.4-86.5)",
+    "source": "to 81.1% (95% CI: 74.4-86.5)"
+   },
+   {
+    "item": "N3",
+    "quantity": "pooled specificity without AI",
+    "value": "81.5% (95% CI: 73.9-87.3)",
+    "source": "specificity from 81.5% (95% CI: 73.9-87.3)"
+   },
+   {
+    "item": "N4",
+    "quantity": "pooled specificity with AI",
+    "value": "86.1% (95% CI: 79.2-90.9)",
+    "source": "to 86.1% (95% CI: 79.2-90.9) based on 10 studies"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included studies",
+    "value": "10 studies",
+    "source": "86.1% (95% CI: 79.2-90.9) based on 10 studies"
+   },
+   {
+    "item": "N6",
+    "quantity": "studies conducted in clinical settings",
+    "value": "4",
+    "source": "Only 4 of identified studies were conducted in clinical settings (3 included in meta-analysis)"
+   },
+   {
+    "item": "N7",
+    "quantity": "clinical-setting studies in meta-analysis",
+    "value": "3",
+    "source": "(3 included in meta-analysis)"
+   }
+  ],
+  "458": [
+   {
+    "item": "N1",
+    "quantity": "functional mobility, exergaming with motion capture vs no treatment, SMD",
+    "value": "SMD=-0.70, p<0.01",
+    "source": "exergaming with motion capture significantly improved functional mobility compared to no treatment (SMD=-0.70, p<0.01)"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of included RCTs",
+    "value": "52 RCTs",
+    "source": "Network meta-analysis of 52 RCTs (n=3,081)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of participants",
+    "value": "n=3,081",
+    "source": "Network meta-analysis of 52 RCTs (n=3,081)"
+   }
+  ],
+  "24": [
+   {
+    "item": "N1",
+    "quantity": "weight loss difference, T2DM vs no T2DM, WMD",
+    "value": "-1.2 kg, 95% CI: -4.1 to 1.6 kg",
+    "source": "(WMD=-1.2 kg, 95% CI: -4.1 to 1.6 kg)"
+   },
+   {
+    "item": "N2",
+    "quantity": "rate of weight loss, T2DM",
+    "value": "-0.6 kg/week",
+    "source": "Rates of weight loss were similar: -0.6 kg/week (T2DM) vs 0.5 kg/week (no diabetes)"
+   },
+   {
+    "item": "N3",
+    "quantity": "rate of weight loss, no diabetes",
+    "value": "0.5 kg/week",
+    "source": "Rates of weight loss were similar: -0.6 kg/week (T2DM) vs 0.5 kg/week (no diabetes)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included studies",
+    "value": "5 studies",
+    "source": "based on 5 studies (n=569)"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of participants",
+    "value": "n=569",
+    "source": "based on 5 studies (n=569)"
+   }
+  ],
+  "49": [
+   {
+    "item": "N1",
+    "quantity": "median ED prevalence in anxiety disorders",
+    "value": "20.0% [IQR: 5.1-41.2%]",
+    "source": "median prevalence of 20.0% [IQR: 5.1-41.2%]"
+   },
+   {
+    "item": "N2",
+    "quantity": "median IIEF-5 score",
+    "value": "17.62 [IQR: 13.88-20.88]",
+    "source": "median IIEF-5 scores of 17.62 [IQR: 13.88-20.88] indicating mild to moderate severity"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included studies",
+    "value": "12 studies",
+    "source": "indicating mild to moderate severity, based on 12 studies."
+   }
+  ],
+  "63": [
+   {
+    "item": "N1",
+    "quantity": "LESP change after LVSG, WMD",
+    "value": "3.82, 95%CI: 1.74-5.90, p<0.001, I²=88.6%",
+    "source": "significant decrease in LESP (WMD=3.82, 95%CI: 1.74-5.90, p<0.001, I²=88.6%)"
+   },
+   {
+    "item": "N2",
+    "quantity": "DeMeester score change after LVSG, WMD",
+    "value": "-11.72, 95%CI: -17.15 to -6.30, p<0.001, I²=91.5%",
+    "source": "significant increase in DMS (WMD=-11.72, 95%CI: -17.15 to -6.30, p<0.001, I²=91.5%)"
+   },
+   {
+    "item": "N3",
+    "quantity": "BMI reduction after LVSG, WMD",
+    "value": "13.26 kg/m², p<0.001",
+    "source": "despite significant BMI reduction (WMD=13.26 kg/m², p<0.001)"
+   },
+   {
+    "item": "N4",
+    "quantity": "LESL change after LVSG, WMD",
+    "value": "0.05, p=0.625",
+    "source": "LESL showed no significant difference between pre- and post-LVSG (WMD=0.05, p=0.625)"
+   },
+   {
+    "item": "N5",
+    "quantity": "increase in de novo Barrett's esophagus incidence",
+    "value": "5.6% increase",
+    "source": "5.6% increase in de novo Barrett's esophagus incidence"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of included studies",
+    "value": "19 studies",
+    "source": "based on 19 studies (n=668)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of participants",
+    "value": "n=668",
+    "source": "based on 19 studies (n=668)"
+   }
+  ],
+  "70": [
+   {
+    "item": "N1",
+    "quantity": "AST, MD",
+    "value": "-4.32 U/L, 95% CI [-7.10, -1.53], p=0.002",
+    "source": "Probiotics significantly reduced AST levels (MD=-4.32 U/L, 95% CI [-7.10, -1.53], p=0.002)"
+   },
+   {
+    "item": "N2",
+    "quantity": "triglycerides, MD",
+    "value": "-20.16 mg/dL, 95% CI [-34.51, -5.82], p=0.006",
+    "source": "Significant reduction in triglycerides (MD=-20.16 mg/dL, 95% CI [-34.51, -5.82], p=0.006)"
+   },
+   {
+    "item": "N3",
+    "quantity": "weight, MD",
+    "value": "-1.99 kg, 95% CI [-3.97, -0.01], p=0.05",
+    "source": "Modest weight reduction observed (MD=-1.99 kg, 95% CI [-3.97, -0.01], p=0.05)"
+   },
+   {
+    "item": "N4",
+    "quantity": "dietary energy intake, MD",
+    "value": "-151.03 kcal, p<0.00001",
+    "source": "dietary energy (MD=-151.03 kcal, p<0.00001)"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included studies",
+    "value": "11 RCTs/CCTs",
+    "source": "and other dietary outcomes based on 11 RCTs/CCTs"
+   }
+  ],
+  "91": [],
+  "130": [
+   {
+    "item": "N1",
+    "quantity": "proportion of cancers detected only by ultrasound",
+    "value": "0.29 (95% CI: 0.27–0.31)",
+    "source": "Proportion of cancers detected only by ultrasound was 0.29 (95% CI: 0.27–0.31)"
+   },
+   {
+    "item": "N2",
+    "quantity": "increase in cancer detection vs mammography alone",
+    "value": "approximately 40% increase",
+    "source": "representing approximately 40% increase in detection"
+   },
+   {
+    "item": "N3",
+    "quantity": "additional screen-detected cases per 1000 mammography-negative women",
+    "value": "3.8 (95% CI: 3.4–4.2)",
+    "source": "Additional 3.8 (95% CI: 3.4–4.2) screen-detected cases per 1000 mammography-negative women"
+   },
+   {
+    "item": "N4",
+    "quantity": "proportion of ultrasound-detected cancers in situ",
+    "value": "About 13% (32/248)",
+    "source": "About 13% (32/248) of ultrasound-detected cancers were in situ"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included studies",
+    "value": "29 studies",
+    "source": "3.8 additional cases per 1000 mammography-negative women, based on 29 studies."
+   }
+  ],
+  "150": [
+   {
+    "item": "N1",
+    "quantity": "breast cancer risk, serum PLP, RR",
+    "value": "0.80, 95%CI: 0.66-0.98, p=0.03",
+    "source": "(RR=0.80, 95%CI: 0.66-0.98, p=0.03 for PLP;"
+   },
+   {
+    "item": "N2",
+    "quantity": "breast cancer risk, dietary methionine, RR",
+    "value": "0.94, 95%CI: 0.89-0.99, p=0.03",
+    "source": "RR=0.94, 95%CI: 0.89-0.99, p=0.03 for methionine)"
+   },
+   {
+    "item": "N3",
+    "quantity": "dose-response, risk reduction per 100 pmol/ml PLP",
+    "value": "23% risk reduction per 100 pmol/ml increment",
+    "source": "Linear dose-response: 23% risk reduction per 100 pmol/ml increment in PLP levels"
+   },
+   {
+    "item": "N4",
+    "quantity": "dose-response, risk reduction per 1 g/day methionine",
+    "value": "4% risk reduction per 1 g/day increment",
+    "source": "Linear dose-response: 4% risk reduction per 1 g/day increment in methionine intake"
+   }
+  ],
+  "163": [
+   {
+    "item": "N1",
+    "quantity": "colorectal cancer risk, RR",
+    "value": "0.89, 95%CI: 0.81-0.98",
+    "source": "colorectal cancer (RR=0.89, 95%CI: 0.81-0.98)"
+   },
+   {
+    "item": "N2",
+    "quantity": "breast cancer risk, RR",
+    "value": "0.87, 95%CI: 0.82-0.93",
+    "source": "breast cancer (RR=0.87, 95%CI: 0.82-0.93)"
+   },
+   {
+    "item": "N3",
+    "quantity": "endometrial cancer risk, RR",
+    "value": "0.75, 95%CI: 0.61-0.94",
+    "source": "endometrial cancer (RR=0.75, 95%CI: 0.61-0.94)"
+   },
+   {
+    "item": "N4",
+    "quantity": "breast cancer risk, nitrogen-containing bisphosphonates, RR",
+    "value": "0.94, 95%CI: 0.90-0.99",
+    "source": "Nitrogen-containing bisphosphonates show protective effects on breast cancer (RR=0.94, 95%CI: 0.90-0.99)"
+   },
+   {
+    "item": "N5",
+    "quantity": "liver cancer risk, non-nitrogen-containing bisphosphonates, RR",
+    "value": "2.14, 95%CI: 1.23-3.72",
+    "source": "may increase risk of liver cancer (RR=2.14, 95%CI: 1.23-3.72)"
+   },
+   {
+    "item": "N6",
+    "quantity": "pancreas cancer risk, non-nitrogen-containing bisphosphonates, RR",
+    "value": "1.75, 95%CI: 1.32-2.33",
+    "source": "pancreas cancer (RR=1.75, 95%CI: 1.32-2.33)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included studies",
+    "value": "34 studies",
+    "source": "based on 34 studies (n=4,508,261; 403,196 cases)"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of participants",
+    "value": "n=4,508,261",
+    "source": "based on 34 studies (n=4,508,261; 403,196 cases)"
+   }
+  ],
+  "190": [
+   {
+    "item": "N1",
+    "quantity": "sexual misconduct prevalence in dentistry, range",
+    "value": "5-86%",
+    "source": "found sexual misconduct prevalence in dentistry ranging from 5-86%"
+   },
+   {
+    "item": "N2",
+    "quantity": "proportion witnessing sexual misconduct",
+    "value": "25-40% within studies",
+    "source": "Witnessing sexual misconduct was common (25-40% within studies)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included studies",
+    "value": "23 studies",
+    "source": "This systematic review of 23 studies found sexual misconduct prevalence"
+   }
+  ],
+  "215": [
+   {
+    "item": "N1",
+    "quantity": "birth weight change per ln-unit PFOS increase, β",
+    "value": "β = −30.3 g; 95%CI: −41.6, −18.9",
+    "source": "30-gram birth weight deficit (β = −30.3 g; 95%CI: −41.6, −18.9) per ln-unit increase based on 53 studies"
+   },
+   {
+    "item": "N2",
+    "quantity": "birth weight change, Asian studies (n=16), β",
+    "value": "β = −30.2 g",
+    "source": "Asian studies (n=16, β = −30.2 g)"
+   },
+   {
+    "item": "N3",
+    "quantity": "birth weight change, non-Asian studies (n=37), β",
+    "value": "β = −29.4 g",
+    "source": "non-Asian studies (n=37, β = −29.4 g)"
+   },
+   {
+    "item": "N4",
+    "quantity": "birth weight change, early sample timing, β",
+    "value": "β = −23.6 g",
+    "source": "Early sample timing studies showed smallest deficit (β = −23.6 g)"
+   },
+   {
+    "item": "N5",
+    "quantity": "birth weight change, late-pregnancy samples, β",
+    "value": "β = −38.9 g",
+    "source": "Late-pregnancy samples showed larger deficits (β = −38.9 g)"
+   },
+   {
+    "item": "N6",
+    "quantity": "birth weight change, post-partum samples, β",
+    "value": "β = −30.6 g",
+    "source": "than post-partum (β = −30.6 g)"
+   },
+   {
+    "item": "N7",
+    "quantity": "birth weight change, umbilical cord samples, β",
+    "value": "β = −29.6 g",
+    "source": "or umbilical cord samples (β = −29.6 g)"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of included studies",
+    "value": "53 studies",
+    "source": "per ln-unit increase based on 53 studies"
+   }
+  ],
+  "225": [
+   {
+    "item": "N1",
+    "quantity": "systolic BP change, MRA vs ACEi/ARB",
+    "value": "-6.8 mmHg (95% CI: -9.6 to -4.1)",
+    "source": "MRA significantly reduced systolic blood pressure by -6.8 mmHg (95% CI: -9.6 to -4.1) compared to ACEi/ARB"
+   },
+   {
+    "item": "N2",
+    "quantity": "systolic BP change, MRA vs diuretics",
+    "value": "-4.8 mmHg, 95% CI: -11.9 to 2.4",
+    "source": "MRA vs diuretics showed a trend favoring MRA for SBP lowering (-4.8 mmHg, 95% CI: -11.9 to 2.4)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included studies",
+    "value": "17 studies",
+    "source": "based on 17 studies (n=1043)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of participants",
+    "value": "n=1043",
+    "source": "based on 17 studies (n=1043)"
+   },
+   {
+    "item": "N5",
+    "quantity": "studies at high risk of bias (participants)",
+    "value": "Seven studies (n=345)",
+    "source": "Seven studies (n=345) were assessed as having high risk of bias"
+   }
+  ],
+  "243": [
+   {
+    "item": "N1",
+    "quantity": "any adverse event, Phase 3, OR",
+    "value": "3.51, 95%CI: 2.76-4.46",
+    "source": "Phase 3 studies: MDMA-AP increased odds of any adverse event (OR=3.51, 95%CI: 2.76-4.46)"
+   },
+   {
+    "item": "N2",
+    "quantity": "side effects during sessions, Phase 2, OR",
+    "value": "1.67, 95%CI: 1.12-2.49",
+    "source": "MDMA-AP increased odds of side effects during sessions (OR=1.67, 95%CI: 1.12-2.49)"
+   },
+   {
+    "item": "N3",
+    "quantity": "side effects in 7 days following sessions, Phase 2, OR",
+    "value": "1.59, 95%CI: 1.12-2.24",
+    "source": "and 7 days following (OR=1.59, 95%CI: 1.12-2.24)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of studies in systematic review",
+    "value": "Thirteen studies",
+    "source": "Thirteen studies were included in the systematic review, with eight contributing to meta-analysis"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of studies in meta-analysis",
+    "value": "eight",
+    "source": "Thirteen studies were included in the systematic review, with eight contributing to meta-analysis"
+   }
+  ],
+  "254": [
+   {
+    "item": "N1",
+    "quantity": "number of included studies",
+    "value": "15 studies",
+    "source": "based on 15 studies (529 patients, 586 healthy controls)"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of patients",
+    "value": "529 patients",
+    "source": "based on 15 studies (529 patients, 586 healthy controls)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of healthy controls",
+    "value": "586 healthy controls",
+    "source": "based on 15 studies (529 patients, 586 healthy controls)"
+   }
+  ],
+  "268": [
+   {
+    "item": "N1",
+    "quantity": "number of antidepressants outperforming placebo for 6-month relapse rate",
+    "value": "14 antidepressants",
+    "source": "14 antidepressants (amitriptyline, citalopram, desvenlafaxine, duloxetine, fluoxetine,"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of included RCTs",
+    "value": "34 RCTs",
+    "source": "based on 34 RCTs (n=9,384)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of participants",
+    "value": "n=9,384",
+    "source": "based on 34 RCTs (n=9,384)"
+   }
+  ],
+  "287": [
+   {
+    "item": "N1",
+    "quantity": "implant success rate, thin and thick phenotypes, 5-year follow-up",
+    "value": ">91%",
+    "source": "implant success rate was >91% for both thin and thick phenotypes at 5-year follow-up"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of included studies",
+    "value": "8 studies",
+    "source": "but thin phenotype may increase peri-implantitis risk based on 8 studies."
+   }
+  ],
+  "295": [
+   {
+    "item": "N1",
+    "quantity": "crying duration, SG vs BM/EBM, MD",
+    "value": "-6.88, 95%CI: -11.42 to -2.34, Moderate certainty",
+    "source": "(MD=-6.88, 95%CI: -11.42 to -2.34, Moderate certainty)"
+   },
+   {
+    "item": "N2",
+    "quantity": "pain score (PIPP/PIPP-R), SG vs BM/EBM, MD",
+    "value": "-0.95, 95%CI: -2.43 to 0.54, Low certainty",
+    "source": "(MD=-0.95, 95%CI: -2.43 to 0.54, Low certainty)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included RCTs",
+    "value": "6 RCTs",
+    "source": "in 6 RCTs (n=525 preterm infants)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of participants",
+    "value": "n=525 preterm infants",
+    "source": "in 6 RCTs (n=525 preterm infants)"
+   }
+  ],
+  "330": [
+   {
+    "item": "N1",
+    "quantity": "overall syntactic deficit, random-effects d",
+    "value": "d=0.86, 95% CrI [0.67-1.03]",
+    "source": "(overall random-effects d=0.86, 95% CrI [0.67-1.03])"
+   },
+   {
+    "item": "N2",
+    "quantity": "variability in patients vs controls, lnCVR",
+    "value": "0.21, 95% CrI [0.07-0.36]",
+    "source": "(lnCVR=0.21, 95% CrI [0.07-0.36])"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included studies",
+    "value": "45 studies",
+    "source": "based on 45 studies (n=2960)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of participants",
+    "value": "n=2960",
+    "source": "based on 45 studies (n=2960)"
+   },
+   {
+    "item": "N5",
+    "quantity": "median patient sample size per study",
+    "value": "n=32",
+    "source": "Median patient sample size in individual studies was modest (n=32)"
+   }
+  ],
+  "339": [
+   {
+    "item": "N1",
+    "quantity": "later illness risk with lower early-life IQ, logHR",
+    "value": "0.20, 95% CI [0.13, 0.26]",
+    "source": "(logHR=0.20, 95% CI [0.13, 0.26])"
+   },
+   {
+    "item": "N2",
+    "quantity": "higher risk of later mental and physical illness",
+    "value": "22% higher risk",
+    "source": "are associated with a 22% higher risk of later mental and physical illness"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included studies",
+    "value": "49 studies",
+    "source": "based on 49 studies (N>2,900,000)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of participants",
+    "value": "N>2,900,000",
+    "source": "based on 49 studies (N>2,900,000)"
+   }
+  ],
+  "356": [
+   {
+    "item": "N1",
+    "quantity": "breast cancer association with LTCC antagonists, RR",
+    "value": "RR=1.71",
+    "source": "potential breast cancer association (RR=1.71)"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of eligible studies",
+    "value": "23 eligible studies",
+    "source": "Based on 23 eligible studies (6 RCTs, all investigating verapamil in acute mania)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of RCTs",
+    "value": "6 RCTs",
+    "source": "Based on 23 eligible studies (6 RCTs, all investigating verapamil in acute mania)"
+   }
+  ],
+  "377": [
+   {
+    "item": "N1",
+    "quantity": "microplastic size predominantly transported as flocs",
+    "value": "<162 µm",
+    "source": "small microplastics (<162 µm) are predominantly transported as flocs"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of published measurements in meta-analysis",
+    "value": ">2,000 measurements",
+    "source": "combining meta-analysis (>2,000 measurements) with experimental data (>4,000 measurements)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of experimental measurements",
+    "value": ">4,000 measurements",
+    "source": "combining meta-analysis (>2,000 measurements) with experimental data (>4,000 measurements)"
+   }
+  ],
+  "402": [
+   {
+    "item": "N1",
+    "quantity": "studies reporting higher beta diversity in stunted children",
+    "value": "4 out of 7 studies",
+    "source": "Significantly higher beta diversity observed in stunted children in 4 out of 7 studies"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of included studies",
+    "value": "14 studies",
+    "source": "Systematic review of 14 studies from Asia, Africa, and South America"
+   }
+  ],
+  "427": [
+   {
+    "item": "N1",
+    "quantity": "insomnia severity, dCBT-I, SMD",
+    "value": "-3.32, 95%CI: -5.09 to -1.56",
+    "source": "dCBT-I significantly reduced insomnia severity (SMD=-3.32, 95%CI: -5.09 to -1.56)"
+   },
+   {
+    "item": "N2",
+    "quantity": "sleep quality, SMD",
+    "value": "-0.32, 95%CI: -0.53 to -0.11",
+    "source": "modestly improved sleep quality (SMD=-0.32, 95%CI: -0.53 to -0.11)"
+   },
+   {
+    "item": "N3",
+    "quantity": "proportion of unguided DHIs",
+    "value": "55.5%",
+    "source": "Most DHIs were unguided (55.5%) or provided minimal online support (33.3%)"
+   },
+   {
+    "item": "N4",
+    "quantity": "proportion of DHIs with minimal online support",
+    "value": "33.3%",
+    "source": "Most DHIs were unguided (55.5%) or provided minimal online support (33.3%)"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included RCTs",
+    "value": "18 RCTs",
+    "source": "based on 18 RCTs (N=13,296)"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of participants",
+    "value": "N=13,296",
+    "source": "based on 18 RCTs (N=13,296)"
+   }
+  ],
+  "447": [
+   {
+    "item": "N1",
+    "quantity": "studies in which FL outperformed centralised ML",
+    "value": "15/25 studies (60%)",
+    "source": "FL outperformed centralised ML baselines in 15/25 studies (60%)"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of included studies",
+    "value": "25 studies",
+    "source": "Federated learning outperformed centralised machine learning in 15 out of 25 studies"
+   }
+  ],
+  "466": [
+   {
+    "item": "N1",
+    "quantity": "mortality, automated alerting vs usual care, RR",
+    "value": "0.71, 95% credible interval: 0.62-0.81",
+    "source": "(RR=0.71, 95% credible interval: 0.62-0.81)"
+   },
+   {
+    "item": "N2",
+    "quantity": "mortality, machine learning-based methods, RR",
+    "value": "0.56, 95% CI: 0.39-0.80",
+    "source": "Machine learning-based prediction methods show larger mortality reduction (RR=0.56, 95% CI: 0.39-0.80)"
+   },
+   {
+    "item": "N3",
+    "quantity": "mortality, rule-based methods, RR",
+    "value": "0.73, 95% CI: 0.63-0.85",
+    "source": "compared to rule-based methods (RR=0.73, 95% CI: 0.63-0.85)"
+   },
+   {
+    "item": "N4",
+    "quantity": "mortality, emergency departments, RR",
+    "value": "0.68, 95% CI: 0.51-0.90",
+    "source": "more effective in emergency departments (RR=0.68, 95% CI: 0.51-0.90)"
+   },
+   {
+    "item": "N5",
+    "quantity": "mortality, wards, RR",
+    "value": "0.71, 95% CI: 0.61-0.82",
+    "source": "wards (RR=0.71, 95% CI: 0.61-0.82)"
+   },
+   {
+    "item": "N6",
+    "quantity": "mortality, ICU settings, RR",
+    "value": "0.90, 95% CI: 0.73-1.11",
+    "source": "than in ICU settings (RR=0.90, 95% CI: 0.73-1.11)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included studies",
+    "value": "36 studies",
+    "source": "based on 36 studies (6 RCTs and 30 non-randomized studies)"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of included RCTs",
+    "value": "6 RCTs",
+    "source": "based on 36 studies (6 RCTs and 30 non-randomized studies)"
+   }
+  ],
+  "28": [
+   {
+    "item": "N1",
+    "quantity": "themed influences on engagement",
+    "value": "57",
+    "source": "identified 57 themed influences on engagement with remote weight management interventions mapped to the COM-B model"
+   },
+   {
+    "item": "N2",
+    "quantity": "barriers to engagement",
+    "value": "18",
+    "source": "including 18 barriers and 39 facilitators to engagement"
+   },
+   {
+    "item": "N3",
+    "quantity": "facilitators to engagement",
+    "value": "39",
+    "source": "including 18 barriers and 39 facilitators to engagement"
+   },
+   {
+    "item": "N4",
+    "quantity": "reflective motivation influences",
+    "value": "n=17",
+    "source": "reflective motivation (n=17)"
+   },
+   {
+    "item": "N5",
+    "quantity": "social opportunity influences",
+    "value": "n=11",
+    "source": "social opportunity (n=11)"
+   },
+   {
+    "item": "N6",
+    "quantity": "psychological capability influences",
+    "value": "n=10",
+    "source": "psychological capability (n=10)"
+   },
+   {
+    "item": "N7",
+    "quantity": "automatic motivation influences",
+    "value": "n=10",
+    "source": "automatic motivation (n=10)"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of included studies",
+    "value": "39 studies",
+    "source": "This qualitative systematic review of 39 studies identified 57 themed influences"
+   }
+  ],
+  "51": [
+   {
+    "item": "N1",
+    "quantity": "preserved erectile function",
+    "value": "91.1% (range 50-100%)",
+    "source": "Erectile function preserved in 91.1% (range 50-100%) of patients"
+   },
+   {
+    "item": "N2",
+    "quantity": "sexually active",
+    "value": "62.5% (range 33.3-100%)",
+    "source": "Sexual activity maintained in 62.5% (range 33.3-100%) of patients"
+   },
+   {
+    "item": "N3",
+    "quantity": "satisfaction with overall appearance",
+    "value": "86.3% (range 68.2-100%)",
+    "source": "Satisfaction with overall appearance in 86.3% (range 68.2-100%)"
+   },
+   {
+    "item": "N4",
+    "quantity": "recurrence rate",
+    "value": "9.1% (range 0-25%)",
+    "source": "Recurrence rate was 9.1% (range 0-25%) at mean follow-up of 40.7 months"
+   },
+   {
+    "item": "N5",
+    "quantity": "disease-specific survival",
+    "value": "87.5-100%",
+    "source": "87.5-100% disease-specific survival based on 14 studies (n=327)"
+   },
+   {
+    "item": "N6",
+    "quantity": "glans sensation maintained",
+    "value": "83.7% (range 63.6-91.2%)",
+    "source": "Glans sensation maintained in 83.7% (range 63.6-91.2%) of patients"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included studies",
+    "value": "14 studies",
+    "source": "based on 14 studies (n=327)"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of participants",
+    "value": "n=327",
+    "source": "based on 14 studies (n=327)"
+   }
+  ],
+  "65": [
+   {
+    "item": "N1",
+    "quantity": "neck circumference PCOS vs controls, SMD",
+    "value": "SMD=0.78, 95%CI: 0.31-1.25, p=0.0012",
+    "source": "significantly larger neck circumference compared to non-PCOS controls (SMD=0.78, 95%CI: 0.31-1.25, p=0.0012) based on 8 studies"
+   },
+   {
+    "item": "N2",
+    "quantity": "NC cut-off values for MetS",
+    "value": "33 cm to 34.25 cm",
+    "source": "NC cut-off values for MetS ranged from 33 cm to 34.25 cm"
+   },
+   {
+    "item": "N3",
+    "quantity": "NC cut-off values for IR",
+    "value": "34.25 cm to 42 cm",
+    "source": "for IR from 34.25 cm to 42 cm among women with PCOS"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included studies",
+    "value": "8 studies",
+    "source": "(SMD=0.78, 95%CI: 0.31-1.25, p=0.0012) based on 8 studies"
+   }
+  ],
+  "71": [
+   {
+    "item": "N1",
+    "quantity": "postnatal PFOS exposure and BMI z-score",
+    "value": "-0.16, 95% CI: -0.22 to -0.10",
+    "source": "postnatal PFOS exposure showed significant inverse association with BMI z-score (-0.16, 95% CI: -0.22 to -0.10)"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of included studies",
+    "value": "13 studies",
+    "source": "based on 13 studies from 24 identified"
+   }
+  ],
+  "115": [
+   {
+    "item": "N1",
+    "quantity": "overall survival, complete/optimal vs incomplete CRS, HR",
+    "value": "HR=0.38, 95%CI: 0.21-0.69, p=0.0016, I²=76.7%",
+    "source": "(HR=0.38, 95%CI: 0.21-0.69, p=0.0016, I²=76.7%) based on 12 studies (n=748)"
+   },
+   {
+    "item": "N2",
+    "quantity": "OS with complete CRS",
+    "value": "18-48 months",
+    "source": "Complete CRS showed superior OS benefit (18-48 months)"
+   },
+   {
+    "item": "N3",
+    "quantity": "OS with optimal CRS",
+    "value": "13-34 months",
+    "source": "compared to optimal CRS (13-34 months)"
+   },
+   {
+    "item": "N4",
+    "quantity": "OS with incomplete CRS",
+    "value": "7-19 months",
+    "source": "and incomplete CRS (7-19 months)"
+   },
+   {
+    "item": "N5",
+    "quantity": "heterogeneity",
+    "value": "I²=76.7%, p<0.0001",
+    "source": "Substantial heterogeneity between studies (I²=76.7%, p<0.0001)"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of included studies",
+    "value": "12 studies",
+    "source": "based on 12 studies (n=748)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of participants",
+    "value": "n=748",
+    "source": "based on 12 studies (n=748)"
+   }
+  ],
+  "135": [
+   {
+    "item": "N1",
+    "quantity": "OS, RAS WT/BRAF MT, HR",
+    "value": "HR=0.97 (95% CI: 0.67-1.41)",
+    "source": "for RAS WT/BRAF MT tumours, OS HR=0.97 (95% CI: 0.67-1.41)"
+   },
+   {
+    "item": "N2",
+    "quantity": "PFS, RAS WT/BRAF MT, HR",
+    "value": "HR=0.86 (95% CI: 0.61-1.21)",
+    "source": "and PFS HR=0.86 (95% CI: 0.61-1.21)"
+   },
+   {
+    "item": "N3",
+    "quantity": "test of interaction for OS",
+    "value": "P=0.43",
+    "source": "with non-significant interaction tests (P=0.43 for OS, P=0.07 for PFS)"
+   },
+   {
+    "item": "N4",
+    "quantity": "test of interaction for PFS",
+    "value": "P=0.07",
+    "source": "with non-significant interaction tests (P=0.43 for OS, P=0.07 for PFS)"
+   },
+   {
+    "item": "N5",
+    "quantity": "OS, RAS WT/BRAF WT, HR",
+    "value": "HR=0.81, 95% CI: 0.70-0.95",
+    "source": "RAS WT/BRAF WT tumours showed significant OS benefit (HR=0.81, 95% CI: 0.70-0.95)"
+   },
+   {
+    "item": "N6",
+    "quantity": "PFS, RAS WT/BRAF WT, HR",
+    "value": "HR=0.62, 95% CI: 0.50-0.77",
+    "source": "and PFS benefit (HR=0.62, 95% CI: 0.50-0.77)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included RCTs",
+    "value": "7-8 RCTs",
+    "source": "based on 7-8 RCTs"
+   }
+  ],
+  "152": [
+   {
+    "item": "N1",
+    "quantity": "promising biomarker candidates",
+    "value": "10",
+    "source": "identified 10 promising biomarker candidates"
+   },
+   {
+    "item": "N2",
+    "quantity": "biomarkers examined",
+    "value": "150 biomarkers",
+    "source": "A systematic review of 96 papers examining 150 biomarkers for tongue squamous cell carcinoma"
+   },
+   {
+    "item": "N3",
+    "quantity": "exploratory single-publication papers",
+    "value": "66%",
+    "source": "66% of included papers were exploratory studies evaluating biomarkers in only one publication"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included papers",
+    "value": "96 papers",
+    "source": "A systematic review of 96 papers examining 150 biomarkers"
+   }
+  ],
+  "167": [
+   {
+    "item": "N1",
+    "quantity": "number of included studies",
+    "value": "25 studies",
+    "source": "based on 25 studies (1 RCT, 13 observational, 11 modelling)"
+   },
+   {
+    "item": "N2",
+    "quantity": "number of RCTs",
+    "value": "1 RCT",
+    "source": "based on 25 studies (1 RCT, 13 observational, 11 modelling)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of observational studies",
+    "value": "13 observational",
+    "source": "based on 25 studies (1 RCT, 13 observational, 11 modelling)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of modelling studies",
+    "value": "11 modelling",
+    "source": "based on 25 studies (1 RCT, 13 observational, 11 modelling)"
+   }
+  ],
+  "194": [
+   {
+    "item": "N1",
+    "quantity": "pooled sensitivity",
+    "value": "95.9% [95.5%-96.2%]",
+    "source": "pooled sensitivity of 95.9% [95.5%-96.2%]"
+   },
+   {
+    "item": "N2",
+    "quantity": "pooled specificity",
+    "value": "96.5% [96.3%-96.6%]",
+    "source": "specificity of 96.5% [96.3%-96.6%]"
+   },
+   {
+    "item": "N3",
+    "quantity": "diagnostic odds ratio",
+    "value": "841.26 [418.37-1691.61]",
+    "source": "DOR of 841.26 [418.37-1691.61]"
+   },
+   {
+    "item": "N4",
+    "quantity": "AUROC",
+    "value": "0.9905",
+    "source": "and AUROC of 0.9905 based on 11 studies (n=165,787 eyes)"
+   },
+   {
+    "item": "N5",
+    "quantity": "Fagan nomogram post-test probability",
+    "value": ">85%",
+    "source": "Fagan nomograms demonstrated high post-test probabilities (>85%)"
+   },
+   {
+    "item": "N6",
+    "quantity": "PM prevalence across studies",
+    "value": "3.78% to >50%",
+    "source": "PM prevalence varied considerably across studies (3.78% to >50%)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included studies",
+    "value": "11 studies",
+    "source": "based on 11 studies (n=165,787 eyes)"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of eyes",
+    "value": "n=165,787 eyes",
+    "source": "based on 11 studies (n=165,787 eyes)"
+   }
+  ],
+  "219": [
+   {
+    "item": "N1",
+    "quantity": "power density of highest effect sizes",
+    "value": "approximately 1 W/m²",
+    "source": "Studies showing highest effect size clustered around power density of approximately 1 W/m²"
+   },
+   {
+    "item": "N2",
+    "quantity": "study quality scores",
+    "value": "below 2 out of 5",
+    "source": "Majority of studies had quality scores below 2 out of 5"
+   },
+   {
+    "item": "N3",
+    "quantity": "laboratories producing about half of experimental studies",
+    "value": "five laboratories",
+    "source": "Approximately half of the 107 experimental studies came from just five laboratories"
+   },
+   {
+    "item": "N4",
+    "quantity": "large military radar cohort studies",
+    "value": "Three",
+    "source": "Three large cohort studies of military personnel exposed to radar did not show association with cancer or other diseases"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of experimental studies",
+    "value": "107 experimental studies",
+    "source": "This review of 107 experimental studies and 31 epidemiological studies"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of epidemiological studies",
+    "value": "31 epidemiological studies",
+    "source": "This review of 107 experimental studies and 31 epidemiological studies"
+   }
+  ],
+  "227": [
+   {
+    "item": "N1",
+    "quantity": "pooled prevalence of hypertension",
+    "value": "16% (95% CI: 8.9–24.6%)",
+    "source": "The pooled prevalence of hypertension in children and adolescents with Turner syndrome was 16% (95% CI: 8.9–24.6%)"
+   },
+   {
+    "item": "N2",
+    "quantity": "prevalence by 24-h ABPM",
+    "value": "21.1%, 95% CI: 15.2–27.6%",
+    "source": "24-h ABPM detected higher prevalence (21.1%, 95% CI: 15.2–27.6%)"
+   },
+   {
+    "item": "N3",
+    "quantity": "prevalence by other methods",
+    "value": "13.5%, 95% CI: 5.2–24.4%",
+    "source": "compared to other methods (13.5%, 95% CI: 5.2–24.4%)"
+   },
+   {
+    "item": "N4",
+    "quantity": "abnormal nocturnal BP pattern (non-dippers)",
+    "value": "Up to 57%",
+    "source": "Up to 57% of TS patients show abnormal nocturnal blood pressure patterns ('non-dippers')"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included studies",
+    "value": "17 studies",
+    "source": "based on 17 studies (n=1,948) with significant heterogeneity"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of participants",
+    "value": "n=1,948",
+    "source": "based on 17 studies (n=1,948) with significant heterogeneity"
+   }
+  ],
+  "250": [
+   {
+    "item": "N1",
+    "quantity": "ECT vs placebo response, OR",
+    "value": "OR=12.86, 95%CI: 4.07-40.63",
+    "source": "ECT (OR=12.86, 95%CI: 4.07-40.63)"
+   },
+   {
+    "item": "N2",
+    "quantity": "aripiprazole vs placebo response, OR",
+    "value": "OR=1.9, 95%CI: 1.25-2.91",
+    "source": "and aripiprazole (OR=1.9, 95%CI: 1.25-2.91)"
+   },
+   {
+    "item": "N3",
+    "quantity": "heterogeneity",
+    "value": "I²=47.3%",
+    "source": "with moderate heterogeneity (I²=47.3%)"
+   },
+   {
+    "item": "N4",
+    "quantity": "treatments significantly more effective than placebo",
+    "value": "six of 25 treatments",
+    "source": "found six of 25 treatments significantly more effective than placebo for TRD"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included RCTs",
+    "value": "69 RCTs",
+    "source": "This NMA of 69 RCTs (n=10,285)"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of participants",
+    "value": "n=10,285",
+    "source": "This NMA of 69 RCTs (n=10,285)"
+   }
+  ],
+  "255": [
+   {
+    "item": "N1",
+    "quantity": "pooled remission rate",
+    "value": "32.2% (95% CI: 26.1%-39.0%)",
+    "source": "showed a pooled remission rate of only 32.2% (95% CI: 26.1%-39.0%, k=23, n=1478)"
+   },
+   {
+    "item": "N2",
+    "quantity": "response rate",
+    "value": "45.3% (95% CI: 39.0%-51.7%)",
+    "source": "Response rate was 45.3% (95% CI: 39.0%-51.7%)"
+   },
+   {
+    "item": "N3",
+    "quantity": "switching to brief-pulse ECT",
+    "value": "28.1%",
+    "source": "28.1% of patients required switching to brief-pulse ECT due to inadequate response"
+   },
+   {
+    "item": "N4",
+    "quantity": "six-month relapse rate among remitters",
+    "value": "44.1% (95% CI: 34.4%-54.3%)",
+    "source": "Six-month relapse rate among remitters was 44.1% (95% CI: 34.4%-54.3%)"
+   },
+   {
+    "item": "N5",
+    "quantity": "remission rates of two outlier studies",
+    "value": "73% and 61.7%",
+    "source": "Two outlier studies with unusually high remission rates (73% and 61.7%) were identified"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of included studies",
+    "value": "k=23",
+    "source": "(95% CI: 26.1%-39.0%, k=23, n=1478)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of participants",
+    "value": "n=1478",
+    "source": "(95% CI: 26.1%-39.0%, k=23, n=1478)"
+   }
+  ],
+  "272": [
+   {
+    "item": "N1",
+    "quantity": "PII and global cognition, r",
+    "value": "r=-0.076, p=0.003, I²=77.4%",
+    "source": "(PII: r=-0.076, p=0.003, I²=77.4%"
+   },
+   {
+    "item": "N2",
+    "quantity": "AII and global cognition, r",
+    "value": "r=0.067, p=0.334, I²=38.0%",
+    "source": "AII: r=0.067, p=0.334, I²=38.0%)"
+   },
+   {
+    "item": "N3",
+    "quantity": "magnitude of all effect sizes",
+    "value": "|r|<0.10",
+    "source": "with all effect sizes |r|<0.10"
+   },
+   {
+    "item": "N4",
+    "quantity": "CRP in schizophrenia, r",
+    "value": "r=0.13",
+    "source": "(r=0.13 for CRP in schizophrenia)"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included studies",
+    "value": "75 studies",
+    "source": "based on 75 studies (n=29,104)"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of participants",
+    "value": "n=29,104",
+    "source": "based on 75 studies (n=29,104)"
+   }
+  ],
+  "288": [
+   {
+    "item": "N1",
+    "quantity": "studies finding improvement with healthy diet",
+    "value": "8 out of 9 studies",
+    "source": "8 out of 9 studies found that adopting a healthy diet"
+   },
+   {
+    "item": "N2",
+    "quantity": "reduction in gingival bleeding (Woelber et al.)",
+    "value": "40%",
+    "source": "Woelber et al. reported 40% reduction in gingival bleeding with low inflammatory diet"
+   },
+   {
+    "item": "N3",
+    "quantity": "reduction in BOP (Bartha et al.)",
+    "value": "11%",
+    "source": "Bartha et al. reported 11% reduction in BOP"
+   },
+   {
+    "item": "N4",
+    "quantity": "higher likelihood of periodontitis with pro-inflammatory diet (Li et al.)",
+    "value": "53% more likely",
+    "source": "participants on pro-inflammatory diet were 53% more likely to have periodontitis"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of included studies",
+    "value": "9 studies",
+    "source": "8 out of 9 studies found that adopting a healthy diet"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of RCTs",
+    "value": "4 RCTs",
+    "source": "Study designs included 4 RCTs, 1 controlled trial, and 4 observational cohort studies"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of controlled trials",
+    "value": "1 controlled trial",
+    "source": "Study designs included 4 RCTs, 1 controlled trial, and 4 observational cohort studies"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of observational cohort studies",
+    "value": "4 observational cohort studies",
+    "source": "Study designs included 4 RCTs, 1 controlled trial, and 4 observational cohort studies"
+   }
+  ],
+  "301": [
+   {
+    "item": "N1",
+    "quantity": "care-seeking from health facilities, RR",
+    "value": "RR=1.35, 95% CI: 1.15 to 1.58",
+    "source": "(RR=1.35, 95% CI: 1.15 to 1.58) based on 6 RCTs (n=9,158)"
+   },
+   {
+    "item": "N2",
+    "quantity": "sensitivity to identify serious illness",
+    "value": "33.3% to 90.5%",
+    "source": "Sensitivity to identify serious illness ranged from 33.3% to 90.5%"
+   },
+   {
+    "item": "N3",
+    "quantity": "specificity to identify serious illness",
+    "value": "75.61% to 98.4%",
+    "source": "specificity from 75.61% to 98.4%"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of included RCTs",
+    "value": "6 RCTs",
+    "source": "based on 6 RCTs (n=9,158)"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of participants",
+    "value": "n=9,158",
+    "source": "based on 6 RCTs (n=9,158)"
+   }
+  ],
+  "331": [
+   {
+    "item": "N1",
+    "quantity": "neuromodulation vs conservative/minimal invasive options, SMD",
+    "value": "SMD=0.45, 95%CI: 0.14-0.76, p=0.004",
+    "source": "versus combined conservative/minimal invasive options (SMD=0.45, 95%CI: 0.14-0.76, p=0.004)"
+   },
+   {
+    "item": "N2",
+    "quantity": "neuromodulation vs placebo/sham, SMD",
+    "value": "SMD=0.36, 95%CI: 0.18-0.53, p<0.0001",
+    "source": "versus placebo/sham (SMD=0.36, 95%CI: 0.18-0.53, p<0.0001)"
+   },
+   {
+    "item": "N3",
+    "quantity": "included studies evaluating neuromodulation",
+    "value": "51%",
+    "source": "51% of included studies evaluated neuromodulation techniques"
+   },
+   {
+    "item": "N4",
+    "quantity": "studies at high risk of bias",
+    "value": "65.3%",
+    "source": "High risk of bias was indicated for 65.3% of the studies"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of studies in systematic review",
+    "value": "49 studies",
+    "source": "49 studies included in systematic review, 13 in network meta-analysis"
+   },
+   {
+    "item": "N6",
+    "quantity": "number of RCTs in network meta-analysis",
+    "value": "13 RCTs",
+    "source": "based on 13 RCTs in the network meta-analysis"
+   }
+  ],
+  "347": [
+   {
+    "item": "N1",
+    "quantity": "basal free intracellular calcium, effect size",
+    "value": "0.55 (estimated 29% elevation)",
+    "source": "elevated in bipolar disorder with a medium effect size of 0.55 (estimated 29% elevation)"
+   },
+   {
+    "item": "N2",
+    "quantity": "stimulated calcium response, effect size",
+    "value": "0.63 (estimated 25% elevation)",
+    "source": "stimulated calcium response shows an effect size of 0.63 (estimated 25% elevation)"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included studies",
+    "value": "21 studies",
+    "source": "based on 21 studies with up to 642 patients and 404 controls"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of patients",
+    "value": "up to 642 patients",
+    "source": "based on 21 studies with up to 642 patients and 404 controls"
+   },
+   {
+    "item": "N5",
+    "quantity": "number of controls",
+    "value": "404 controls",
+    "source": "based on 21 studies with up to 642 patients and 404 controls"
+   }
+  ],
+  "358": [
+   {
+    "item": "N1",
+    "quantity": "cortical dopamine after acute ketamine, Hedge's g",
+    "value": "Hedge's g=1.33, P<0.01",
+    "source": "increases dopamine levels in the cortex (Hedge's g=1.33, P<0.01)"
+   },
+   {
+    "item": "N2",
+    "quantity": "striatal dopamine after acute ketamine, Hedge's g",
+    "value": "Hedge's g=0.57, P<0.05",
+    "source": "striatum (Hedge's g=0.57, P<0.05)"
+   },
+   {
+    "item": "N3",
+    "quantity": "nucleus accumbens dopamine after acute ketamine, Hedge's g",
+    "value": "Hedge's g=1.30, P<0.05",
+    "source": "and nucleus accumbens (Hedge's g=1.30, P<0.05)"
+   },
+   {
+    "item": "N4",
+    "quantity": "dopamine neuron population activity increase",
+    "value": "62-180%",
+    "source": "with 62-180% increases in dopamine neuron population activity"
+   },
+   {
+    "item": "N5",
+    "quantity": "in vivo studies, effect size",
+    "value": "g=1.93",
+    "source": "In vivo studies showed larger effects (g=1.93)"
+   },
+   {
+    "item": "N6",
+    "quantity": "ex vivo studies, effect size",
+    "value": "g=0.50",
+    "source": "compared to ex vivo studies (g=0.50)"
+   },
+   {
+    "item": "N7",
+    "quantity": "cortical dopamine increase after chronic ketamine",
+    "value": "88-180%",
+    "source": "Chronic ketamine administration showed consistent cortical dopamine increases (88-180%)"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of included studies",
+    "value": "40 studies",
+    "source": "based on 40 studies"
+   }
+  ],
+  "391": [
+   {
+    "item": "N1",
+    "quantity": "post-treatment control frequency",
+    "value": "4% (n=14)",
+    "source": "Post-treatment control (PTC) defined as pVL <50 copies/mL at day 84 occurred in 4% (n=14) of 382 participants"
+   },
+   {
+    "item": "N2",
+    "quantity": "PTC in early-ART",
+    "value": "6%",
+    "source": "with higher rates in early-ART (6%) vs late-ART (1%)"
+   },
+   {
+    "item": "N3",
+    "quantity": "PTC in late-ART",
+    "value": "1%",
+    "source": "with higher rates in early-ART (6%) vs late-ART (1%)"
+   },
+   {
+    "item": "N4",
+    "quantity": "median time to pVL >50 copies/mL",
+    "value": "16 days (IQR:13-25)",
+    "source": "median time to initial viremia >50 copies/mL was 16 days (IQR:13-25) after ATI"
+   },
+   {
+    "item": "N5",
+    "quantity": "median time to pVL >400 copies/mL",
+    "value": "21 days (IQR:15-28)",
+    "source": "Median time to pVL >50, >400, and >10,000 copies/mL was 16 days (IQR:13-25), 21 days (IQR:15-28), and 32 days (IQR:20-35)"
+   },
+   {
+    "item": "N6",
+    "quantity": "median time to pVL >10,000 copies/mL",
+    "value": "32 days (IQR:20-35)",
+    "source": "Median time to pVL >50, >400, and >10,000 copies/mL was 16 days (IQR:13-25), 21 days (IQR:15-28), and 32 days (IQR:20-35)"
+   },
+   {
+    "item": "N7",
+    "quantity": "PTC when viraemic peak exceeds 10,000 copies/mL",
+    "value": "0.5%",
+    "source": "PTC is rare (0.5%) when viraemic peak exceeds 10,000 copies/mL"
+   },
+   {
+    "item": "N8",
+    "quantity": "number of participants",
+    "value": "382 participants",
+    "source": "occurred in 4% (n=14) of 382 participants"
+   }
+  ],
+  "405": [],
+  "436": [
+   {
+    "item": "N1",
+    "quantity": "medication errors with electronic interventions, RR",
+    "value": "RR=0.85, 95% CI: 0.77-0.94",
+    "source": "a 15% reduction in risk of medication errors (RR=0.85, 95% CI: 0.77-0.94)"
+   },
+   {
+    "item": "N2",
+    "quantity": "reduction in risk of medication errors",
+    "value": "15%",
+    "source": "Electronic interventions were associated with a 15% reduction in risk of medication errors"
+   },
+   {
+    "item": "N3",
+    "quantity": "number of included studies",
+    "value": "12 studies",
+    "source": "based on 12 studies (9 after addressing heterogeneity)"
+   },
+   {
+    "item": "N4",
+    "quantity": "number of studies after addressing heterogeneity",
+    "value": "9",
+    "source": "based on 12 studies (9 after addressing heterogeneity)"
+   }
+  ],
+  "453": [
+   {
+    "item": "N1",
+    "quantity": "HCC, statin vs no statin, HR",
+    "value": "HR=0.56, p<0.001",
+    "source": "including HCC (HR=0.56, p<0.001)"
+   },
+   {
+    "item": "N2",
+    "quantity": "all-cause mortality, HR",
+    "value": "HR=0.63, p<0.001",
+    "source": "all-cause mortality (HR=0.63, p<0.001)"
+   },
+   {
+    "item": "N3",
+    "quantity": "cirrhosis, HR",
+    "value": "HR=0.54, p<0.001",
+    "source": "cirrhosis (HR=0.54, p<0.001)"
+   },
+   {
+    "item": "N4",
+    "quantity": "cirrhosis decompensation, HR",
+    "value": "HR=0.54, p<0.001",
+    "source": "and cirrhosis decompensation (HR=0.54, p<0.001)"
+   },
+   {
+    "item": "N5",
+    "quantity": "HCC with lipophilic statins, HR",
+    "value": "HR=0.56, 95% CI: 0.40-0.80",
+    "source": "Lipophilic statins were particularly effective in reducing HCC incidence (HR=0.56, 95% CI: 0.40-0.80)"
+   },
+   {
+    "item": "N6",
+    "quantity": "HCC with hydrophilic statins, HR",
+    "value": "HR=0.83, 95% CI: 0.63-1.10",
+    "source": "hydrophilic statins showed no significant benefit (HR=0.83, 95% CI: 0.63-1.10)"
+   },
+   {
+    "item": "N7",
+    "quantity": "number of included cohort studies",
+    "value": "17 cohort studies",
+    "source": "based on 17 cohort studies"
+   }
+  ]
+ }
+}

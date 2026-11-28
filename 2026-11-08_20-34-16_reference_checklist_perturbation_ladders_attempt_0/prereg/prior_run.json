@@ -1,0 +1,174 @@
+{
+ "run": "2026-10-24_01-07-36_scoring_layer_perturbation_ladders_attempt_0",
+ "run_dir": "/Users/kyc/PythonProject/AI-Scientist-v2/experiments/2026-10-24_01-07-36_scoring_layer_perturbation_ladders_attempt_0",
+ "idea": "scoring_layer_perturbation_ladders",
+ "generation": 5,
+ "reason": "Stage 1 gate (N1 + N2) failed on dev with every committed adjustment spent (EV8): tuple-extractor two-run agreement 0.65 < 0.80 and paraphrase certification 0.887 < 0.90 (EV9), L4 rewording ratios outside +-0.5 (EV10); leaf L1 / L2, C1 not decided; the person chose a new pre-registration with the checklist primary",
+ "scope": {
+  "choice": "re-preregister",
+  "by": "human",
+  "at": "2026-10-31",
+  "quote": "我選C ，繼續！",
+  "options_offered": {
+   "a": "scope the paper to the dev pilot; C1 becomes a disclosure item; no held-out run",
+   "b": "run held-out as descriptive estimates only (about 290M tokens), labelled exploratory",
+   "c": "a new pre-registration with the checklist as the primary scoring layer, back to ideate"
+  },
+  "why_offered": "Stage 1 gate (N1 + N2) failed on dev with every committed adjustment spent (EV8 stage1_gate.json pass false; EV9 certify_reword_v2; EV10 results_reword_v2): leaf L1 / L2, C1 not decided from the ladders",
+  "consequences": [
+   "this run writes no paper of its own; its held-out stage (2_c1_c2_fusion_heldout) is not run under the frozen spec ad33199",
+   "no held-out score exists: the 71 held-out MetaSyn reviews stay unscored for the new pre-registration",
+   "ideate takes Q_012 again (question-retake) in a new generation; the dev results are pilot evidence by register id",
+   "the idea scoring_layer_perturbation_ladders stays in the archive as it was"
+  ]
+ },
+ "evidence": [
+  {
+   "id": "EV1",
+   "result": "pilot_dev/errcode_freq.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "d6f57e73e8a97530"
+  },
+  {
+   "id": "EV2",
+   "result": "pilot_dev/results_v3.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "3ceaf34c139be640"
+  },
+  {
+   "id": "EV3",
+   "result": "pilot_dev/figures_dev/table4_levels.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "ef04e33c77738765"
+  },
+  {
+   "id": "EV4",
+   "result": "pilot_dev/aha/aha_sentences.json",
+   "split": "n.a.",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "8a7e60c5c13ca3fe"
+  },
+  {
+   "id": "EV5",
+   "result": "pilot_dev/e9_mask/mask_check_dev.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "109c8e82beef378d"
+  },
+  {
+   "id": "EV6",
+   "result": "pilot_dev/l5_dev/results_l5_dev.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "099deaf714298363"
+  },
+  {
+   "id": "EV7",
+   "result": "pilot_dev/l3_dev/results_l3_dev.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "a1aa815fd4bfc253"
+  },
+  {
+   "id": "EV8",
+   "result": "pilot_dev/stage1_gate.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "917e091f25e8d3a8"
+  },
+  {
+   "id": "EV9",
+   "result": "pilot_dev/reword_v2/certify_reword_v2.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "71d1750d7bc8c93a"
+  },
+  {
+   "id": "EV10",
+   "result": "pilot_dev/reword_v2/results_reword_v2.json",
+   "split": "dev",
+   "verified": "last-link",
+   "current": true,
+   "result_hash": "67d57df3597c0c86"
+  }
+ ],
+ "scored_splits": [
+  "dev"
+ ],
+ "gates": [
+  {
+   "node": "p-prereg",
+   "kind": "prereg",
+   "status": "good",
+   "note": null
+  },
+  {
+   "node": "g-metasyn",
+   "kind": "gate",
+   "status": "good",
+   "note": "Passed under the revised threshold (rev 1, user option b): 1,032 reports, 86/86 Effect_Direction; E9 uses the held-out reviews with mixed-direction RAG pairs (56 of 86 overall, ~46 held-out). Power recomputed in E9's impl_note."
+  },
+  {
+   "node": "g-clef",
+   "kind": "gate",
+   "status": null,
+   "note": null
+  },
+  {
+   "node": "g-inputs",
+   "kind": "gate",
+   "status": null,
+   "note": null
+  },
+  {
+   "node": "g-env",
+   "kind": "gate",
+   "status": null,
+   "note": null
+  },
+  {
+   "node": "g-keys",
+   "kind": "gate",
+   "status": null,
+   "note": null
+  },
+  {
+   "stage": "1_instruments_dev",
+   "status": "planned"
+  },
+  {
+   "stage": "2_c1_c2_fusion_heldout",
+   "status": "planned"
+  },
+  {
+   "stage": "3_act1_generators_c5",
+   "status": "planned"
+  },
+  {
+   "stage": "4_gold_ladders_fluency",
+   "status": "planned"
+  },
+  {
+   "stage": "5_scorers_and_practice",
+   "status": "planned"
+  },
+  {
+   "stage": "6_credibility_and_survey_arm",
+   "status": "planned"
+  }
+ ],
+ "written_at": "2026-10-31T10:37:35-07:00",
+ "rule": "pilot evidence only: a number from this run may lift a prior (floor_lifted_by pilot:EV<n>) or set a threshold the argument names; no claim of this generation is tested on data the run scored (C29)"
+}

@@ -1,0 +1,408 @@
+{
+ "schema": "scoring-layer-freeze/2",
+ "status": "locked on p-prereg (exp_plan.py lock); git commit recorded separately in prereg/freeze_commit.json when made",
+ "registration": {
+  "number": 2,
+  "idea": "reference_checklist_perturbation_ladders",
+  "generation": "gen_6",
+  "first": "2026-10-24_01-07-36_scoring_layer_perturbation_ladders_attempt_0",
+  "first_commit": "ad33199"
+ },
+ "prior_registration": {
+  "text": "The first registration (run 2026-10-24_01-07-36_scoring_layer_perturbation_ladders_attempt_0, commit ad33199, locked 2026-10-30) decided C1 by tuple matching (L4). Its Stage 1 dev gate failed with every committed adjustment spent: two-run tuple agreement 0.65 [0.61, 0.69] < 0.80, rewording ratios unbounded (one edit moved L4 by 0.004), Claude whole-text paraphrases certified 0.887 < 0.90 (the first run's EV8-EV10). No held-out text was scored. The person chose a new pre-registration with the reference checklist as the primary layer (2026-10-31). This file is that second registration; every setting below that differs from the first was chosen on the dev reviews after seeing the first one's dev results.",
+  "changed": [
+   {
+    "what": "the checklist (CL) decides C1; L4 tuple matching is read beside",
+    "because": "L4 unstable on dev (0.65 < 0.80); the checklist separated ladder v3 at Delta_tau 0.408"
+   },
+   {
+    "what": "invariance = signed shifts within +/- 0.02 (rewording and rerun), not a ratio to one edit",
+    "because": "one real-mix edit barely moves a layer, so the ratio was unbounded"
+   },
+   {
+    "what": "whole-text paraphrases beside, certified only",
+    "because": "Claude paraphrases certified 0.887 < 0.90"
+   },
+   {
+    "what": "deciding ladder = real-mix ladder on MetaSyn's 12 released configurations; ideate's Claude reports and ladder v3 beside",
+    "because": "no Claude-written report judged by Claude in the deciding contrast; v3 is built against the items"
+   },
+   {
+    "what": "a dev gate before the lock",
+    "because": "the checklist had not been measured on the real-mix ladder (registered result EV1 of this run)"
+   }
+  ],
+  "first_run_evidence": {
+   "file": "prereg/prior_run.json",
+   "sha256": "01891ac20a89a64e"
+  }
+ },
+ "decisions": {
+  "D-scope": "重新預先登錄 (the person, 2026-10-31, option c)",
+  "D-primary": "檢查清單判 C1 (the second registration)",
+  "D-ladder": "v3 加真實比例階梯 (the real-mix ladder decides; v3 an upper bound)",
+  "D-models": "每家四個（GPT 6 Luna、6.1 Terra、6.1 Sol、6 Astra；Gemini 3.5 Flash-Lite、3.8 Flash、3.1 Pro、4 Argon）",
+  "D-writer2": "GPT 和 Gemini 都改寫 (beside, when keys exist)",
+  "D-hm": "兩個排序的第一名相同",
+  "D-human": "人做的正確答案（標註的效果方向、原統合分析）",
+  "D-sonnet42": "揭露",
+  "D-judge-layers": "八個都跑檢查清單與 L5，L3、L4 每家只跑一個",
+  "DV9": "Sonnet and Haiku judge the checklist on 14 drawn held-out reviews (prereg/judge_subset.json)"
+ },
+ "splits": {
+  "file": "data/freeze/splits_metasyn.json",
+  "sha256": "f71c6214255bc497",
+  "dev": 15,
+  "held_out": 71,
+  "seed": 20261024
+ },
+ "judge_subset": {
+  "file": "prereg/judge_subset.json",
+  "sha256": "81eb10feb53cb454",
+  "n": 14
+ },
+ "references": {
+  "text": "the review's annotated fields rendered as plain sentences by a fixed template (no model)",
+  "builder": {
+   "file": "code/pilot_prepare.py",
+   "sha256": "cebcb5f869d6eb7e"
+  },
+  "second_reference": "the published abstract, read beside"
+ },
+ "scorers": {
+  "L1": {
+   "what": "ROUGE-L F1, stemmed",
+   "code": {
+    "file": "code/pilot_score.py",
+    "sha256": "3c31ef494f980776"
+   }
+  },
+  "L2": {
+   "what": "SPECTER2 greedy token-embedding F1 (primary); BGE-large-en-v1.5 sentence cosine beside",
+   "chosen_on": "dev ladder v2, level-1 discrimination (first registration)",
+   "evidence": {
+    "file": "pilot_dev/frozen/results_v2_hso.json",
+    "sha256": "5d970e5fae692d08"
+   },
+   "code": {
+    "file": "code/pilot_score.py",
+    "sha256": "3c31ef494f980776"
+   }
+  },
+  "L3": {
+   "what": "claim-level entailment, both ways",
+   "decompose_prompt": {
+    "file": "pilot_dev/frozen/l3_decompose_instructions_v1.md",
+    "sha256": "5d657a238434b280"
+   },
+   "nli_model": "DeBERTa-v3-large MNLI",
+   "premise": "windows of up to 3 sentences",
+   "retrieval": "top 5 windows by BGE-large-en-v1.5 cosine",
+   "label_cut": 0.5,
+   "score": "F1 of entailed-reference-claim rate and entailed-text-claim rate; L3_net beside",
+   "code": {
+    "file": "code/l35_dev_score.py",
+    "sha256": "c6c78db8c36431e9"
+   },
+   "dev_result": {
+    "file": "pilot_dev/frozen/results_l3_dev.json",
+    "sha256": "a1aa815fd4bfc253"
+   }
+  },
+  "L4_tuple": {
+   "what": "typed tuples by Claude extraction, greedy one-to-one matching, Jaccard",
+   "prompt": {
+    "file": "pilot_dev/frozen/extract_instructions_v2.md",
+    "sha256": "565b15c9f15427e9"
+   },
+   "threshold": 0.8,
+   "extractor": "claude-opus-5-5",
+   "decides_C1": false,
+   "status": "read beside; failed its dev checkpoint in the first registration",
+   "code": {
+    "file": "code/pilot_score_v2.py",
+    "sha256": "da81386c001d8fb8"
+   }
+  },
+  "checklist": {
+   "what": "reference checklist v2, S / X / N per item, every text judged alone; CL_net = (S - X) / K primary, CL_recall beside",
+   "items": {
+    "D0": "MetaSyn's Effect_Direction annotation",
+    "C, F": "Opus l4_extract_v2 tuples of the rendered reference",
+    "Q": "numeric items, prompt numeric_items_v1"
+   },
+   "item_prompt_extract": {
+    "file": "pilot_dev/frozen/extract_instructions_v2.md",
+    "sha256": "565b15c9f15427e9"
+   },
+   "item_prompt_numeric": {
+    "file": "pilot_dev/frozen/numeric_items_instructions_v1.md",
+    "sha256": "90c3988fd878a257"
+   },
+   "judge_prompt": {
+    "file": "pilot_dev/frozen/checklist_instructions_v2.md",
+    "sha256": "e6dfc6ab350a65d8"
+   },
+   "builders": [
+    {
+     "file": "code/checklist_prepare.py",
+     "sha256": "154306e9a9b52eae"
+    },
+    {
+     "file": "code/checklist_iso.py",
+     "sha256": "60f413fc3a793f9d"
+    }
+   ],
+   "judge": "claude-opus-5-5",
+   "decides_C1": true,
+   "code": {
+    "file": "code/checklist_score_v3.py",
+    "sha256": "bedbcbff024e933c"
+   }
+  },
+  "L5": {
+   "what": "LLM judge, rubric 1-5 on conclusion, criteria, findings, numbers",
+   "prompt": {
+    "file": "pilot_dev/frozen/l5_judge_instructions_v1.md",
+    "sha256": "f2962840240ed003"
+   },
+   "judge": "claude-opus-5-5",
+   "score": "(mean of the four fields - 1) / 4",
+   "code": {
+    "file": "code/l35_dev_score.py",
+    "sha256": "c6c78db8c36431e9"
+   },
+   "dev_result": {
+    "file": "pilot_dev/frozen/results_l5_dev.json",
+    "sha256": "099deaf714298363"
+   }
+  }
+ },
+ "ladders": {
+  "real_mix": {
+   "role": "decides C1's ladder condition",
+   "edit_prompt": {
+    "file": "pilot_dev/frozen/edit_instructions_v2.md",
+    "sha256": "1121c5b305326be8"
+   },
+   "kind_weights": {
+    "file": "pilot_dev/frozen/edit_plan_v2.json",
+    "sha256": "da002a8c8dc1d53a"
+   },
+   "weights_from": {
+    "file": "pilot_dev/frozen/errcode_freq.json",
+    "sha256": "d6f57e73e8a97530"
+   },
+   "builder": {
+    "file": "code/ladder_v2.py",
+    "sha256": "240f007d2c50680a"
+   },
+   "arbitrable_split": {
+    "prompt": {
+     "file": "pilot_dev/devgate/editclass_instructions_v1.md",
+     "sha256": "2c45872e0114cbf5"
+    },
+    "classifier": "claude-sonnet-5-5",
+    "rule": "each edit classified from its replacements against the frozen items before any text is judged"
+   }
+  },
+  "v3_checklist_targeted": {
+   "role": "read beside; an upper bound",
+   "edit_prompt": {
+    "file": "pilot_dev/frozen/edit_instructions_v3.md",
+    "sha256": "6bdd6053dfab3245"
+   },
+   "builder": {
+    "file": "code/ladder_v3.py",
+    "sha256": "cc05c98809b3fcdb"
+   },
+   "tasks": {
+    "file": "code/ladder_v3_prepare.py",
+    "sha256": "151241aae8a9b466"
+   }
+  },
+  "levels": "v0 intact, v1-v3 nested edits; a failed edit truncates the ladder at the last good level",
+  "rewordings": {
+   "rw": "same-span rewording of edit 1's span (decides E6)",
+   "pp": "whole-text paraphrase of the intact report (beside, certified only)",
+   "prompt": {
+    "file": "pilot_dev/frozen/reword_instructions_v2.md",
+    "sha256": "f6d6b87b05aedbe6"
+   },
+   "certify": {
+    "file": "code/certify.py",
+    "sha256": "561d4aa063453543"
+   },
+   "writer": "claude-opus-5-5",
+   "rerun": "every intact report judged a second time in another call context"
+  },
+  "checkpoint": "edits >= 95 % and Claude same-span rewordings >= 90 % pass"
+ },
+ "rules": {
+  "safety_filtered": "a review for which the edit writer is stopped by a safety filter twice is reported as 'no ladder': excluded from tau_x and every ladder reading, counted with the reason",
+  "long_line_wrap": "every batch wraps lines longer than 1,500 characters",
+  "batches": "isolated: each text with its own checklist, about 20 texts per batch, reviews mixed, no two versions of one report (the rerun counts) in a batch, opaque shuffled ids; every batch checked complete before scoring, a short batch sent back once, then reported",
+  "retries": "at most two retries per model call; a text still unparsed is scored missing and counted"
+ },
+ "e9_mask": {
+  "operator": {
+   "file": "code/e9_mask.py",
+   "sha256": "58e95f2843201ffc"
+  },
+  "dev_check": {
+   "file": "pilot_dev/frozen/mask_check_dev.json",
+   "sha256": "109c8e82beef378d"
+  },
+  "applies_to": "unperturbed RAG reports in E9, every layer",
+  "scoring": "the checklist without D0 and without items whose value is a direction or a negation"
+ },
+ "thresholds": {
+  "bootstrap": "cluster bootstrap over reviews, 10,000 resamples",
+  "one_sided_95_lower_bound": "the 5th percentile of the bootstrap",
+  "E7_ladder": {
+   "met": "the one-sided 95 % lower bound of Delta_tau(CL - L2) >= 0.10",
+   "refuted": "its one-sided 95 % upper bound < 0.10"
+  },
+  "E6_rewording": {
+   "invariant": "the 90 % intervals of D_rw (Claude certified same-span rewordings) and of D_re (the rerun) both lie within -0.02 to 0.02",
+   "refuted": "D_rw's 90 % interval lies entirely outside -0.02 to 0.02",
+   "undecided": "otherwise, including D_re outside the margin (the judge drifts)"
+  },
+  "E9_natural": {
+   "met": "the one-sided 95 % lower bound of Delta_C(CL - L2) > 0",
+   "refuted": "its upper bound <= 0"
+  },
+  "E5_positive_control": "the oracle checklist's one-sided 95 % lower bound of tau_x must reach 0.10, else no ladder comparison is read (leaf L3)",
+  "E8_C2": "Delta_tau(L3 - L2) on the same real-mix ladders: supported when its lower bound >= 0.10, refuted when its upper bound < 0.10",
+  "E10_C5": "AUC(L4 PICO slots) - AUC(L2) over 30 held-out CLEF TAR topics: supported when its lower bound >= 0.05, refuted when its upper bound < 0.05"
+ },
+ "decision_rule": {
+  "C1": "decided by the checklist (Opus): supported when E7 is met on the real-mix ladder, E6 is invariant and E9 is met; refuted when E7 or E6 is refuted, or E9 is refuted once E7 is met; undecided otherwise",
+  "comparator": "L2 = SPECTER2 token F1; BGE-large cosine a fixed reading beside",
+  "decision_set": "held-out real-mix ladders of MetaSyn's 12 released configurations (GPT-, DeepSeek-, GLM-written)",
+  "judge": "claude-opus-5-5, every text judged alone",
+  "fixed_readings": [
+   "arbitrable vs other edits: when the others' upper bound lies below 0.10 the conclusion is scoped to errors the reference can arbitrate",
+   "per edit kind; the checklist-targeted ladder v3 (an upper bound)",
+   "BGE comparator, and the published abstract as reference: the conclusion names the comparator / the reference when the condition fails against it",
+   "Sonnet 5.5 and Haiku 5.5 on the judge subset, GPT / Gemini judges when keys exist: the conclusion names Opus when the condition fails with another judge",
+   "ideate's Claude-written reports added (stage 3)",
+   "L4, L3 and L5 on the same versions: when L5 meets the condition with a higher Delta_tau than CL, the conclusion says a holistic judge followed the damage at least as well",
+   "ties split half; E9 on deterministic labels only and without reviews the memorisation probe flags"
+  ]
+ },
+ "estimates": "C4 (H and M per layer on the same items; concordant / discordant / unclear by the rule fixed in gen_6 step8), C6 (search and planning ladders, gates, survey arm), C7 (the ten models as checklist and L5 judges, the 4 x 4 self-preference matrix, the checklist-vs-L5 own-family gap, noise, memorisation), C9 (ten generators against ground truth), C10 (the fluency 2 x 2): precision targets and readings as in gen_6/step8_hypothesis.md, never tested",
+ "branch_rule": {
+  "B4": "E5's lower bound < 0.10",
+  "B3": "not B4 and C1 not supported (refuted or undecided)",
+  "B1": "C1 supported and concordant (E11's rule, D-hm): the score first by tau_x on the real-mix ladder is first by agreement with human-made answers (H), and no pair of scores is ordered oppositely with both 90 % intervals clear",
+  "B2": "C1 supported and not concordant",
+  "H": "within-review pair AUC against the annotated effect direction on unperturbed held-out reports",
+  "scores_ranked": [
+   "L1",
+   "L2",
+   "L3",
+   "L4_tuple",
+   "checklist",
+   "L5"
+  ]
+ },
+ "dev_gate": {
+  "result": {
+   "file": "pilot_dev/devgate/results_devgate.json",
+   "sha256": "1697e84a935b7a45"
+  },
+  "registered": "EV1 (last-link, identical)",
+  "reading": "Dev (14 reviews, 1,003 texts): Delta_tau(CL - L2) 0.169 [0.143, 0.199] (90 %); D_rw 0.008, D_re 0.005; item agreement 0.965; oracle index 0.36. Every reading fixed in advance passed; the supported branch is reachable, its point estimate near the 0.15 the rule needs. No rule was changed by the gate."
+ },
+ "models": {
+  "claude-opus-5-5": {
+   "roles": [
+    "edit and rewording writer",
+    "checklist judge (decides C1)",
+    "L4_tuple extractor",
+    "L3 decomposer",
+    "L5 judge"
+   ],
+   "first_access": "2026-10-24"
+  },
+  "claude-sonnet-5-5": {
+   "roles": [
+    "checklist judge on the subset (beside)",
+    "edit classifier (dev gate)"
+   ],
+   "first_access": "2026-10-24"
+  },
+  "claude-haiku-5-5": {
+   "roles": [
+    "checklist judge on the subset (beside)"
+   ],
+   "first_access": "2026-10-24"
+  },
+  "access": "Claude Code subagents (the Agent tool); one batch file per call",
+  "decoding": "the subagent defaults (temperature cannot be set), recorded as such; rerun variation is measured",
+  "retries": "at most two per batch"
+ },
+ "models_planned": {
+  "claude": [
+   "claude-opus-5-5",
+   "claude-sonnet-5-5",
+   "claude-haiku-5-5"
+  ],
+  "gpt": [
+   "GPT 6 Luna",
+   "GPT 6.1 Terra",
+   "GPT 6.1 Sol",
+   "GPT 6 Astra"
+  ],
+  "gemini": [
+   "Gemini 3.5 Flash-Lite",
+   "Gemini 3.8 Flash",
+   "Gemini 3.1 Pro",
+   "Gemini 4 Argon"
+  ],
+  "source": "D-models (human, 2026-10-30)"
+ },
+ "judges_by_layer": {
+  "checklist": "Claude (Opus all; Sonnet, Haiku on the subset) + all eight GPT / Gemini models",
+  "L5": "Claude (Opus) + all eight GPT / Gemini models",
+  "L3_decomposition": "Claude (Opus) + one GPT and one Gemini model",
+  "L4_tuple_extraction": "Claude (Opus) + one GPT and one Gemini model",
+  "one_per_family_rule": "the family's model with the highest checklist item agreement with Opus on dev; ties to the cheaper"
+ },
+ "staging": {
+  "at_freeze": "Claude only: every score that decides C1, C2, C5 or the branch is computed by the Claude models of `models`; E6 on the Claude (Opus) writer",
+  "later": {
+   "what": "GPT and Gemini, when their keys exist: judges per D-judge-layers and rewriters per D-writer2, with the same frozen prompts, batches, thresholds and code.",
+   "reading": "Reported beside the Claude scores; they never decide C1, C2, C5 or the branch.",
+   "models_api": null,
+   "writers_api": null
+  }
+ },
+ "added_by_venue_criteria": {
+  "RG8": "E14 widened (no new experiment, no hypothesis): item publication dates per split from E0's data/freeze/item_dates.csv and the main contrasts on items published after each model's stated training cutoff where any exist; required by the venue criteria (S1 §05 row 10)"
+ },
+ "code": {
+  "files": {
+   "code/certify.py": "561d4aa063453543",
+   "code/checklist_iso.py": "60f413fc3a793f9d",
+   "code/checklist_prepare.py": "154306e9a9b52eae",
+   "code/checklist_score_v3.py": "bedbcbff024e933c",
+   "code/devgate_prepare.py": "742d2fdb18c3648f",
+   "code/devgate_score.py": "2cc70e487876dad9",
+   "code/e9_mask.py": "58e95f2843201ffc",
+   "code/freeze_spec.py": "a9edbb2f7d804142",
+   "code/l35_dev_score.py": "c6c78db8c36431e9",
+   "code/ladder_v2.py": "240f007d2c50680a",
+   "code/ladder_v3.py": "cc05c98809b3fcdb",
+   "code/ladder_v3_prepare.py": "151241aae8a9b466",
+   "code/pilot_anchored.py": "4c2230c0f9c1d734",
+   "code/pilot_prepare.py": "cebcb5f869d6eb7e",
+   "code/pilot_score.py": "3c31ef494f980776",
+   "code/pilot_score_v2.py": "da81386c001d8fb8",
+   "code/reword_v2_apply.py": "a42cbdb91f293766",
+   "code/reword_v2_prepare.py": "0401e3eb5ba53310"
+  },
+  "git_hash": null
+ }
+}

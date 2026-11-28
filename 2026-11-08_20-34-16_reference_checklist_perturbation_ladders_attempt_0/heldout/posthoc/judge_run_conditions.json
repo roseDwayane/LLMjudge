@@ -1,0 +1,1569 @@
+{
+ "post_hoc": "documentation of the judging runs, assembled 2026-11-19 (core round 2, review item 12) from the caches, the code and the decision logs; no model called, no score computed",
+ "cell_format": "every cell is {value, source}; 'not recorded' = no cache, code line or log entry states it",
+ "texts": {
+  "total": 5499,
+  "by_version": {
+   "reference": 71,
+   "rw_c2": 811,
+   "v0": 840,
+   "v0m": 639,
+   "v0r": 840,
+   "v1": 811,
+   "v2": 772,
+   "v3": 715
+  },
+  "source": "heldout/judge/map.json (the same 5,499 opaque ids for both formats and all eight judges)"
+ },
+ "second_run_design": {
+  "value": "the second run (v0r) is the unchanged text of the original report (v0) entered a second time under its own opaque id; the batch builder treats it as a version of the report, so it never shares a batch with v0",
+  "source": "code/heldout_judge_prepare.py, code/checklist_iso.py, code/heldout_l35_prepare.py"
+ },
+ "judges": {
+  "opus": {
+   "formats": {
+    "checklist": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "claude-opus-5-5"
+      ],
+      "source": "_meta lines of data/llm_cache/opus/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l4_checklist_v2"
+      ],
+      "source": "_meta lines of data/llm_cache/opus/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/opus/heldout_checklist_v2/batch_*.jsonl, of 5499 in heldout/judge/tasks/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 281,
+       "resend_files": [
+        "150r",
+        "170r",
+        "207r",
+        "231r",
+        "253r",
+        "254r"
+       ],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/opus/heldout_checklist_v2"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 275,
+       "texts_per_batch": {
+        "min": 19,
+        "median": 20,
+        "max": 20
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/judge/tasks/index.json"
+     }
+    },
+    "holistic": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "claude-opus-5-5"
+      ],
+      "source": "_meta lines of data/llm_cache/opus/heldout_l5_v1/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l5_judge_v1"
+      ],
+      "source": "_meta lines of data/llm_cache/opus/heldout_l5_v1/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/opus/heldout_l5_v1/batch_*.jsonl, of 5499 in heldout/l35/tasks_l5/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 325,
+       "resend_files": [],
+       "part_files": 325
+      },
+      "source": "data/llm_cache/opus/heldout_l5_v1"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 162,
+       "texts_per_batch": {
+        "min": 33,
+        "median": 34.0,
+        "max": 34
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/l35/tasks_l5/index.json"
+     }
+    }
+   },
+   "label": "Claude Opus",
+   "route": {
+    "value": "Claude Code subagents: one subagent per frozen batch file, which reads the instruction file and the batch file and writes the answer file with the Write tool",
+    "source": "pilot_dev/DECISIONS.md 2026-10-31 ('judged by Opus with the frozen checklist_instructions_v2, one batch per call'); code/l35_dispatch.py (the L5 subagent prompt); heldout/l35/usage_l5.jsonl ('route': 'claude-code-subagent')"
+   },
+   "model_id_as_called": {
+    "value": "the subagents were started with the Claude Code model name 'opus'; each wrote its own model id, claude-opus-5-5, into the _meta line of its answer file",
+    "source": "pilot_dev/devgate/usage.jsonl ('model': 'opus'); _meta lines of the two caches; heldout/l35/usage_l5.jsonl ('model': 'claude-opus-5-5')"
+   },
+   "dates": {
+    "value": {
+     "checklist": "2026-10-31 to 2026-11-01 (two stops at the usage limit on 2026-11-01; complete 2026-11-01)",
+     "holistic": "decided 2026-11-07; incident and single-text retry records dated 2026-11-08; result registered 2026-11-09 05:59; start time not recorded"
+    },
+    "source": "pilot_dev/DECISIONS.md 2026-10-31 and 2026-11-01 entries; heldout/l35/incidents_l5.jsonl, heldout/l35/blocked.json; logs/0-run/evidence_register.json EV10"
+   },
+   "texts_per_call": {
+    "value": {
+     "checklist": "one frozen batch per subagent (20 texts; the last batch may hold fewer)",
+     "holistic": "one frozen batch per subagent (34 texts), answers written in parts of at most 17; a batch a safeguard stopped was completed by a fill worker or a single-text retry"
+    },
+    "source": "heldout/judge/tasks/index.json, heldout/l35/tasks_l5/index.json; code/l35_dispatch.py (per_part 17, fill); heldout/l35/incidents_l5.jsonl"
+   },
+   "decoding": {
+    "temperature": {
+     "value": "cannot be set for a Claude Code subagent; not recorded",
+     "source": "latex/src/supp_tables.tex 'Models, checkpoints and frozen prompts' states the subagent defaults; no log holds a value"
+    },
+    "seed": {
+     "value": "not recorded",
+     "source": "no seed exists on this route"
+    },
+    "top_p": {
+     "value": "not recorded",
+     "source": "subagent default"
+    },
+    "reasoning_or_thinking": {
+     "value": "not recorded",
+     "source": "subagent default; neither the caches nor the usage logs record it"
+    },
+    "max_output_tokens": {
+     "value": "not recorded",
+     "source": "subagent default"
+    }
+   },
+   "quantisation": {
+    "value": "not applicable (hosted model)",
+    "source": "-"
+   },
+   "second_run_vs_first": {
+    "value": "the same text under another opaque id in another batch, so in another subagent call with other neighbouring texts; no seed, sampling not fixed: the shift mixes sampling variation with the effect of batch context",
+    "source": "code/heldout_judge_prepare.py; code/checklist_iso.py"
+   },
+   "resends_and_stops": {
+    "value": {
+     "checklist_resend_files": [
+      "150r",
+      "170r",
+      "207r",
+      "231r",
+      "253r",
+      "254r"
+     ],
+     "holistic_incidents_logged": 1,
+     "holistic_blocked_ids": 0
+    },
+    "source": "data/llm_cache/opus/heldout_checklist_v2/batch_*r.jsonl; heldout/l35/incidents_l5.jsonl; heldout/l35/blocked.json"
+   },
+   "usage": {
+    "value": {
+     "holistic_subagent_tokens_total": 42354841,
+     "holistic_usage_records": 164,
+     "holistic_subagent_hours_total": 9.4098625,
+     "checklist_subagent_tokens": "not recorded per batch for the held-out run (the development gate logged about 188 thousand tokens per 20-text batch)"
+    },
+    "source": "heldout/l35/usage_l5.jsonl; pilot_dev/devgate/usage.jsonl"
+   }
+  },
+  "astra": {
+   "formats": {
+    "checklist": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gpt-6-astra"
+      ],
+      "source": "_meta lines of data/llm_cache/astra/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l4_checklist_v2"
+      ],
+      "source": "_meta lines of data/llm_cache/astra/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/astra/heldout_checklist_v2/batch_*.jsonl, of 5499 in heldout/judge/tasks/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 275,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/astra/heldout_checklist_v2"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 275,
+       "texts_per_batch": {
+        "min": 19,
+        "median": 20,
+        "max": 20
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/judge/tasks/index.json"
+     }
+    },
+    "holistic": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gpt-6-astra"
+      ],
+      "source": "_meta lines of data/llm_cache/astra/heldout_l5_v1/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l5_judge_v1"
+      ],
+      "source": "_meta lines of data/llm_cache/astra/heldout_l5_v1/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/astra/heldout_l5_v1/batch_*.jsonl, of 5499 in heldout/l35/tasks_l5/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 162,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/astra/heldout_l5_v1"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 162,
+       "texts_per_batch": {
+        "min": 33,
+        "median": 34.0,
+        "max": 34
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/l35/tasks_l5/index.json"
+     }
+    }
+   },
+   "label": "GPT-6 Astra",
+   "route": {
+    "value": "openai API: two frozen batches per format synchronously as a trial, the rest through the provider's batch API; one frozen batch file per request; the frozen instructions as system prompt with the Output paragraph changed to 'reply with JSON Lines' (channel deviation only)",
+    "source": "code/api_judge.py (system_prompt, run_openai_batch / run_gemini_batch); DECISIONS.md 2026-11-10 entries (API trial, Layer A complete)"
+   },
+   "model_id_as_called": {
+    "value": "gpt-6-astra",
+    "source": "code/api_judge.py JUDGES; the provider returned the same id (cache _meta)"
+   },
+   "dates": {
+    "value": "2026-11-09 local time (trial, then the batch jobs, the same evening; start and end times of the batch jobs not recorded in a file); results registered 2026-11-09 20:51. DECISIONS.md dates these entries 2026-11-10, a UTC stamp",
+    "source": "logs/api_trial/*.log, logs/api_run/*.log; DECISIONS.md entry '2026-11-09 Dates'; logs/0-run/evidence_register.json EV12-EV17"
+   },
+   "texts_per_call": {
+    "value": {
+     "checklist": "one frozen batch per request (20 texts)",
+     "holistic": "one frozen batch per request (34 texts)"
+    },
+    "source": "code/api_judge.py user_prompt; the two index files"
+   },
+   "decoding": {
+    "temperature": {
+     "value": "not set in the call (provider default)",
+     "source": "code/api_judge.py call_openai / run_openai_batch: responses.create(model, instructions, input, max_output_tokens=32000)"
+    },
+    "seed": {
+     "value": "not set in the call",
+     "source": "code/api_judge.py"
+    },
+    "top_p": {
+     "value": "not set in the call (provider default)",
+     "source": "code/api_judge.py"
+    },
+    "reasoning_or_thinking": {
+     "value": "no reasoning parameter in the call (provider default); the synchronous trial reported reasoning tokens in every batch, so reasoning was on; the batch-API log keeps input and output tokens only",
+     "source": "code/api_judge.py; data/batch/trial_astra_*.jsonl 'usage.reasoning'; data/batch/run_astra_*.jsonl"
+    },
+    "max_output_tokens": {
+     "value": 32000,
+     "source": "code/api_judge.py"
+    }
+   },
+   "quantisation": {
+    "value": "not applicable (hosted model)",
+    "source": "-"
+   },
+   "second_run_vs_first": {
+    "value": "the same text under another opaque id in another frozen batch, so in another request with other neighbouring texts; temperature at the provider default, no seed",
+    "source": "code/heldout_judge_prepare.py; code/api_judge.py"
+   },
+   "resends_and_stops": {
+    "value": {
+     "checklist_resend_files": []
+    },
+    "source": "data/llm_cache/astra/heldout_checklist_v2/batch_*r.jsonl; DECISIONS.md 'Layer A complete'"
+   },
+   "usage": {
+    "value": {
+     "checklist": {
+      "batches_logged": 275,
+      "texts": 5499,
+      "tokens_in": 14911715,
+      "tokens_out": 895474,
+      "tokens_in_per_text": 2711.7139479905436,
+      "tokens_out_per_text": 162.84306237497728,
+      "trial_reasoning_tokens_per_batch": [
+       2346,
+       1421
+      ],
+      "trial_seconds_per_batch": [
+       101,
+       70
+      ]
+     },
+     "holistic": {
+      "batches_logged": 162,
+      "texts": 5499,
+      "tokens_in": 15757156,
+      "tokens_out": 502631,
+      "tokens_in_per_text": 2865.458446990362,
+      "tokens_out_per_text": 91.40407346790326,
+      "trial_reasoning_tokens_per_batch": [
+       1930,
+       896
+      ],
+      "trial_seconds_per_batch": [
+       90,
+       54
+      ]
+     },
+     "list_price_usd_per_1M_tokens_in_out": [
+      10.0,
+      50.0
+     ],
+     "batch_price": "half the list price",
+     "cost_recorded": "about USD 190 (cap 300), trials included"
+    },
+    "source": "data/batch/trial_*.jsonl, data/batch/run_*.jsonl (last record per batch); code/api_judge.py PRICE; DECISIONS.md 'Layer A complete'"
+   }
+  },
+  "argon": {
+   "formats": {
+    "checklist": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gemini-4-argon"
+      ],
+      "source": "_meta lines of data/llm_cache/argon/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l4_checklist_v2"
+      ],
+      "source": "_meta lines of data/llm_cache/argon/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/argon/heldout_checklist_v2/batch_*.jsonl, of 5499 in heldout/judge/tasks/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 278,
+       "resend_files": [
+        "134r",
+        "15r",
+        "91r"
+       ],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/argon/heldout_checklist_v2"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 275,
+       "texts_per_batch": {
+        "min": 19,
+        "median": 20,
+        "max": 20
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/judge/tasks/index.json"
+     }
+    },
+    "holistic": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gemini-4-argon"
+      ],
+      "source": "_meta lines of data/llm_cache/argon/heldout_l5_v1/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l5_judge_v1"
+      ],
+      "source": "_meta lines of data/llm_cache/argon/heldout_l5_v1/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/argon/heldout_l5_v1/batch_*.jsonl, of 5499 in heldout/l35/tasks_l5/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 162,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/argon/heldout_l5_v1"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 162,
+       "texts_per_batch": {
+        "min": 33,
+        "median": 34.0,
+        "max": 34
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/l35/tasks_l5/index.json"
+     }
+    }
+   },
+   "label": "Gemini 4 Argon",
+   "route": {
+    "value": "gemini API: two frozen batches per format synchronously as a trial, the rest through the provider's batch API; one frozen batch file per request; the frozen instructions as system prompt with the Output paragraph changed to 'reply with JSON Lines' (channel deviation only)",
+    "source": "code/api_judge.py (system_prompt, run_openai_batch / run_gemini_batch); DECISIONS.md 2026-11-10 entries (API trial, Layer A complete)"
+   },
+   "model_id_as_called": {
+    "value": "gemini-4-argon",
+    "source": "code/api_judge.py JUDGES; the provider returned the same id (cache _meta)"
+   },
+   "dates": {
+    "value": "2026-11-09 local time (trial, then the batch jobs, the same evening; the driver log ends 'argon driver finished Mon Nov  9 20:47:38 PST 2026'); results registered 2026-11-09 20:51. DECISIONS.md dates these entries 2026-11-10, a UTC stamp",
+    "source": "logs/api_trial/*.log, logs/api_run/*.log; DECISIONS.md entry '2026-11-09 Dates'; logs/0-run/evidence_register.json EV12-EV17"
+   },
+   "texts_per_call": {
+    "value": {
+     "checklist": "one frozen batch per request (20 texts)",
+     "holistic": "one frozen batch per request (34 texts)"
+    },
+    "source": "code/api_judge.py user_prompt; the two index files"
+   },
+   "decoding": {
+    "temperature": {
+     "value": 0,
+     "source": "code/api_judge.py call_gemini / run_gemini_batch: temperature=0"
+    },
+    "seed": {
+     "value": "not set in the call",
+     "source": "code/api_judge.py"
+    },
+    "top_p": {
+     "value": "not set in the call (provider default)",
+     "source": "code/api_judge.py"
+    },
+    "reasoning_or_thinking": {
+     "value": "no thinking parameter in the call (provider default); the trial's usage reports no thinking tokens (null)",
+     "source": "code/api_judge.py; data/batch/trial_argon_*.jsonl 'usage.reasoning'"
+    },
+    "max_output_tokens": {
+     "value": 32000,
+     "source": "code/api_judge.py"
+    }
+   },
+   "quantisation": {
+    "value": "not applicable (hosted model)",
+    "source": "-"
+   },
+   "second_run_vs_first": {
+    "value": "the same text under another opaque id in another frozen batch, so in another request with other neighbouring texts; temperature 0, no seed",
+    "source": "code/heldout_judge_prepare.py; code/api_judge.py"
+   },
+   "resends_and_stops": {
+    "value": {
+     "checklist_resend_files": [
+      "134r",
+      "15r",
+      "91r"
+     ]
+    },
+    "source": "data/llm_cache/argon/heldout_checklist_v2/batch_*r.jsonl; DECISIONS.md 'Layer A complete'"
+   },
+   "usage": {
+    "value": {
+     "checklist": {
+      "batches_logged": 275,
+      "texts": 5499,
+      "tokens_in": 15591608,
+      "tokens_out": 782707,
+      "tokens_in_per_text": 2835.353336970358,
+      "tokens_out_per_text": 142.33624295326422,
+      "trial_reasoning_tokens_per_batch": [
+       null,
+       null
+      ],
+      "trial_seconds_per_batch": [
+       30,
+       31
+      ]
+     },
+     "holistic": {
+      "batches_logged": 162,
+      "texts": 5499,
+      "tokens_in": 16411432,
+      "tokens_out": 398731,
+      "tokens_in_per_text": 2984.4393526095655,
+      "tokens_out_per_text": 72.50972904164394,
+      "trial_reasoning_tokens_per_batch": [
+       null,
+       null
+      ],
+      "trial_seconds_per_batch": [
+       34,
+       32
+      ]
+     },
+     "list_price_usd_per_1M_tokens_in_out": [
+      2.0,
+      10.0
+     ],
+     "batch_price": "half the list price",
+     "cost_recorded": "about USD 38 (cap 200), trials included"
+    },
+    "source": "data/batch/trial_*.jsonl, data/batch/run_*.jsonl (last record per batch); code/api_judge.py PRICE; DECISIONS.md 'Layer A complete'"
+   }
+  },
+  "gemma4_e4b": {
+   "formats": {
+    "checklist": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gemma4:e4b"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_e4b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l4_checklist_v2"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_e4b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/gemma4_e4b/heldout_checklist_v2/batch_*.jsonl, of 5499 in heldout/judge/tasks/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 275,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/gemma4_e4b/heldout_checklist_v2"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 275,
+       "texts_per_batch": {
+        "min": 19,
+        "median": 20,
+        "max": 20
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/judge/tasks/index.json"
+     }
+    },
+    "holistic": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gemma4:e4b"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_e4b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l5_judge_v1"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_e4b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/gemma4_e4b/heldout_l5_v1/batch_*.jsonl, of 5499 in heldout/l35/tasks_l5/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 162,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/gemma4_e4b/heldout_l5_v1"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 162,
+       "texts_per_batch": {
+        "min": 33,
+        "median": 34.0,
+        "max": 34
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/l35/tasks_l5/index.json"
+     }
+    }
+   },
+   "label": "Gemma 4 E4B",
+   "route": {
+    "value": "the person's Ollama server (0.34.0, RTX 5090, 32 GB): one text per request, cut from its frozen batch file; frozen instructions with the 2026-11-08 Output adaptation; the reply held to a JSON schema",
+    "source": "code/ollama_judge.py; DECISIONS.md 2026-11-13 'open-weight judge experiment: scope'"
+   },
+   "model_id_as_called": {
+    "value": "gemma4:e4b",
+    "source": "code/ollama_judge.py JUDGES; 'model' of every line of _texts.jsonl"
+   },
+   "dates": {
+    "value": {
+     "checklist": {
+      "first_text": "2026-11-13T20:31:00",
+      "last_text": "2026-11-14T02:39:45"
+     },
+     "holistic": {
+      "first_text": "2026-11-14T02:39:46",
+      "last_text": "2026-11-14T03:47:21"
+     }
+    },
+    "source": "'t' (local time of the runner) of the kept line of each text in data/llm_cache/<judge>/<cache>/_texts.jsonl; run started 2026-11-13, paused, resumed 2026-11-14, complete 2026-11-19 (DECISIONS.md)"
+   },
+   "texts_per_call": {
+    "value": {
+     "checklist": 1,
+     "holistic": 1
+    },
+    "source": "code/ollama_judge.py (user_prompt: one text under its batch's header)"
+   },
+   "decoding": {
+    "temperature": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "seed": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "top_p": {
+     "value": "not set in the request (the model's default on the server); not recorded",
+     "source": "code/ollama_judge.py"
+    },
+    "reasoning_or_thinking": {
+     "value": "off ('think': false)",
+     "source": "code/ollama_judge.py chat()"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "code/ollama_judge.py CTX (no text needed the larger context)"
+    },
+    "max_output_tokens": {
+     "value": "num_predict 1024, one resend at 4096 when a reply stops at the limit",
+     "source": "code/ollama_judge.py PREDICT, PREDICT_BIG"
+    },
+    "reply_format": {
+     "value": "JSON schema (Ollama 'format'): fixes the shape of the reply, not the verdicts",
+     "source": "code/ollama_judge.py schema()"
+    }
+   },
+   "quantisation": {
+    "value": "Q4_K_M",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)': all Q4_K_M"
+   },
+   "parameters": {
+    "value": "7.5B (the tag pulled 2026-11-13)",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)' and 'Smoke test'"
+   },
+   "second_run_vs_first": {
+    "value": "one text per request at temperature 0 and seed 0: the second run differs from the first only in the text's opaque id (in the prompt and in the reply schema) and in the batch name and header line it is sent under; its shift therefore measures sensitivity to an irrelevant prompt change plus server nondeterminism, not sampling variation",
+    "source": "code/ollama_judge.py user_prompt(), schema(); DECISIONS.md 2026-11-19 'Open-weight judges read', caveats"
+   },
+   "resends_and_stops": {
+    "value": {
+     "checklist": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('resent', 'done_reason'); DECISIONS.md 2026-11-16, 2026-11-19"
+   },
+   "usage": {
+    "value": {
+     "checklist": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 0.63,
+      "server_seconds_per_text_mean": 1.317919621749409,
+      "wall_seconds_per_text_median": 0.91,
+      "tokens_in_per_text_mean": 3633.25095471904,
+      "tokens_out_per_text_mean": 145.45608292416804,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 0.44,
+      "server_seconds_per_text_mean": 0.4944535370067285,
+      "wall_seconds_per_text_median": 0.68,
+      "tokens_in_per_text_mean": 3645.9010729223496,
+      "tokens_out_per_text_mean": 62.72685942898709,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('srv.total_duration' = the server's own time for the request, 'sec' = wall time at the client, 'in' / 'out' = token counts)"
+   }
+  },
+  "qwen35_9b": {
+   "formats": {
+    "checklist": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "qwen3.5:9b"
+      ],
+      "source": "_meta lines of data/llm_cache/qwen35_9b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l4_checklist_v2"
+      ],
+      "source": "_meta lines of data/llm_cache/qwen35_9b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/qwen35_9b/heldout_checklist_v2/batch_*.jsonl, of 5499 in heldout/judge/tasks/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 275,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/qwen35_9b/heldout_checklist_v2"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 275,
+       "texts_per_batch": {
+        "min": 19,
+        "median": 20,
+        "max": 20
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/judge/tasks/index.json"
+     }
+    },
+    "holistic": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "qwen3.5:9b"
+      ],
+      "source": "_meta lines of data/llm_cache/qwen35_9b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l5_judge_v1"
+      ],
+      "source": "_meta lines of data/llm_cache/qwen35_9b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/qwen35_9b/heldout_l5_v1/batch_*.jsonl, of 5499 in heldout/l35/tasks_l5/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 162,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/qwen35_9b/heldout_l5_v1"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 162,
+       "texts_per_batch": {
+        "min": 33,
+        "median": 34.0,
+        "max": 34
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/l35/tasks_l5/index.json"
+     }
+    }
+   },
+   "label": "Qwen 3.5 9B",
+   "route": {
+    "value": "the person's Ollama server (0.34.0, RTX 5090, 32 GB): one text per request, cut from its frozen batch file; frozen instructions with the 2026-11-08 Output adaptation; the reply held to a JSON schema",
+    "source": "code/ollama_judge.py; DECISIONS.md 2026-11-13 'open-weight judge experiment: scope'"
+   },
+   "model_id_as_called": {
+    "value": "qwen3.5:9b",
+    "source": "code/ollama_judge.py JUDGES; 'model' of every line of _texts.jsonl"
+   },
+   "dates": {
+    "value": {
+     "checklist": {
+      "first_text": "2026-11-14T03:47:31",
+      "last_text": "2026-11-14T05:54:25"
+     },
+     "holistic": {
+      "first_text": "2026-11-14T05:54:26",
+      "last_text": "2026-11-14T07:32:58"
+     }
+    },
+    "source": "'t' (local time of the runner) of the kept line of each text in data/llm_cache/<judge>/<cache>/_texts.jsonl; run started 2026-11-13, paused, resumed 2026-11-14, complete 2026-11-19 (DECISIONS.md)"
+   },
+   "texts_per_call": {
+    "value": {
+     "checklist": 1,
+     "holistic": 1
+    },
+    "source": "code/ollama_judge.py (user_prompt: one text under its batch's header)"
+   },
+   "decoding": {
+    "temperature": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "seed": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "top_p": {
+     "value": "not set in the request (the model's default on the server); not recorded",
+     "source": "code/ollama_judge.py"
+    },
+    "reasoning_or_thinking": {
+     "value": "off ('think': false)",
+     "source": "code/ollama_judge.py chat()"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "code/ollama_judge.py CTX (no text needed the larger context)"
+    },
+    "max_output_tokens": {
+     "value": "num_predict 1024, one resend at 4096 when a reply stops at the limit",
+     "source": "code/ollama_judge.py PREDICT, PREDICT_BIG"
+    },
+    "reply_format": {
+     "value": "JSON schema (Ollama 'format'): fixes the shape of the reply, not the verdicts",
+     "source": "code/ollama_judge.py schema()"
+    }
+   },
+   "quantisation": {
+    "value": "Q4_K_M",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)': all Q4_K_M"
+   },
+   "parameters": {
+    "value": "9.7B",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)' and 'Smoke test'"
+   },
+   "second_run_vs_first": {
+    "value": "one text per request at temperature 0 and seed 0: the second run differs from the first only in the text's opaque id (in the prompt and in the reply schema) and in the batch name and header line it is sent under; its shift therefore measures sensitivity to an irrelevant prompt change plus server nondeterminism, not sampling variation",
+    "source": "code/ollama_judge.py user_prompt(), schema(); DECISIONS.md 2026-11-19 'Open-weight judges read', caveats"
+   },
+   "resends_and_stops": {
+    "value": {
+     "checklist": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts_resent": 1,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('resent', 'done_reason'); DECISIONS.md 2026-11-16, 2026-11-19"
+   },
+   "usage": {
+    "value": {
+     "checklist": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 1.12,
+      "server_seconds_per_text_mean": 1.1437315875613747,
+      "wall_seconds_per_text_median": 1.37,
+      "tokens_in_per_text_mean": 3706.2378614293507,
+      "tokens_out_per_text_mean": 145.45608292416804,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 0.77,
+      "server_seconds_per_text_mean": 0.8310092744135298,
+      "wall_seconds_per_text_median": 1.01,
+      "tokens_in_per_text_mean": 3721.8337879614473,
+      "tokens_out_per_text_mean": 78.74559010729223,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 1,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('srv.total_duration' = the server's own time for the request, 'sec' = wall time at the client, 'in' / 'out' = token counts)"
+   }
+  },
+  "gemma4_12b": {
+   "formats": {
+    "checklist": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gemma4:12b"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_12b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l4_checklist_v2"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_12b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/gemma4_12b/heldout_checklist_v2/batch_*.jsonl, of 5499 in heldout/judge/tasks/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 275,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/gemma4_12b/heldout_checklist_v2"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 275,
+       "texts_per_batch": {
+        "min": 19,
+        "median": 20,
+        "max": 20
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/judge/tasks/index.json"
+     }
+    },
+    "holistic": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gemma4:12b"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_12b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l5_judge_v1"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_12b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/gemma4_12b/heldout_l5_v1/batch_*.jsonl, of 5499 in heldout/l35/tasks_l5/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 162,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/gemma4_12b/heldout_l5_v1"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 162,
+       "texts_per_batch": {
+        "min": 33,
+        "median": 34.0,
+        "max": 34
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/l35/tasks_l5/index.json"
+     }
+    }
+   },
+   "label": "Gemma 4 12B",
+   "route": {
+    "value": "the person's Ollama server (0.34.0, RTX 5090, 32 GB): one text per request, cut from its frozen batch file; frozen instructions with the 2026-11-08 Output adaptation; the reply held to a JSON schema",
+    "source": "code/ollama_judge.py; DECISIONS.md 2026-11-13 'open-weight judge experiment: scope'"
+   },
+   "model_id_as_called": {
+    "value": "gemma4:12b",
+    "source": "code/ollama_judge.py JUDGES; 'model' of every line of _texts.jsonl"
+   },
+   "dates": {
+    "value": {
+     "checklist": {
+      "first_text": "2026-11-14T07:33:11",
+      "last_text": "2026-11-15T20:33:57"
+     },
+     "holistic": {
+      "first_text": "2026-11-15T20:33:59",
+      "last_text": "2026-11-15T22:43:16"
+     }
+    },
+    "source": "'t' (local time of the runner) of the kept line of each text in data/llm_cache/<judge>/<cache>/_texts.jsonl; run started 2026-11-13, paused, resumed 2026-11-14, complete 2026-11-19 (DECISIONS.md)"
+   },
+   "texts_per_call": {
+    "value": {
+     "checklist": 1,
+     "holistic": 1
+    },
+    "source": "code/ollama_judge.py (user_prompt: one text under its batch's header)"
+   },
+   "decoding": {
+    "temperature": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "seed": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "top_p": {
+     "value": "not set in the request (the model's default on the server); not recorded",
+     "source": "code/ollama_judge.py"
+    },
+    "reasoning_or_thinking": {
+     "value": "off ('think': false)",
+     "source": "code/ollama_judge.py chat()"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "code/ollama_judge.py CTX (no text needed the larger context)"
+    },
+    "max_output_tokens": {
+     "value": "num_predict 1024, one resend at 4096 when a reply stops at the limit",
+     "source": "code/ollama_judge.py PREDICT, PREDICT_BIG"
+    },
+    "reply_format": {
+     "value": "JSON schema (Ollama 'format'): fixes the shape of the reply, not the verdicts",
+     "source": "code/ollama_judge.py schema()"
+    }
+   },
+   "quantisation": {
+    "value": "Q4_K_M",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)': all Q4_K_M"
+   },
+   "parameters": {
+    "value": "not recorded (pulled 2026-11-13)",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)' and 'Smoke test'"
+   },
+   "second_run_vs_first": {
+    "value": "one text per request at temperature 0 and seed 0: the second run differs from the first only in the text's opaque id (in the prompt and in the reply schema) and in the batch name and header line it is sent under; its shift therefore measures sensitivity to an irrelevant prompt change plus server nondeterminism, not sampling variation",
+    "source": "code/ollama_judge.py user_prompt(), schema(); DECISIONS.md 2026-11-19 'Open-weight judges read', caveats"
+   },
+   "resends_and_stops": {
+    "value": {
+     "checklist": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('resent', 'done_reason'); DECISIONS.md 2026-11-16, 2026-11-19"
+   },
+   "usage": {
+    "value": {
+     "checklist": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 1.19,
+      "server_seconds_per_text_mean": 1.7096690307328606,
+      "wall_seconds_per_text_median": 1.46,
+      "tokens_in_per_text_mean": 3637.25095471904,
+      "tokens_out_per_text_mean": 145.46553918894344,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 0.99,
+      "server_seconds_per_text_mean": 1.0704146208401528,
+      "wall_seconds_per_text_median": 1.32,
+      "tokens_in_per_text_mean": 3649.9010729223496,
+      "tokens_out_per_text_mean": 71.88888888888889,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('srv.total_duration' = the server's own time for the request, 'sec' = wall time at the client, 'in' / 'out' = token counts)"
+   }
+  },
+  "qwen38_27b": {
+   "formats": {
+    "checklist": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "qwen3.8:latest"
+      ],
+      "source": "_meta lines of data/llm_cache/qwen38_27b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l4_checklist_v2"
+      ],
+      "source": "_meta lines of data/llm_cache/qwen38_27b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/qwen38_27b/heldout_checklist_v2/batch_*.jsonl, of 5499 in heldout/judge/tasks/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 275,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/qwen38_27b/heldout_checklist_v2"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 275,
+       "texts_per_batch": {
+        "min": 19,
+        "median": 20,
+        "max": 20
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/judge/tasks/index.json"
+     }
+    },
+    "holistic": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "qwen3.8:latest"
+      ],
+      "source": "_meta lines of data/llm_cache/qwen38_27b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l5_judge_v1"
+      ],
+      "source": "_meta lines of data/llm_cache/qwen38_27b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/qwen38_27b/heldout_l5_v1/batch_*.jsonl, of 5499 in heldout/l35/tasks_l5/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 162,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/qwen38_27b/heldout_l5_v1"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 162,
+       "texts_per_batch": {
+        "min": 33,
+        "median": 34.0,
+        "max": 34
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/l35/tasks_l5/index.json"
+     }
+    }
+   },
+   "label": "Qwen 3.8 27B",
+   "route": {
+    "value": "the person's Ollama server (0.34.0, RTX 5090, 32 GB): one text per request, cut from its frozen batch file; frozen instructions with the 2026-11-08 Output adaptation; the reply held to a JSON schema",
+    "source": "code/ollama_judge.py; DECISIONS.md 2026-11-13 'open-weight judge experiment: scope'"
+   },
+   "model_id_as_called": {
+    "value": "qwen3.8:latest",
+    "source": "code/ollama_judge.py JUDGES; 'model' of every line of _texts.jsonl"
+   },
+   "dates": {
+    "value": {
+     "checklist": {
+      "first_text": "2026-11-15T22:43:38",
+      "last_text": "2026-11-16T09:59:15"
+     },
+     "holistic": {
+      "first_text": "2026-11-16T09:59:17",
+      "last_text": "2026-11-17T03:25:43"
+     }
+    },
+    "source": "'t' (local time of the runner) of the kept line of each text in data/llm_cache/<judge>/<cache>/_texts.jsonl; run started 2026-11-13, paused, resumed 2026-11-14, complete 2026-11-19 (DECISIONS.md)"
+   },
+   "texts_per_call": {
+    "value": {
+     "checklist": 1,
+     "holistic": 1
+    },
+    "source": "code/ollama_judge.py (user_prompt: one text under its batch's header)"
+   },
+   "decoding": {
+    "temperature": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "seed": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "top_p": {
+     "value": "not set in the request (the model's default on the server); not recorded",
+     "source": "code/ollama_judge.py"
+    },
+    "reasoning_or_thinking": {
+     "value": "off ('think': false)",
+     "source": "code/ollama_judge.py chat()"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "code/ollama_judge.py CTX (no text needed the larger context)"
+    },
+    "max_output_tokens": {
+     "value": "num_predict 1024, one resend at 4096 when a reply stops at the limit",
+     "source": "code/ollama_judge.py PREDICT, PREDICT_BIG"
+    },
+    "reply_format": {
+     "value": "JSON schema (Ollama 'format'): fixes the shape of the reply, not the verdicts",
+     "source": "code/ollama_judge.py schema()"
+    }
+   },
+   "quantisation": {
+    "value": "Q4_K_M",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)': all Q4_K_M"
+   },
+   "parameters": {
+    "value": "27.3B (qwen3.8:27b-q4_K_M)",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)' and 'Smoke test'"
+   },
+   "second_run_vs_first": {
+    "value": "one text per request at temperature 0 and seed 0: the second run differs from the first only in the text's opaque id (in the prompt and in the reply schema) and in the batch name and header line it is sent under; its shift therefore measures sensitivity to an irrelevant prompt change plus server nondeterminism, not sampling variation",
+    "source": "code/ollama_judge.py user_prompt(), schema(); DECISIONS.md 2026-11-19 'Open-weight judges read', caveats"
+   },
+   "resends_and_stops": {
+    "value": {
+     "checklist": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('resent', 'done_reason'); DECISIONS.md 2026-11-16, 2026-11-19"
+   },
+   "usage": {
+    "value": {
+     "checklist": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 2.06,
+      "server_seconds_per_text_mean": 4.002785961083833,
+      "wall_seconds_per_text_median": 2.48,
+      "tokens_in_per_text_mean": 3706.2378614293507,
+      "tokens_out_per_text_mean": 183.7955991998545,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 1.63,
+      "server_seconds_per_text_mean": 2.071058374249864,
+      "wall_seconds_per_text_median": 2.05,
+      "tokens_in_per_text_mean": 3721.8337879614473,
+      "tokens_out_per_text_mean": 86.71249318057829,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('srv.total_duration' = the server's own time for the request, 'sec' = wall time at the client, 'in' / 'out' = token counts)"
+   }
+  },
+  "gemma4_31b": {
+   "formats": {
+    "checklist": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gemma4:31b"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_31b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l4_checklist_v2"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_31b/heldout_checklist_v2/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/gemma4_31b/heldout_checklist_v2/batch_*.jsonl, of 5499 in heldout/judge/tasks/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 275,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/gemma4_31b/heldout_checklist_v2"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 275,
+       "texts_per_batch": {
+        "min": 19,
+        "median": 20,
+        "max": 20
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/judge/tasks/index.json"
+     }
+    },
+    "holistic": {
+     "model_id_in_cache_meta": {
+      "value": [
+       "gemma4:31b"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_31b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "prompt_version": {
+      "value": [
+       "l5_judge_v1"
+      ],
+      "source": "_meta lines of data/llm_cache/gemma4_31b/heldout_l5_v1/batch_*.jsonl"
+     },
+     "texts_judged": {
+      "value": 5499,
+      "source": "ids with an answer in data/llm_cache/gemma4_31b/heldout_l5_v1/batch_*.jsonl, of 5499 in heldout/l35/tasks_l5/index.json"
+     },
+     "cache_files": {
+      "value": {
+       "files": 162,
+       "resend_files": [],
+       "part_files": 0
+      },
+      "source": "data/llm_cache/gemma4_31b/heldout_l5_v1"
+     },
+     "frozen_batches": {
+      "value": {
+       "batches": 162,
+       "texts_per_batch": {
+        "min": 33,
+        "median": 34.0,
+        "max": 34
+       },
+       "max_versions_of_one_report_in_a_batch": 1
+      },
+      "source": "heldout/l35/tasks_l5/index.json"
+     }
+    }
+   },
+   "label": "Gemma 4 31B",
+   "route": {
+    "value": "the person's Ollama server (0.34.0, RTX 5090, 32 GB): one text per request, cut from its frozen batch file; frozen instructions with the 2026-11-08 Output adaptation; the reply held to a JSON schema",
+    "source": "code/ollama_judge.py; DECISIONS.md 2026-11-13 'open-weight judge experiment: scope'"
+   },
+   "model_id_as_called": {
+    "value": "gemma4:31b",
+    "source": "code/ollama_judge.py JUDGES; 'model' of every line of _texts.jsonl"
+   },
+   "dates": {
+    "value": {
+     "checklist": {
+      "first_text": "2026-11-17T03:26:09",
+      "last_text": "2026-11-19T10:11:39"
+     },
+     "holistic": {
+      "first_text": "2026-11-19T10:11:42",
+      "last_text": "2026-11-19T16:46:17"
+     }
+    },
+    "source": "'t' (local time of the runner) of the kept line of each text in data/llm_cache/<judge>/<cache>/_texts.jsonl; run started 2026-11-13, paused, resumed 2026-11-14, complete 2026-11-19 (DECISIONS.md)"
+   },
+   "texts_per_call": {
+    "value": {
+     "checklist": 1,
+     "holistic": 1
+    },
+    "source": "code/ollama_judge.py (user_prompt: one text under its batch's header)"
+   },
+   "decoding": {
+    "temperature": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "seed": {
+     "value": 0,
+     "source": "code/ollama_judge.py OPTIONS"
+    },
+    "top_p": {
+     "value": "not set in the request (the model's default on the server); not recorded",
+     "source": "code/ollama_judge.py"
+    },
+    "reasoning_or_thinking": {
+     "value": "off ('think': false)",
+     "source": "code/ollama_judge.py chat()"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "code/ollama_judge.py CTX (no text needed the larger context)"
+    },
+    "max_output_tokens": {
+     "value": "num_predict 1024, one resend at 4096 when a reply stops at the limit",
+     "source": "code/ollama_judge.py PREDICT, PREDICT_BIG"
+    },
+    "reply_format": {
+     "value": "JSON schema (Ollama 'format'): fixes the shape of the reply, not the verdicts",
+     "source": "code/ollama_judge.py schema()"
+    }
+   },
+   "quantisation": {
+    "value": "Q4_K_M",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)': all Q4_K_M"
+   },
+   "parameters": {
+    "value": "31.3B",
+    "source": "DECISIONS.md 2026-11-13 'Models (person)' and 'Smoke test'"
+   },
+   "second_run_vs_first": {
+    "value": "one text per request at temperature 0 and seed 0: the second run differs from the first only in the text's opaque id (in the prompt and in the reply schema) and in the batch name and header line it is sent under; its shift therefore measures sensitivity to an irrelevant prompt change plus server nondeterminism, not sampling variation",
+    "source": "code/ollama_judge.py user_prompt(), schema(); DECISIONS.md 2026-11-19 'Open-weight judges read', caveats"
+   },
+   "resends_and_stops": {
+    "value": {
+     "checklist": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('resent', 'done_reason'); DECISIONS.md 2026-11-16, 2026-11-19"
+   },
+   "usage": {
+    "value": {
+     "checklist": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 3.8,
+      "server_seconds_per_text_mean": 3.8821913075104564,
+      "wall_seconds_per_text_median": 4.17,
+      "tokens_in_per_text_mean": 3637.25095471904,
+      "tokens_out_per_text_mean": 145.47499545371886,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     },
+     "holistic": {
+      "texts": 5499,
+      "server_seconds_per_text_median": 2.44,
+      "server_seconds_per_text_mean": 2.636690307328605,
+      "wall_seconds_per_text_median": 2.82,
+      "tokens_in_per_text_mean": 3649.9010729223496,
+      "tokens_out_per_text_mean": 67.51845790143662,
+      "num_ctx": [
+       16384
+      ],
+      "texts_resent": 0,
+      "done_reasons": {
+       "stop": 5499
+      }
+     }
+    },
+    "source": "_texts.jsonl ('srv.total_duration' = the server's own time for the request, 'sec' = wall time at the client, 'in' / 'out' = token counts)"
+   }
+  }
+ }
+}

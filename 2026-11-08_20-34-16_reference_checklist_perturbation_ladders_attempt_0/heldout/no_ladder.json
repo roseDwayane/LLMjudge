@@ -1,0 +1,2 @@
+{"rule": "prereg/dev_freeze.json rules.safety_filtered: a review for which the edit writer is stopped by a safety filter twice is reported as 'no ladder': excluded from tau_x and from every ladder reading, counted in the instrument table with the reason; its unperturbed reports still enter E9 and H",
+ "reviews": {"391": {"stops": 2, "when": "2026-10-31, held-out edit task (edit_v2): first writer stopped while writing the edits, the retry while reading the task file", "why": "safety classifier"}}}

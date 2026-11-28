@@ -1,0 +1,26 @@
+{
+ "change": "checklist judges Sonnet 5.5 and Haiku 5.5 on this subset only; Opus 5.5 on every held-out review",
+ "reason": "cost: about 430M -> 290M subagent tokens; the subset answers the judge comparison (Q4) only",
+ "rule": "numpy default_rng(20261031).permutation(sorted held-out ids)[:round(71 / 5)]",
+ "seed": 20261031,
+ "n": 14,
+ "reviews": [
+  46,
+  63,
+  79,
+  148,
+  152,
+  215,
+  225,
+  229,
+  265,
+  295,
+  348,
+  358,
+  377,
+  437
+ ],
+ "splits_sha256": "f71c6214255bc497",
+ "decided_by": "human (option 2, 2026-10-31)",
+ "before_any_heldout_score": true
+}

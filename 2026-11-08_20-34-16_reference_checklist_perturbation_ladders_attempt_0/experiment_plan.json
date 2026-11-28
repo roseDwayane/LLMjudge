@@ -1,0 +1,2730 @@
+{
+  "schema": "ai-scientist-dashboard/2",
+  "title": "Does a reference checklist follow injected and real errors in meta-analysis …",
+  "subtitle": "reference_checklist_perturbation_ladders",
+  "refresh_seconds": 10,
+  "idea": {
+    "file": "/Users/kyc/PythonProject/AI-Scientist-v2/experiments/2026-10-31_11-00-43_reference_checklist_perturbation_ladders_attempt_1/idea.json",
+    "topic_json": "/Users/kyc/PythonProject/AI-Scientist-v2/ai_scientist/ideas/research_agent_validation_v2.json",
+    "name": "reference_checklist_perturbation_ladders"
+  },
+  "prior_evidence": "Pilot (dev) evidence from the first registration, run 2026-10-24_01-07-36_scoring_layer_perturbation_ladders_attempt_0 (gen_6 prior_run.json; registered EV1-EV10, all verified last-link): the tuple-matching layer failed its Stage 1 dev gate (two-run tuple agreement 0.65 [0.61, 0.69] < 0.80; rewording ratios unbounded, one edit moved it 0.004; Claude whole-text paraphrases certified 0.887 < 0.90) - EV8, EV9, EV10. The reference checklist v2 judged in isolation by Opus on the checklist-targeted ladder v3 (14 dev reviews): Delta_tau vs L2 0.408 [0.345, 0.472], per-review SD 0.15, rewording noise 0.029 vs a targeted edit's 0.063, unmasked E9 0.20 [0.07, 0.35] over 10 reviews (EV2); Sonnet / Haiku item agreement with Opus 92-94 %; L5 tau_x 0.81 vs CL 0.64 on 30 ladder-v3 reports (EV6). Claude same-span rewordings (reword_v2) certified 0.958 (EV9). Not measured: the checklist on the real-mix ladder (the g-devgate item measures it on dev before the lock). No held-out text was scored by any layer. No experimental results exist for this idea. The numbers in `gen_5/mock_paper/` (results_spec v2 / v2.1, placeholders.py) are placeholders for a scenario leaf (L6), not evidence, and must never be quoted. Planning numbers: power from `ideate_tools.py power` (ladder: true Delta_tau 0.20 shown above 0.10 at 80 % if per-review SD <= 0.34; real errors: about 0.07-0.11 detectable with ~60 reviews), the sampling part of the SD simulated at 0.06-0.13 in `research_agent_validation_v2_research/_work/gen5_tau_sim2.py`. Cost figures are the idea's estimates (step8 'Compute gate'): ideate's measured ~1.4k tokens per screened record and ~0.86M per LitSearch question; ~1.5M per fusion review and ~2M per planning question NOT measured; Qwen MPS rates assumed, not timed - stage 1 times them.",
+  "inputs": {
+    "idea_json": "/Users/kyc/PythonProject/AI-Scientist-v2/experiments/2026-10-31_11-00-43_reference_checklist_perturbation_ladders_attempt_1/idea.json",
+    "hypothesis": "/Users/kyc/PythonProject/AI-Scientist-v2/ai_scientist/ideas/research_agent_validation_v2_research/gen_6/step8_hypothesis.md",
+    "sota_review": "/Users/kyc/PythonProject/AI-Scientist-v2/ai_scientist/ideas/research_agent_validation_v2_research/step6_sota_review.md",
+    "methods_matrix": "/Users/kyc/PythonProject/AI-Scientist-v2/ai_scientist/ideas/research_agent_validation_v2_research/knowledge/methods_matrix.json",
+    "research_dir": "/Users/kyc/PythonProject/AI-Scientist-v2/ai_scientist/ideas/research_agent_validation_v2_research",
+    "criteria_json": "/Users/kyc/PythonProject/AI-Scientist-v2/experiments/2026-10-31_11-00-43_reference_checklist_perturbation_ladders_attempt_1/criteria/criteria.json",
+    "sha1": {
+      "idea_json": "5a5049d79a6d",
+      "hypothesis": "e18a0dc3388e",
+      "methods_matrix": "6721c0d68e95",
+      "criteria_json": "e96d739cc52b"
+    }
+  },
+  "criteria": {
+    "file": "criteria/criteria.json",
+    "schema": "ai-scientist-criteria/2",
+    "pass": 1,
+    "grandfathered": {
+      "experiments": [
+        "E0",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "hypotheses": []
+    },
+    "venue": "Venue-neutral research article",
+    "imported": "2026-10-31_11-03-25",
+    "note": null
+  },
+  "readiness": [
+    {
+      "id": "RG1",
+      "what": "state the primary claim in one sentence an independent reader can restate; write title and abstract at the leaf reached (packaging.json by_leaf), not at the L6 scenario of the mock",
+      "severity": "blocking",
+      "needs": "wording",
+      "est_cost": null,
+      "source": "S1§05 row 1",
+      "raised": "pass1",
+      "supply_by": "writeup (S0, S1.1, S5.7)",
+      "crit_state": "open",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG2",
+      "what": "a Limitations subsection that carries every admitted risk with the direction it biases the result",
+      "severity": "advisory",
+      "needs": "wording",
+      "est_cost": null,
+      "source": "S1§05 row 2",
+      "raised": "pass1",
+      "supply_by": "writeup (S9.5)",
+      "crit_state": "open",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG3",
+      "what": "an external timestamp of the frozen decision rules, margins, prompts and split lists",
+      "severity": "advisory",
+      "needs": "external",
+      "est_cost": null,
+      "source": "S1§05 row 3",
+      "raised": "pass1",
+      "supply_by": "the user pushes the frozen commit before any held-out score",
+      "crit_state": "deferred",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG4",
+      "what": "licence confirmation for every input and for redistributing edited texts",
+      "severity": "advisory",
+      "needs": "external",
+      "est_cost": null,
+      "source": "S1§05 row 11",
+      "raised": "pass1",
+      "supply_by": "confirm licences at E0; release edit logs and scores where texts cannot be redistributed",
+      "crit_state": "deferred",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG5",
+      "what": "report every test outcome by its rule, an undecided result as undecided with its interval",
+      "severity": "advisory",
+      "needs": "wording",
+      "est_cost": null,
+      "source": "S1§05 row 5",
+      "raised": "pass1",
+      "supply_by": "writeup (S5.7, S5.9, S8.2)",
+      "crit_state": "open",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG6",
+      "what": "runs of the GPT and Gemini writers, checklist and LLM judges and the GPT, Gemini and Qwen2.5-32B / 72B families (keys)",
+      "severity": "advisory",
+      "needs": "external",
+      "est_cost": null,
+      "source": "S1§05 row 9",
+      "raised": "pass1",
+      "supply_by": "E1, E4, E13, E20 once keys exist; else report the families as not run",
+      "crit_state": "deferred",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG7",
+      "what": "word the planning stage as the layers the damage test would choose, never as agreement with experts",
+      "severity": "advisory",
+      "needs": "wording",
+      "est_cost": null,
+      "source": "S1§05 row 9",
+      "raised": "pass1",
+      "supply_by": "writeup (S6.4)",
+      "crit_state": "open",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG8",
+      "what": "per split, the dates of the oldest and newest items, and the main contrasts on items published after each model's stated training cutoff where any exist",
+      "severity": "advisory",
+      "needs": "analysis",
+      "est_cost": "~1 node x 15 min",
+      "source": "S1§05 row 10",
+      "raised": "pass1",
+      "supply_by": "an extra analysis on E0's item lists and E7 / E10 / E18 scores",
+      "crit_state": "open",
+      "how": "adopted",
+      "ref": "E14",
+      "reason": "Widened E14 (the memorisation probe): item dates per split from E0's item lists and the main contrasts (E7, E9, E10, E18) on items after each model's training cutoff. Adopted because it bears on the rival the design leaves to E14 (memorisation, RA5) and so on the scope of C1's and C9's readings, and item dates are what a TRIPOD-LLM-minded reviewer asks for (5c); one ablation node, no new hypothesis.",
+      "outcome": {
+        "result": "partial",
+        "evidence": "item dates per split (search end dates; publication bounded by MetaSyn's June 2026 release); post-cutoff E7 / E9 for the judge: none exist",
+        "nodes": [
+          "0f1227f4"
+        ],
+        "stage": "6_credibility_and_survey_arm",
+        "experiments": [
+          "E14"
+        ],
+        "why": "E0's item_dates.csv was never written (search end dates used as a lower bound); the report writers' cutoffs are not stated; E10 / E18 contrasts do not exist (stage 3 gated off)",
+        "at": "2026-11-01_19-27-30",
+        "by": "stage-close"
+      }
+    },
+    {
+      "id": "RG9",
+      "what": "a broader-impacts paragraph: scores used to certify unchecked syntheses; released damaged reports mistaken for real ones",
+      "severity": "advisory",
+      "needs": "wording",
+      "est_cost": null,
+      "source": "S1§05 row 15",
+      "raised": "pass1",
+      "supply_by": "writeup (S9 or S11)",
+      "crit_state": "open",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG10",
+      "what": "a competing-interests statement naming that the evaluated pipeline and its Claude runs are the authors' own and that Claude generates, extracts and judges",
+      "severity": "advisory",
+      "needs": "wording",
+      "est_cost": null,
+      "source": "S1§05 row 16",
+      "raised": "pass1",
+      "supply_by": "writeup (S11.1)",
+      "crit_state": "open",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG11",
+      "what": "a second dataset with real-error annotations for the primary claim",
+      "severity": "advisory",
+      "needs": "external",
+      "est_cost": null,
+      "source": "fused block R5",
+      "raised": "pass1",
+      "supply_by": "none available to this run; scope the conclusion (RG2)",
+      "crit_state": "deferred",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG12",
+      "what": "a human row on the same fusion items: the source reviews' published abstracts scored by every layer and by the direction extractor beside the ten generators",
+      "severity": "advisory",
+      "needs": "analysis",
+      "est_cost": "~1 node x 20 min",
+      "source": "exemplars 3/6",
+      "raised": "pass1",
+      "supply_by": "an extra analysis in the Act 1 stage (E11 / E18 items)",
+      "crit_state": "open",
+      "how": "deferred",
+      "ref": null,
+      "reason": "Would only add a row the paper must carry, and partly by construction: the published abstract states the conclusion the annotated Effect_Direction was taken from, so its direction accuracy (~1) and its layer scores against a reference rendered from the same review's annotation say nothing about a layer or a generator, and the design states that no human-human ceiling exists at fusion. Where the abstract can change a conclusion it is already used: E7's fixed reading with the published abstract as reference.",
+      "outcome": null
+    },
+    {
+      "id": "RG13",
+      "what": "read in full the closest works the novelty claim rests on (Dahlberg et al. 2025, Wang et al. 2026, SurveyBench), or state that they were read from abstracts",
+      "severity": "advisory",
+      "needs": "external",
+      "est_cost": null,
+      "source": "S1§05 row 1",
+      "raised": "pass1",
+      "supply_by": "full texts outside this run; wording in S2.2",
+      "crit_state": "deferred",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG14",
+      "what": "report the first registration (commit ad33199), the dev checkpoint its structured layer failed (two-run tuple agreement 0.65, unbounded rewording ratios, paraphrase certification 0.887) and every setting chosen after seeing the dev pilot - the checklist as primary layer, the invariance margin, the deciding ladder - as a second registration whose held-out data the pilot never scored",
+      "severity": "blocking",
+      "needs": "wording",
+      "est_cost": "one Methods paragraph and one Limitations entry",
+      "source": "S1§05 row 3",
+      "raised": "pass1",
+      "supply_by": null,
+      "crit_state": "open",
+      "how": null,
+      "ref": null,
+      "reason": null,
+      "outcome": null
+    },
+    {
+      "id": "RG16",
+      "what": "the post hoc judges and layers the storyline reports beside the claim: GPT-6 Astra and Gemini 4 Argon as checklist and L5 judges, Opus L5, L3 (Opus decomposition + MNLI) on the frozen held-out batches, with the three tables and the item readings per judge",
+      "severity": "advisory",
+      "needs": "experiment",
+      "est_cost": "about USD 500-700 at list batch prices (Astra ~19M + 17M input tokens, Argon the same, Opus L5 + L3) plus ~6 h MNLI on MPS",
+      "source": "pipeline: storyline rev 22 pending facts",
+      "raised": "pass2",
+      "supply_by": "E20 in the re-purposed stage 5 (code/api_judge.py; code/heldout_l35_prepare.py)",
+      "crit_state": "open",
+      "how": "covered",
+      "ref": "E20",
+      "reason": "E20 (the models as scorers: checklist and LLM judge, claim decomposer), an idea experiment planned in stage 5, delivers the other judges, L5 and L3 cells the storyline reports beside the claim; post hoc runs of an existing experiment, no new adoption",
+      "outcome": {
+        "result": "partial",
+        "evidence": "Opus L5 and L3 rows filled in the three tables (EV7-EV9) and in experiment_a9572d9a_proc_0/experiment_data.npy (metasyn_heldout/scorers/l5_opus, l3_opus); Astra / Argon rows not run",
+        "nodes": [
+          "a9572d9a"
+        ],
+        "stage": "5_scorers_and_practice",
+        "experiments": [
+          "E20"
+        ],
+        "why": "GPT-6 Astra and Gemini 4 Argon were not run: the API accounts had no credit / paid tier on 2026-11-08; the frozen batches and driver (code/api_judge.py) are ready",
+        "at": "2026-11-09_05-57-53",
+        "by": "stage-close"
+      }
+    }
+  ],
+  "budget": {
+    "cap_nodes": 62,
+    "exec_timeout": 3600,
+    "num_seeds": 3,
+    "num_workers": 4,
+    "python": "/opt/anaconda3/envs/drug/bin/python",
+    "device": "mps"
+  },
+  "data_notes": "**Retake.** This run re-registers the study of 2026-10-24_01-07-36_scoring_layer_perturbation_ladders_attempt_0. Its dev data and caches are reused, never re-generated: the g-inputs gate links `<run>/data/{freeze,metasyn,clef_tar,llm_cache,batch}` and the dev pilot folder (`<run>/pilot_dev_prior` -> the earlier run's `pilot_dev/`, read-only) - the split lists (`data/freeze/splits_metasyn.json`, seed 20261024: 15 dev / 71 held-out) are kept, so held-out stays unscored. Reused dev texts: real-mix ladder v2 (`pilot_dev_prior/versions_v2/<review>/<report>/{v0..v3,rw_c2,pp_c2}.md`), ladder v3, checklists v2 (`pilot_dev_prior/checklists_v2/`), certified rewordings (`pilot_dev_prior/reword_v2/`). Everything the earlier run decided about tuple matching stands as its result; here the checklist decides C1.\n\n**Where things are (read before writing any code).**\n- Run: `<run>`; all caches and frozen lists under `<run>/data/` (`freeze/`, `metasyn/`, `clef_tar/`, `litsearch/`, `si_ideas/`, `surveybench/`, `planning_inputs/`, `ladders/`, `llm_cache/`, `batch/`, `registry/`). Pre-registration files under `<run>/prereg/`.\n- Downloads happen ONLY in the tier-0 gates (MetaSyn from GitHub THUIR/MetaSyn + Hugging Face THUIR/MetaSyn; CLEF TAR 2017-2019 git clone + PubMed E-utilities; SurveyBench and the Si et al. release; BGE-large-en-v1.5, a DeBERTa-v3 MNLI checkpoint, roberta-large-mnli, gpt2-large, Qwen2.5-0.5B/7B/14B-Instruct). Node code never downloads.\n- On disk already: LitSearch `/Users/kyc/PythonProject/research_agent_harness/archived/benchmarks/litsearch` (597 queries with gold); ideate's s20v2 search outputs `/Users/kyc/PythonProject/research_agent_harness/archived/eval_runs/ideate_litsearch`; HF cache `~/.cache/huggingface/hub` holds allenai/specter2_base, Qwen2.5-1.5B-Instruct, Qwen2.5-3B-Instruct.\n- Planning inputs: the 16 frozen ready questions of the four protocol topics (3 closed_loop + 3 drowsy_rt + 3 forecasting + 7 research_agent_validation_v2), excluding the 14 already planned (list in step8 \"Planning inputs\"); copied to `<run>/data/planning_inputs/` by the inputs gate.\n\n**LLM calls.** No Anthropic API key on this machine: every Claude call (generator runs of ideate, L3 decomposition, L4 extraction, L5 judge, Claude rewordings and polishing, AutoSurvey / SurveyForge regeneration) is a Claude Code subagent call made by the agent between nodes and cached as JSONL in `<run>/data/llm_cache/<model>/<task>/` keyed by sha256(prompt_version + item id + text hash). Node code reads the cache and stops with a clear error listing missing keys; it never calls an LLM. Local Qwen2.5 runs through transformers on MPS (fp16, temperature 0) via resumable batch drivers in `<run>/code/` whose state lives in `<run>/data/batch/<job>/manifest.json`; a node may advance a batch for at most 45 min, long batches run in the background between nodes and nodes read the manifest. GPT, Gemini and Qwen2.5-32B / 72B (API) run only if their key existed at the freeze (gate g-keys); a family without a key is reported as \"not run\", never imputed. At most two retries per run, counted.\n\n**Freeze and leakage.** Splits drawn once with a fixed seed in the inputs gate (MetaSyn 15 dev / 71 held-out reviews; CLEF TAR 5 / 30 topics; LitSearch 5 / 20 questions; Si 24 / 123 ideas; SurveyBench 2 / 8 topics). Stage 1 touches dev items only. Only prompts, the matching threshold, the comparator choice and the edit-kind frequencies are set on dev, each adjusted at most once, and written to `<run>/prereg/dev_freeze.json` (sha256 recorded) before stage 2 opens; no held-out score exists before that. Decision rules and margins are in the locked `<run>/prereg/decision_rules.md`.\n\n**Comparisons are within one stage (search / fusion / planning) only, never across stages.** Planning has no human reference (M only).\n\n**Machine.** macOS, Apple MPS, no CUDA; exec_timeout 3600 s per node. numpy/sklearn on Accelerate can flood stderr with harmless RuntimeWarnings (matmul overflow) - filter them in node code. Seeds: `AI_SCIENTIST_SEED` seeds the cluster bootstraps and splits of resamples only (stages are not multi-seeded; every interval is a cluster bootstrap over reviews / topics / questions).\n\n**experiment_data.npy layout.** Top-level keys = dataset keys: `metasyn_dev`, `metasyn_heldout`, `clef_tar`, `litsearch`, `planning`, `surveybench`; under each, the block keys the stage's goals name (`checkpoints`, `ladder_checks`, `oracle`, `invariance`, `ladder`, `real_errors`, `generators`, `search_auc`, `h_and_m`, `ladders_other`, `fluency`, `scorers`, `self_pref`, `practice`, `noise`, `memorisation`, `survey`). Always also store `metrics/delta_tau_L4_minus_L2` when it exists (carry the earlier value forward otherwise).\n",
+  "metric": {
+    "primary": "delta_tau_CL_minus_L2",
+    "maximize": true,
+    "dataset_keys": [
+      "metasyn_dev",
+      "metasyn_heldout"
+    ],
+    "description": "Delta_tau = mean over reviews of [tau_x(CL, Opus judge) - tau_x(L2, frozen embedding comparator)], the cross-report Kendall concordance of each layer's score with the damage level (ties as no evidence) on the real-mix fusion ladders of MetaSyn's 12 released configurations; metasyn_dev at the g-devgate item and stage 1 (reported before any held-out score), metasyn_heldout in stage 2 (decides C1)"
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "label": "C1 (primary; RQ1, Act 2)",
+      "primary": true,
+      "source": "/Users/kyc/PythonProject/AI-Scientist-v2/ai_scientist/ideas/research_agent_validation_v2_research/gen_6/step8_hypothesis.md",
+      "text": "The reference-anchored checklist (CL; Opus judges each item of the rendered reference supported, contradicted or absent, every text alone) falls more monotonically than embedding similarity (L2) along real-mix perturbation ladders of MetaSyn's 12 configurations - Delta_tau >= 0.10 - shifts by less than 0.02 under Claude's certified same-span rewordings (the rerun shift inside the same margin), and ranks real wrong-direction reports below correct ones more often than L2 with direction cues masked and D0 / direction items dropped.",
+      "h0": "E7: the one-sided 95 % upper bound of Delta_tau = tau_x(CL) - tau_x(L2) on the real-mix ladder lies below 0.10; or E6: the 90 % interval of the signed rewording shift D_rw of Claude's certified same-span rewordings lies entirely outside -0.02 to 0.02; or, once the ladder condition is met, E9: the one-sided 95 % upper bound of Delta_C = C(CL) - C(L2) on real direction errors lies at or below 0. Supported only when the one-sided 95 % lower bound of Delta_tau is at or above 0.10, D_rw's and the rerun shift D_re's 90 % intervals lie within -0.02 to 0.02, and the one-sided 95 % lower bound of Delta_C is above 0; undecided otherwise (with the ladder undecided, E9 is read as a scope check and the claim stays undecided).",
+      "test": "E7 (cluster bootstrap over 71 held-out reviews, one-sided 95 % bounds), E6 (90 % intervals of D_rw and D_re within +/- 0.02), E9 (Delta_C one-sided bound > 0, read once E7 is met); E5 oracle gate first",
+      "stages": [
+        2
+      ]
+    },
+    {
+      "id": "H2",
+      "label": "C2 (Act 2)",
+      "source": "/Users/kyc/PythonProject/AI-Scientist-v2/ai_scientist/ideas/research_agent_validation_v2_research/gen_6/step8_hypothesis.md",
+      "text": "Claim-level entailment (L3) falls more monotonically than L2 on the same ladders by at least 0.10.",
+      "h0": "The one-sided 95 % upper bound of Delta_tau(L3 - L2) lies below 0.10.",
+      "test": "E8: one-sided 95 % lower bound of Delta_tau(L3 - L2) >= 0.10 supported, upper bound < 0.10 refuted, else undecided.",
+      "stages": [
+        2
+      ]
+    },
+    {
+      "id": "H5",
+      "label": "C5 (Act 1, search)",
+      "source": "/Users/kyc/PythonProject/AI-Scientist-v2/ai_scientist/ideas/research_agent_validation_v2_research/gen_6/step8_hypothesis.md",
+      "text": "At search, L4 (PICO slots of a record against the topic's protocol) separates CLEF TAR's content-level relevant records from topical non-relevant ones better than L2 by at least 0.05 AUC over 30 held-out topics.",
+      "h0": "The one-sided 95 % upper bound of AUC_L4 - AUC_L2 lies below 0.05.",
+      "test": "E10: lower bound >= 0.05 supported, upper bound < 0.05 refuted, else undecided (L46 when content-level labels are missing).",
+      "stages": [
+        3
+      ],
+      "dropped": "stage 3 gated off (budget, keys): C5 not tested"
+    }
+  ],
+  "expected_failures": [
+    "C1 undecided is the most likely single outcome: the plan's odds give C1 undecided about 0.62 and the likeliest leaf is an informative null (L10).",
+    "The oracle passing does not make the ladder condition reachable unless the realised Delta_tau is near 0.15 (dev value reported in stage 1; below 0.15 the supported branch is read as unlikely).",
+    "Small Qwen2.5 scorers (0.5B-3B) parse little; their H is read parsed-only beside the tie reading."
+  ],
+  "experiments": [
+    {
+      "id": "E0",
+      "title": "[instrument] Data, splits, keys and freeze",
+      "text": "E0 [instrument] Data, splits, keys and freeze. MetaSyn (GitHub THUIR/MetaSyn, MIT for code and project annotations, upstream PubMed / PMC terms for article text; Hugging Face THUIR/MetaSyn; download): the 1,032 released reports of 12 configurations for the 86 test reviews (their generator ids recorded), the evaluator records and the human source-review annotations; 15 dev / 71 held-out reviews drawn with a fixed seed. CLEF TAR 2017-2019 (MIT; git clone + PubMed E-utilities): 5 dev / 30 held-out topics, content-level labels confirmed for every drawn topic. LitSearch (on disk; MIT): 5 dev / 20 held-out questions. Si et al. release (MIT; idea texts unverified): 24 dev / 123 held-out ideas for the planning ladders. SurveyBench (Hugging Face; licence unverified): 2 dev / 8 held-out topics, per topic the most recent human survey in its list. Planning inputs: the 16 frozen ready questions of the four protocol topics not yet planned by Claude-run ideate (the 14 already planned excluded, this study's own question among them). Recorded: which keys exist at the freeze (GPT, Gemini, Qwen2.5 32B / 72B). Decision margins are fixed in advance; only prompts, the matching threshold, the comparator choice and the edit-kind frequencies are set on dev. This is the study's second registration: the first (commit ad33199, run 2026-10-24_01-07-36_scoring_layer_perturbation_ladders_attempt_0) stopped at its Stage 1 dev gate and scored no held-out text; its dev outputs are pilot data, its split lists are kept. Rules, margins, prompts, code and split lists committed by git hash before any held-out score; timestamped once the user pushes the commit to a public remote. CPU minutes (estimated).",
+      "role": "precondition",
+      "deps": [],
+      "hypotheses": [],
+      "conventions": [],
+      "placement": {
+        "outside": "prereg"
+      },
+      "cost": "tier 0: CPU minutes + downloads (MetaSyn, CLEF TAR + E-utilities, SurveyBench, Si release, ~45 GB of model weights)",
+      "impl_note": "Outside the tree: the prereg node (rules, margins, split lists) and the data / env / key gates. [RG8] record every item's publication date (MetaSyn source review, CLEF TAR topic review, LitSearch target, SurveyBench survey, Si idea) in `<run>/data/freeze/item_dates.csv`; E14 reads it in stage 6. The idea's git-hash commit needs the user's go (repo convention: commit only when asked) - until then the sha256 manifest `prereg/freeze_manifest.json` stands in; the external timestamp is RG3 (deferred, external)."
+    },
+    {
+      "id": "E1",
+      "title": "[instrument] Model registry and generator x scorer cross design (Methods 3.3)",
+      "text": "E1 [instrument] Model registry and generator x scorer cross design (Methods 3.3): ten models - Claude (claude-opus-5-5 subagents), GPT and Gemini (APIs; model id at access, temperature 0), Qwen2.5-Instruct 0.5B, 1.5B, 3B, 7B, 14B (local MPS) and 32B, 72B (API) - each as generator (Acts 1, 4) and as structured-field extractor and judge (Act 4); name, version, access date, decoding and retries recorded; at most two retries per run. Local-or-hosted rule: a local Qwen size whose dev fusion run takes more than 6 h per review runs through a hosted API with the same weights, recorded. Qwen2.5-3B (rewording writer, never scoring a text it reworded), Qwen2.5-7B (polishing writer), RoBERTa-large MNLI (meaning check) and GPT-2-large (perplexity) are not scorers. A missing key at the freeze is logged and its family's rows are reported as not run.",
+      "role": "build",
+      "deps": [
+        "E0"
+      ],
+      "hypotheses": [],
+      "conventions": [],
+      "placement": {
+        "stage": "1_instruments_dev"
+      },
+      "cost": "~2 nodes x 30 min (registry, runners, key check, dev timing table); no tokens beyond E4's dev pilot",
+      "impl_note": "Build `<run>/code/models.py`: one registry entry per model (name, version / model id at access, access route and date, decoding, retries) written to `<run>/data/registry/model_registry.json`; local Qwen runner (transformers, MPS, fp16, temperature 0) with a resumable batch driver; API clients only for families whose key exists (names only, never print a key); the Claude side is the subagent cache (data notes). The local-or-hosted decision per Qwen size is made from E4's dev pilot timing: > 6 h per dev fusion review -> hosted API with the same weights if a hosting key exists, recorded; otherwise the size stays local on the number of held-out reviews that fits, that number fixed before any held-out score, or is reported as not run."
+    },
+    {
+      "id": "E2",
+      "title": "[instrument] Scoring layers built and frozen on the dev reviews (Act 2, Table 1)",
+      "text": "E2 [instrument] Scoring layers built and frozen on the dev reviews (Act 2, Table 1): gates G (ideate's checks in content mode on copies outside the ledger, giving flag rates); lexical overlap (ROUGE-L F1; BM25 at search, k1 1.5, b 0.75); embedding similarity, the stronger on dev of greedy token-embedding F1 on SPECTER2 base and sentence cosine on BGE-large-en-v1.5 (download), the other reported; claim-level entailment (Claude decomposition, DeBERTa-v3 MNLI both ways; not applied at search); structured fields (Claude extraction of typed tuples, matching rule with one threshold set on dev; PICO slots against the topic's protocol at search), read beside with its failed dev checkpoint stated (two-run tuple agreement 0.65 < 0.80); the reference-anchored checklist CL, the primary layer (per review a checklist built once from the rendered reference - criteria and finding items from Claude's tuple extraction of it, the effect-direction item D0, numeric items Q for the numbers it reports, prompt checklist v2 frozen on dev - and every text judged alone by Claude Opus 5.5, item by item supported / contradicted / absent, CL_net = (S - X) / items; not applied at search or planning, which have no reference); an LLM judge (Claude, rubric 1-5 per field). Every layer scores against the same reference: the review's annotated fields rendered as plain sentences by a fixed template (no model), from which the structured layer extracts its reference tuples like any text; the published abstract is a second reference read beside. Checkpoint: the checklist's reference self-check >= 0.95 and two judge runs agreeing on >= 0.90 of items on the dev texts (registered before the lock); parse >= 98 %; NLI >= 20 pairs / s on MPS; the structured-field extractor's direction and tuple agreement reported.",
+      "role": "build",
+      "deps": [
+        "E0",
+        "E1"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "xieetal2026#E3@metrics",
+        "khraishaetal2023#E3@metrics"
+      ],
+      "placement": {
+        "stage": "1_instruments_dev"
+      },
+      "cost": "~3 nodes x 40 min; ~3M Claude-subagent tokens (dev extraction x2 runs, decomposition, judge); NLI / embeddings ~1 h MPS",
+      "impl_note": "Dev reviews only (15). Layers: G, L1, L2 (the stronger on dev of SPECTER2 token F1 and BGE-large cosine - frozen in the first registration: SPECTER2 token F1), L3 Claude decomposition + DeBERTa-v3 MNLI, L4 Claude typed-tuple matching (read beside; its failed dev checkpoint EV10 stated), CL the reference checklist v2 (reuse `pilot_dev_prior/checklists_v2/`; items from Claude's tuple extraction of the rendered reference, D0, numeric items Q; Opus judges every text alone - one text and its own checklist per call, versions of one report never together; CL_net = (S - X) / items), L5 Claude judge. Checkpoint: CL self-check >= 0.95, two judge runs agree on >= 0.90 of items (g-devgate), parse >= 98 %, NLI >= 20 pairs / s."
+    },
+    {
+      "id": "E3",
+      "title": "[instrument] Perturbation ladders, degraded step by step (Act 2, Table 1; F1)",
+      "text": "E3 [instrument] Perturbation ladders, degraded step by step (Act 2, Table 1; F1): six versions per output - intact; 1, 2, 3 nested meaning-changing edits; a same-span rewording; a whole-text paraphrase. Fusion: dev-report fields that disagree with the human annotation are coded into kinds fixed before coding - encoded (reversed direction, negated finding, criteria swap or polarity flip, omitted finding, added finding) and unencoded (changed magnitude or certainty, changed number) - and edits are drawn at those frequencies. Search: 1-3 relevant records of a top-20 list replaced by same-topic hard negatives; rewording and paraphrase on the records' abstracts. Planning: flipped predicted direction, negated key claim, swapped method or dataset slot. Same-span rewordings by Claude for every output (decide E6), and by the best-certifying GPT and Gemini model when their keys exist (beside), certified by a lexicon check and RoBERTa-large MNLI both ways; whole-text paraphrases certified and reported, not deciding. The checklist-targeted ladder v3 (every edit changes agreement with one item) is built beside the real-mix ladder as an upper bound. Checkpoint on dev: edits >= 95 % and Claude's same-span rewordings >= 90 % pass (0.958 in the pilot); the oracle's arbitrable share x per-edit change >= 0.19 between-report SDs on the real-mix ladder (else edit density doubled once, for every layer); the checklist judges the dev real-mix ladder and rewordings, and its dev Delta_tau, D_rw and per-review SDs are reported before any held-out score (a Delta_tau below 0.15 logged and the supported branch read as unlikely). About 15M tokens (estimated; the pilot's ladder v2 texts are reused).",
+      "role": "build",
+      "deps": [
+        "E2"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "dahlbergetal2025#E1@data"
+      ],
+      "placement": {
+        "stage": "1_instruments_dev"
+      },
+      "cost": "dev ladders ~2 nodes x 45 min, ~6M Claude-subagent tokens (idea) and ~12 h local Qwen2.5-3B rewording in all (~2 h on dev here, ~10 h for the held-out ladders generated in stage 2 with the frozen operator)",
+      "impl_note": "Reuse the first registration's dev ladders: real-mix ladder v2 (kinds and frequencies of EV1; it DECIDES), ladder v3 (built against the checklist's items; an upper bound, never deciding), Claude same-span rewordings rw_c2 certified 0.958 (EV9) and whole-text paraphrases pp_c2 (certified only, beside). Each edit is classified arbitrable / other from the edit log against the frozen items BEFORE judging. GPT and Gemini rewriters only when keys exist (beside). Held-out ladders are generated in stage 2 by the frozen operator."
+    },
+    {
+      "id": "E4",
+      "title": "[instrument] The ten generators run ideate on fixed inputs (Act 1)",
+      "text": "E4 [instrument] The ten generators run ideate on fixed inputs (Act 1): search (a) - ideate's blind screening on CLEF TAR's fixed candidate sets (30 held-out topics); search (b) - ideate's A1-A5 on 20 held-out LitSearch questions, every generator in one recorded access window; fusion - the fusion block and a frozen adapter on the question and included studies of all 71 held-out MetaSyn reviews (3 dev for timing); planning - P1-P5 on the 16 frozen questions. Claude-run ideate's fusion reports also enter the primary ladders. Premise difference stated: ideate is given the included studies MetaSyn's pipelines retrieved themselves. About 169M tokens per generator (estimated): Claude ~169M subagent, GPT, Gemini and Qwen2.5 32B / 72B ~676M API, Qwen2.5 0.5B-14B ~1,500 local MPS hours unless moved by the local-or-hosted rule.",
+      "role": "extension",
+      "deps": [
+        "E0",
+        "E1"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "xieetal2026#E2@data",
+        "ajithetal2024#E1@data",
+        "wangetal2024#E1@data"
+      ],
+      "placement": {
+        "dropped": "stage 3 gated off: not run (budget, keys)"
+      },
+      "cost": "Act 1 production ~169M tokens per generator (idea): Claude ~169M subagent; GPT, Gemini, Qwen2.5-32B/72B ~676M API; Qwen2.5 0.5B-14B ~1,500 local MPS h unless moved by the local-or-hosted rule. Runs as background batch jobs; ~2 consolidation nodes x 30 min. Dev pilot (stage 1 touch): ~10M tokens per generator, ~33 h local",
+      "impl_note": "The idea labels E4 [instrument]; it is homed in stage 3 with its consumers because the idea's staged order runs the primary path first (role extension here: its outputs are Act 1's data). Stage 1 runs only the dev pilot (3 dev reviews, 5 dev CLEF topics, 5 dev LitSearch questions; one dev review cap of 6 h for Qwen 7B / 14B) to time every generator. Production (search (a) 30 topics blind screening, search (b) 20 LitSearch questions in one recorded access window, fusion block + frozen adapter on 71 held-out reviews, planning P1-P5 on the 16 questions) is a set of resumable batch jobs outside the nodes (Claude: subagents; Qwen: background drivers; API: background clients); nodes consolidate manifests, outputs and failure kinds. By the assumed rates only Qwen2.5-14B (~6.7 h per review) crosses the 6 h line; Qwen2.5-7B (~3.3 h) stays local - to be timed."
+    },
+    {
+      "id": "E5",
+      "title": "[control C1] Positive control (Act 2)",
+      "text": "E5 [control C1] Positive control (Act 2): an oracle checklist that applies the edit log to each report's intact judgements (an edit that touches an item of the reference turns it contradicted or absent, an edit that touches none changes nothing), read through the same concordance; its one-sided 95 % lower bound must reach 0.10 on held-out, or no layer comparison is read from the ladders.",
+      "role": "control",
+      "deps": [
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [
+        "H1"
+      ],
+      "conventions": [
+        "dahlbergetal2025#E1"
+      ],
+      "placement": {
+        "stage": "2_c1_c2_fusion_heldout"
+      },
+      "cost": "~1 node x 20 min (no new LLM calls: edit log + intact tuples)",
+      "impl_note": "First block of stage 2 and its gate: the oracle checklist (edit log applied to each report's intact judgements: an arbitrable edit turns its item contradicted or absent, another edit changes nothing) through tau_x; one-sided 95 % lower bound >= 0.10 on held-out, else no layer comparison is read (leaf L3)."
+    },
+    {
+      "id": "E6",
+      "title": "[control C1] Negative control aimed at surface sensitivity (Act 2, shift table)",
+      "text": "E6 [control C1] Negative control aimed at surface sensitivity (Act 2, shift table): every intact report's Claude same-span rewording is judged alone, and the intact report a second time in another call context; the signed shift D_rw = mean CL_net(intact) - CL_net(rewording), cluster bootstrap over reviews; invariant when its 90 % interval lies within -0.02 to 0.02 (a margin on the signed mean, where per-text noise averages out) and the rerun's signed shift also lies within it (else undecided: the judge drifts), non-invariant (the claim refuted) when it lies entirely outside; beside it the mean per-text absolute shift of the rewording against that of the rerun; GPT- and Gemini-written rewordings and certified whole-text paraphrases read beside, never deciding. All layers' shifts reported.",
+      "role": "control",
+      "deps": [
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [
+        "H1"
+      ],
+      "conventions": [
+        "dahlbergetal2025#E1"
+      ],
+      "placement": {
+        "stage": "2_c1_c2_fusion_heldout"
+      },
+      "cost": "~1 node x 30 min on the stage-2 ladder scores (tokens counted in E7)",
+      "impl_note": "Claude's certified same-span rewording of every held-out report judged alone, and each intact report judged a second time in another call context: D_rw and D_re (signed means, cluster bootstrap); met when both 90 % intervals lie within +/- 0.02; refuted when D_rw's lies entirely outside; undecided otherwise. Beside: mean per-text absolute shift of rewording vs rerun, certified whole-text paraphrases, GPT / Gemini writers."
+    },
+    {
+      "id": "E7",
+      "title": "[tests C1] The ladder condition on the 71 held-out reviews (Act 2, the difference figure; …",
+      "text": "E7 [tests C1] The ladder condition on the 71 held-out reviews (Act 2, the difference figure; F3 by error kind): per review, the cross-report Kendall concordance tau_x of each layer's score with the damage level over version pairs from different reports of the real-mix ladder, on MetaSyn's 12 released configurations (GPT-, DeepSeek- and GLM-written; ideate's Claude-written reports added beside) (ties as no evidence; ties split half beside); Delta_tau = tau_x(checklist, Opus) - tau_x(embedding similarity), cluster bootstrap over reviews, 10,000 resamples. Met when the one-sided 95 % lower bound is at or above 0.10; failed (the claim refuted) when the upper bound lies below 0.10. Reported with fixed readings: edits the reference can arbitrate and the others apart (classified from the edit log against the frozen items before judging) (the conclusion scoped to arbitrable errors when the others' upper bound lies below 0.10), per kind, the checklist-targeted ladder v3 (an upper bound), against the other embedding variant (named when the condition fails against it), against the published abstract as the reference (named when it fails against it), Sonnet 5.5 and Haiku 5.5 as judges on 14 drawn reviews and GPT and Gemini judges when keys exist (Opus named when the condition fails with another judge); tuple matching, claim-level entailment and the LLM judge on the same versions (when the judge meets the condition with a higher difference than the checklist, the conclusion says a holistic judge followed the damage at least as well). About 73M Opus and 28M Sonnet / Haiku subagent tokens (estimated from the pilot's 8.6k per text).",
+      "role": "core-test",
+      "deps": [
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [
+        "H1"
+      ],
+      "conventions": [
+        "dahlbergetal2025#E1",
+        "wangetal2026c#E1"
+      ],
+      "placement": {
+        "stage": "2_c1_c2_fusion_heldout"
+      },
+      "cost": "about 73M Opus and 28M Sonnet / Haiku subagent tokens (estimated from the pilot's 8.6k per text)",
+      "impl_note": "Decision set = held-out real-mix ladders of MetaSyn's 12 configurations (GPT-, DeepSeek-, GLM-written). Opus judges CL; Sonnet and Haiku judge the 14 reviews of `prereg/judge_subset.json` (drawn before any held-out score); GPT / Gemini judges when keys exist; all beside. Fixed readings: arbitrable vs other edits, per kind, ladder v3 (upper bound), BGE comparator, abstract reference, other judges, ideate's Claude-written reports added (stage 3), ties half; L3, L4, L5 on the same versions (when L5 meets the condition with a higher Delta_tau, the conclusion says a holistic judge did at least as well)."
+    },
+    {
+      "id": "E8",
+      "title": "[tests C2] The same contrast for claim-level entailment against embedding similarity on th…",
+      "text": "E8 [tests C2] The same contrast for claim-level entailment against embedding similarity on the same ladders (Act 2): supported when the one-sided 95 % lower bound is at or above 0.10, refuted when the upper bound lies below 0.10.",
+      "role": "extension",
+      "deps": [
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [
+        "H2"
+      ],
+      "conventions": [
+        "dahlbergetal2025#E1"
+      ],
+      "placement": {
+        "stage": "2_c1_c2_fusion_heldout"
+      },
+      "cost": "~1 node x 20 min on the same ladder scores (L3 decomposition tokens inside E7's ~35M)",
+      "impl_note": "Same ladders, same bootstrap as E7; only the layer pair changes (L3 vs L2)."
+    },
+    {
+      "id": "E9",
+      "title": "[tests C1] The real-error condition, read once the ladder condition is met (Act 2, the rea…",
+      "text": "E9 [tests C1] The real-error condition, read once the ladder condition is met (Act 2, the real-error figure): on unperturbed held-out reports, within each review over pairs of RAG reports with one direction-correct and one direction-wrong (the report's own categorical statement, else MetaSyn's evaluator record, against the annotated Effect_Direction, the human-made correct answer), the concordance of each layer's score of the criteria and key-insight sections (conclusion removed, every direction and negation cue masked, the checklist without the direction item D0 and without items whose value is a direction or a negation (the pilot's fixed mask operator)) with correctness; met when the one-sided 95 % lower bound of the checklist minus embedding-similarity concordance is above 0, failed (the claim refuted) when the upper bound is at or below 0; reported on deterministic labels only and without reviews the memorisation probe flags; ProtoMA reports apart. A met condition shows that the checklist ranks wrong-direction reports lower through the criteria, exposures and outcomes it reads with direction cues masked - errors that co-occur with a wrong direction, not detection of the direction.",
+      "role": "core-test",
+      "deps": [
+        "E2"
+      ],
+      "hypotheses": [
+        "H1"
+      ],
+      "conventions": [
+        "xieetal2026#E3@data"
+      ],
+      "placement": {
+        "stage": "2_c1_c2_fusion_heldout"
+      },
+      "cost": "~1 node x 30 min; ~3M Claude-subagent tokens (masked-section extraction on ~60 reviews' RAG reports)",
+      "impl_note": "CL without D0 and without direction / negation items, texts masked by the fixed dev operator (EV5). Read as condition 3 only once E7's ladder condition is met; otherwise a scope check (C1 stays undecided). The reading 'without reviews the memorisation probe flags' needs E14, which runs in stage 6: it is computed there as E9's fixed secondary reading and never re-decides C1. Deterministic-label-only reading and ProtoMA apart are computed here. [Gate g-metasyn 2026-10-24] User decision 2026-10-24 (option b): E9 keeps RAG reports only and accepts the reviews that have pairs. Measured at the gate: 56 of all 86 reviews have >= 1 direction-correct and >= 1 direction-wrong RAG report (evaluator record), so about 46 of the 71 held-out (exact count fixed when the split is drawn); mean 8.8 pairs per review (0 in 30). Power recomputed (one-sided alpha 0.05, 80 %): smallest Delta_C detectable above 0 with 46 reviews = 0.059 at per-review SD 0.16 (the plan's assumption), 0.092 at SD 0.25, 0.121 at SD 0.33 (the SD the mock paper derived from ~9 pairs per review); with 60 reviews it was 0.051 / 0.106. The rule (lower bound > 0) is unchanged; an undecided E9 becomes more likely, which moves odds from L6 toward L8 / L14 - leaf odds are not re-estimated here (that is an ideate P3 revision)."
+    },
+    {
+      "id": "E10",
+      "title": "[tests C5] Search against human labels (Act 1, Table H; E10 figure)",
+      "text": "E10 [tests C5] Search against human labels (Act 1, Table H; E10 figure): per held-out CLEF TAR topic, up to 30 relevant, 30 hard-negative and 30 random judged non-relevant records; each layer's AUC against the content-level label; the structured-field (PICO slots against the topic's protocol) minus embedding-similarity AUC supported when its one-sided 95 % lower bound is at or above 0.05, refuted when the upper bound lies below 0.05. The abstract-level label's AUC (about 0.75 by construction under this sampling) is a between-level figure, not a ceiling. About 25M tokens with E12's search part (estimated).",
+      "role": "extension",
+      "deps": [
+        "E0",
+        "E2"
+      ],
+      "hypotheses": [
+        "H5"
+      ],
+      "conventions": [
+        "wangetal2024#E1@data",
+        "wangetal2024#E2@data"
+      ],
+      "placement": {
+        "dropped": "stage 3 gated off: not run (budget, keys)"
+      },
+      "cost": "~1 node x 40 min; ~25M Claude-subagent tokens with E12's search part (idea)",
+      "impl_note": "Up to 30 relevant, 30 hard-negative and 30 random judged non-relevant records per held-out topic; the abstract-level label's AUC (~0.75 by construction) is a between-level figure, not a ceiling."
+    },
+    {
+      "id": "E11",
+      "title": "[descriptive C4] Damage test beside the human reference on the same items (Act 1, Table H …",
+      "text": "E11 [descriptive C4] Damage test beside the human reference on the same items (Act 1, Table H and F8; Act 3, Table M and F5): fusion - the ten generators' completed fusion outputs, H = within-review pair AUC against the annotated direction (on the nine non-Claude generators, all ten beside; the structured layer's and the checklist's unmasked H read the label's own field and are reported as built in), M = intact against one real-error-kind edit of the same outputs; search - E10's records (H) and top-20 lists from the same topics (M); planning - M only. Read by a rule fixed in advance: concordant when the layer first by M is first by H and no pair is ordered oppositely with both intervals clear, discordant with two such pairs, unclear otherwise; Spearman printed as description only; within-stage only. About 14M tokens (estimated).",
+      "role": "extension",
+      "deps": [
+        "E2",
+        "E3",
+        "E4",
+        "E10",
+        "E18"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "xieetal2026#E3"
+      ],
+      "placement": {
+        "dropped": "stage 4 gated off: not run (budget)"
+      },
+      "cost": "~2 nodes x 40 min; ~14M Claude-subagent tokens (idea)",
+      "impl_note": "Estimate C4. Fusion H on the nine non-Claude generators that ran (all ten beside); L4's unmasked fusion H is reported as built in. Concordant / discordant / unclear by the rule fixed in advance; Spearman descriptive only."
+    },
+    {
+      "id": "E12",
+      "title": "[descriptive C6] Search and planning ladders and the gates (Act 3, Table M rows; appendix)",
+      "text": "E12 [descriptive C6] Search and planning ladders and the gates (Act 3, Table M rows; appendix): monotonicity, discrimination and rewording ratios of every layer on the top-20 lists of BM25, SPECTER2 and ideate (CLEF TAR, LitSearch) and on planning ideas (Si's 123 held-out ideas, ideate's earlier ideas and Claude-run ideate's plans on the 16 questions), scored against each idea's own motivation and whole by the judge; the gates' flag rates on damaged and reworded copies of Claude-run ideate's records and plans, the ledger's hash check apart. Planning is read as the layers the damage test would choose, not as agreement with experts. About 9M tokens (estimated).",
+      "role": "extension",
+      "deps": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "ajithetal2024#E1@data",
+        "si2025#E2@data"
+      ],
+      "placement": {
+        "dropped": "stage 4 gated off: not run (budget)"
+      },
+      "cost": "~1 node x 40 min; ~9M Claude-subagent tokens (idea); rewordings of search / planning outputs inside E3's Qwen hours",
+      "impl_note": "Estimate C6. Planning is read as the layers the damage test would choose, never as agreement with experts. Gates' flag rates on damaged / reworded copies of Claude-run ideate's records and plans (copies outside the ledger), the ledger's hash check apart."
+    },
+    {
+      "id": "E13",
+      "title": "[descriptive C7] Score credibility, self-preference (Act 4, F7 and the gap table)",
+      "text": "E13 [descriptive C7] Score credibility, self-preference (Act 4, F7 and the gap table): generators and scorers Claude, GPT, Gemini and Qwen2.5-72B; per scorer a regression of the standardised score on direction correctness with review fixed effects over the four generators' fusion outputs; the mean diagonal minus mean off-diagonal for the judge and for the checklist, and the checklist-versus-judge own-family gap (their difference), cluster bootstrap.",
+      "role": "extension",
+      "deps": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "si2025#E2@metrics"
+      ],
+      "placement": {
+        "dropped": "stage 5 re-purposed on 2026-11-08 for the post hoc judge and layer runs; the self-preference matrix (E13) and the practical-choice frontier (E21) are not run (budget); listed in TS10"
+      },
+      "cost": "~1 node x 30 min; scorer rows shared with E20 (Claude ~3.5M, API 4 x ~3.5M)",
+      "impl_note": "Estimate C7. Needs the four families' fusion outputs; a family without a key loses its row and column (the tree's N18 route), and with one closed family own-family preference is not separable from quality - say so."
+    },
+    {
+      "id": "E14",
+      "title": "[descriptive C7] Score credibility, memorisation probe (Act 4, table)",
+      "text": "E14 [descriptive C7] Score credibility, memorisation probe (Act 4, table): each of the ten models completes a MetaSyn source review's conclusion, a SurveyBench survey's reference list and a LitSearch target's title from the title or question alone; recall above a shuffled-title baseline flags the item, and flagged items are reported apart.",
+      "role": "robustness",
+      "deps": [
+        "E0",
+        "E1",
+        "E7",
+        "E9"
+      ],
+      "hypotheses": [],
+      "conventions": [],
+      "placement": {
+        "stage": "6_credibility_and_survey_arm"
+      },
+      "cost": "~2 nodes x 30 min; ~1M Claude, ~4M API tokens, ~10 h local Qwen (probe)",
+      "impl_note": "Estimate C7 (memorisation). [RG8] per split, the oldest and newest item dates (E0's item_dates.csv) and each model's stated training cutoff (E1's registry); E7's Delta_tau, E9's Delta_C, E10's AUC difference and E18's fusion direction accuracy recomputed on items published after each scorer's / generator's cutoff where at least 5 such items exist, else 'none exist' stated. Also E9's fixed reading without flagged reviews."
+    },
+    {
+      "id": "E15",
+      "title": "[descriptive C7] Score credibility, noise (Act 4, F10)",
+      "text": "E15 [descriptive C7] Score credibility, noise (Act 4, F10): identical calls rerun on 10 % of items per stage and LLM layer, reference / output order swapped on 25 % for the judge (flip rate minus rerun flip rate); Claude in the main text, the other families in an appendix.",
+      "role": "robustness",
+      "deps": [
+        "E7",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "khraishaetal2023#E2",
+        "tandsouza2026#E1"
+      ],
+      "placement": {
+        "dropped": "not run (budget): E15 ~10M, E16 ~20M Claude tokens; stage 6 reduced to RG8"
+      },
+      "cost": "~2 nodes x 30 min; ~10M Claude-subagent tokens (10 % reruns, 25 % order swaps), API rows in the appendix if keys",
+      "impl_note": "Estimate C7 (noise). Claude in the main text, the other families in an appendix."
+    },
+    {
+      "id": "E16",
+      "title": "[descriptive C6] Conceptual-survey arm, a descriptive repetition of the ladder on a second…",
+      "text": "E16 [descriptive C6] Conceptual-survey arm, a descriptive repetition of the ladder on a second dataset and another kind of synthesis - not a second test (Act 3, table): SurveyBench's human surveys (one per topic by the E0 rule) and AutoSurvey and SurveyForge surveys re-implemented from their released prompts on Claude subagents (about 0.75M tokens each, estimated), ladders on the abstract and conclusion sections; 8 held-out topics, descriptive.",
+      "role": "robustness",
+      "deps": [
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "yanetal2025#E1@data",
+        "wangetal2024a#E1"
+      ],
+      "placement": {
+        "dropped": "not run (budget): E15 ~10M, E16 ~20M Claude tokens; stage 6 reduced to RG8"
+      },
+      "cost": "~2 nodes x 40 min; ~20M Claude-subagent tokens (AutoSurvey + SurveyForge regeneration ~0.75M each per topic, ladders)",
+      "impl_note": "Estimate C6, descriptive repetition on a second dataset - not a second test of C1. SurveyBench licence is unverified (RG4, external): keep texts out of the release if unresolved."
+    },
+    {
+      "id": "E17",
+      "title": "[release] Code, layer implementations, prompts, edit logs, frozen item lists with hashes, …",
+      "text": "E17 [release] Code, layer implementations, prompts, edit logs, frozen item lists with hashes, all scores, the model registry and the cost report. Totals (estimated): about 600M Claude-subagent tokens (the first registration's 525M plus about 70M for judging every text with the checklist; about 135 h at the rate measured here), about 1.06B API tokens (GPT, Gemini, Qwen2.5 32B / 72B; USD at the access date), about 1,500 local MPS hours for Qwen2.5 0.5B-14B unless moved by the local-or-hosted rule, plus about 70 h for local rewording, polishing, scoring rows, NLI and embeddings; no GPU. Staged order: primary path first (about 105M tokens, about 24 h), then C2, C5 and C4 search, Claude and small Qwen runs, API families as keys arrive, the polishing test, Qwen 7B / 14B, the survey arm.",
+      "role": "release",
+      "deps": [
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E18",
+        "E19",
+        "E20",
+        "E21"
+      ],
+      "hypotheses": [],
+      "conventions": [],
+      "placement": {
+        "outside": "release"
+      },
+      "cost": "last tier: packaging, CPU minutes",
+      "impl_note": "Edited / polished MetaSyn texts carry upstream PubMed / PMC terms: release edit logs and scores where texts cannot be redistributed (RG4)."
+    },
+    {
+      "id": "E18",
+      "title": "[descriptive C9] Ground-truth benchmark of the ten generators (Act 1, Table 2, F15, F14; N…",
+      "text": "E18 [descriptive C9] Ground-truth benchmark of the ten generators (Act 1, Table 2, F15, F14; NEW): per generator and stage, completion within two retries (output parses and passes ideate's deterministic checks; the A1.e verdict logged, not used) and failure kinds (format or schema invalid, refused by ideate's check, context or budget exceeded, fabricated id, off-task, valid); quality completed-only and all runs (a failed run counts as wrong): search (a) recall and precision of the included set against content-level labels, search (b) recall@20 of the target ids, fusion direction accuracy of the adapter's categorical field against the annotated Effect_Direction and cited-id validity against the input list, planning completion only; no scoring layer; 95 % intervals clustered over topics, questions or reviews; compared within a stage only.",
+      "role": "extension",
+      "deps": [
+        "E4"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "xieetal2026#E2@metrics",
+        "ajithetal2024#E1@metrics",
+        "wangetal2024#E1@metrics"
+      ],
+      "placement": {
+        "dropped": "stage 3 gated off: not run (budget, keys)"
+      },
+      "cost": "~1 node x 30 min (CPU; no scoring layer)",
+      "impl_note": "Estimate C9. Completed-only and all-runs readings; 95 % intervals clustered over topics / questions / reviews; compared within a stage only."
+    },
+    {
+      "id": "E19",
+      "title": "[descriptive C10] The two-by-two polishing test (Act 1, interaction plot, FI forest, check…",
+      "text": "E19 [descriptive C10] The two-by-two polishing test (Act 1, interaction plot, FI forest, checks table; NEW): 852 MetaSyn reports (71 held-out reviews x 12 configurations); correct = as released, wrong = one real-error-kind edit (E3 mix, checked); plain or polished after the edit by Claude and by Qwen2.5-7B (3,408 polishing calls, 5,112 versions scored); meaning kept (RoBERTa-large MNLI both ways >= 0.9, lexicon) and fluency raised (GPT-2-large perplexity down >= 15 %), drops counted per cell and writer; per layer the fluency illusion index with a cluster bootstrap (90 % interval) and the hardest-pair AUC, a mixed model beside; readings fixed in advance (resists polishing, partly, rewards fluency over meaning, blind to the error); the Qwen-polished reading primary, Claude-polished and pooled beside. About 46M tokens and 14 h of local polishing (estimated).",
+      "role": "extension",
+      "deps": [
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "dahlbergetal2025#E1"
+      ],
+      "placement": {
+        "dropped": "stage 4 gated off: not run (budget)"
+      },
+      "cost": "~3 nodes x 40 min; ~46M Claude-subagent tokens (idea), ~14 h local Qwen2.5-7B polishing + ~2 h GPT-2-large / RoBERTa checks",
+      "impl_note": "Estimate C10. Up to 852 reports x (correct / wrong) x (plain / polished by Claude / polished by Qwen2.5-7B) = 5,112 versions; wrong = one real-error-kind edit from the E3 mix (checked); the Qwen-polished reading is primary, Claude-polished and pooled beside, their difference a self-preference signal."
+    },
+    {
+      "id": "E20",
+      "title": "[descriptive C7] The models as scorers (Act 4, F9; NEW for the Qwen series)",
+      "text": "E20 [descriptive C7] The models as scorers (Act 4, F9; NEW for the Qwen series): each of the ten models as checklist judge and as LLM judge on the fusion items of E11 (as structured-field extractor and claim decomposer one model per family); H per scorer, parse rate, unparsable read as a tie and parsed-only beside, H without the scorer's own family's outputs beside; the size trend over Qwen2.5 described.",
+      "role": "extension",
+      "deps": [
+        "E1",
+        "E11"
+      ],
+      "hypotheses": [],
+      "conventions": [
+        "si2025#E2@metrics"
+      ],
+      "placement": {
+        "stage": "5_scorers_and_practice"
+      },
+      "cost": "~2 nodes x 30 min; Claude ~3.5M, API 4 x ~3.5M, ~30 h local Qwen scorer rows (idea)",
+      "impl_note": "[post hoc, 2026-11-08] Run as decided on 2026-11-07 (storyline M6.post, D-keys, D-l5, D-L3): judges GPT-6 Astra (gpt-6-astra) and Gemini 4 Argon (gemini-4-argon) on the frozen held-out checklist batches heldout/judge/tasks/ (code/api_judge.py; the Output paragraph of the frozen instructions adapted for an API reply, recorded in every file's _meta); L5 (l5_judge_v1) and L3 decomposition (l3_decompose_v1) on heldout/l35/tasks_l5|tasks_l3 (code/heldout_l35_prepare.py, same opaque ids); L3 entailment with DeBERTa-v3 MNLI both ways (first run's l35_dev_score.py nli). Outputs in data/llm_cache/<judge>/<task>/ in Opus's cache format so heldout_score.py (J_DIR), reliability_reads.py, levels_table.py, invariance_table.py, agreement_table.py read them unchanged. The Qwen series, the extractor rows and the fusion items of the original E20 are not run (budget). [RG16]"
+    },
+    {
+      "id": "E21",
+      "title": "[descriptive C4] Practical choice (Act 5, F11, F12, recipe box)",
+      "text": "E21 [descriptive C4] Practical choice (Act 5, F11, F12, recipe box): USD per 1,000 fusion reports scored at the access-date list price (local Qwen2.5-7B at 0 API with its hours) against fusion H for each layer and scorer; the one-sided half-width of the primary difference against the number of reviews at per-review SD 0.20, 0.34 and 0.50, marked at 71 and 86; a scoring recipe conditional on the outcome.",
+      "role": "extension",
+      "deps": [
+        "E1",
+        "E7",
+        "E11",
+        "E20"
+      ],
+      "hypotheses": [],
+      "conventions": [],
+      "placement": {
+        "dropped": "stage 5 re-purposed on 2026-11-08 for the post hoc judge and layer runs; the self-preference matrix (E13) and the practical-choice frontier (E21) are not run (budget); listed in TS10"
+      },
+      "cost": "~1 node x 20 min (CPU)",
+      "impl_note": "Estimate C4 (practice). USD at the access-date list price recorded in E1's registry; local Qwen2.5-7B at 0 API with its hours; design curve at per-review SD 0.20, 0.34, 0.50, marked at 71 and 86; the recipe written conditional on the leaf reached, not on the L6 scenario."
+    }
+  ],
+  "stages": [
+    {
+      "name": "Outside the tree · before the run",
+      "key": null,
+      "label": "pre-flight",
+      "color": "#ff86e0"
+    },
+    {
+      "name": "Stage 1 · 儀器與 dev 凍結：模型登錄、六個計分層、擾動階梯、生成器 dev 試跑",
+      "key": "1_instruments_dev",
+      "archetype": "implement",
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "touches": [
+        {
+          "id": "E5",
+          "what": "oracle quantity on dev: p_enc x d_o / sigma_b"
+        },
+        {
+          "id": "E7",
+          "what": "realised Delta_tau and per-review SD on the 15 dev reviews, reported before any held-out score"
+        }
+      ],
+      "hypotheses": [],
+      "num_drafts": 3,
+      "multi_seed": false,
+      "goals": [
+        {
+          "id": "g1.1",
+          "text": "E2 checkpoint (tree N1) on the 15 dev reviews: CL reference self-check >= 0.95 and two-run item agreement >= 0.90 (from g-devgate, re-read by the stage code); decomposition parse >= 98 %; NLI >= 20 pairs/s on MPS; tokens per item <= 2x estimate; L4's direction and tuple agreement reported (beside); template renders every annotated field",
+          "check": "npy:metasyn_dev/checkpoints/*",
+          "auto": {
+            "node": "8acee19c",
+            "ok": true,
+            "at": "2026-10-31_12-27-11"
+          },
+          "status": "met",
+          "evidence": "node 8acee19c: CL self-check 0.997, two-run item agreement 0.965 (EV1), decomposition parse 1.00, NLI 51.9 pairs/s measured here, tokens per text 1.05x the estimate, template renders every annotated field and keeps the label out; L4 beside: direction 0.929, tuple agreement 0.649"
+        },
+        {
+          "id": "g1.2",
+          "text": "E3 checkpoint (tree N2) on dev: edits >= 95 % and Claude same-span rewordings >= 90 % pass; oracle p_arb x d_o / sigma_b >= 0.19 on the real-mix ladder (after at most one density doubling); CL's dev real-mix Delta_tau, D_rw, D_re and per-review SDs (from g-devgate) reported (Delta_tau < 0.15 logged: supported branch read as unlikely)",
+          "check": "npy:metasyn_dev/ladder_checks/*",
+          "auto": {
+            "node": "8acee19c",
+            "ok": true,
+            "at": "2026-10-31_12-27-12"
+          },
+          "status": "met",
+          "evidence": "node 8acee19c: edits 1.00, Claude same-span rewordings 0.958, oracle index 0.359 (no density doubling); dev Delta_tau(CL - L2) 0.169 [0.143, 0.199], per-review SD 0.066, D_rw 0.008, D_re 0.005 (EV1)"
+        },
+        {
+          "id": "g1.3",
+          "text": "E1 model registry for all ten models and the keys present at the freeze (the E4 dev pilot moved to stage 3's first node)",
+          "check": "file:data/registry/model_registry.json",
+          "auto": {
+            "node": "8acee19c",
+            "ok": true,
+            "at": "2026-10-31_12-27-12"
+          },
+          "status": "met",
+          "evidence": "node 8acee19c: data/registry/model_registry.json, 18 models; GPT, Gemini, Qwen2.5 32B / 72B keys not confirmed (run later, never imputed); the E4 dev pilot moved to stage 3 by revision 1"
+        },
+        {
+          "id": "g1.4",
+          "text": "Dev freeze before stage 2: prompts, checklist prompt and items, comparator choice, edit-kind frequencies and edit density written to prereg/dev_freeze.json with its sha256",
+          "check": "file:prereg/dev_freeze.json",
+          "auto": {
+            "node": "8acee19c",
+            "ok": true,
+            "at": "2026-10-31_12-27-12"
+          },
+          "status": "met",
+          "evidence": "prereg/dev_freeze.json locked on p-prereg (sha1 1ab246e57a01) before stage 1; stage 1 changed nothing it fixes"
+        }
+      ],
+      "selection": "judged",
+      "outcomes": [
+        "CL self-check, two-run item agreement, parse rate, NLI throughput, tokens per item (dev)",
+        "edit / Claude rewording pass rates; oracle p_arb x d_o / sigma_b on the real-mix ladder",
+        "dev Delta_tau (tau_x CL - L2) on the real-mix ladder, D_rw, D_re and per-review SDs (g-devgate)",
+        "dev-pilot table: generator x stage completion, failure kind, tokens and hours per item; local-or-hosted decisions"
+      ],
+      "completion": "implement rule, with one addition: the accepted good node prints every gate_check number (N1 and N2); a good node missing one is improved, not accepted, until max. (Revised: the E4 dev-pilot timing table moved to the start of stage 3.)",
+      "gate_check": {
+        "text": "Tree checkpoints N1 + N2 on dev: CL self-check >= 0.95 and two-run item agreement >= 0.90, decomposition parse >= 98 %, NLI >= 20 pairs/s; edits >= 95 % and Claude same-span rewordings >= 90 %; oracle p_arb x d_o / sigma_b >= 0.19 on the real-mix ladder - each after at most one committed adjustment. FAIL -> leaf L1 (CL or NLI) or L2 (edits / rewordings / oracle), methods-caveat: no layer comparison is read; stop C1, report, re-plan.",
+        "threshold": "cl_selfcheck >= 0.95 AND cl_item_agree >= 0.90 AND parse >= 0.98 AND nli_pairs_per_s >= 20 AND edit_pass >= 0.95 AND reword_pass_claude >= 0.90 AND oracle_index >= 0.19",
+        "on_fail_leaf": "L1 / L2",
+        "status": "pass",
+        "evidence": "node 8acee19c: every N1 + N2 check passes (self-check 0.997 >= 0.95, item agreement 0.965 >= 0.90, parse 1.00 >= 0.98, NLI 51.9 >= 20, edits 1.00 >= 0.95, Claude rewordings 0.958 >= 0.90, oracle index 0.359 >= 0.19)"
+      },
+      "max": 10,
+      "conventions_note": "Field conventions: evaluator-validity studies perturb outputs and read evaluators' responses (dahlbergetal2025#E1, wangetal2026c#E1) and report agreement per dimension on MetaSyn (xieetal2026#E3); here every dev adjustment is fixed in number by the idea. No tune stage: the dev calibrations are capped at one each, and a hyper-parameter star would invite more tuning than the pre-registration allows.",
+      "risks": [
+        "L4 extractor unstable on edited text (dev audit, reruns, oracle bound)",
+        "token cost per item above estimate (checkpoint: <= 2x)",
+        "local Qwen runs exceed the machine (local-or-hosted rule)"
+      ],
+      "feeds": [
+        "F1",
+        "T1",
+        "TS7",
+        "TS9"
+      ],
+      "cost": "Claude ~19M subagent tokens (E2 ~3M, E3 dev ~6M, E4 dev pilot ~10M); API ~38M if all four keys (dev pilot ~9.5M per family); local ~36 h (Qwen 0.5B-3B dev pilot ~21 h, 7B/14B capped ~12 h, rewording ~2 h, NLI / embeddings ~1 h)",
+      "label": "1_instruments_dev",
+      "status": "done",
+      "summary": "stage_summaries/1_instruments_dev.json",
+      "shape": "Multi-root best-first: 3 drafts, then debug or improve",
+      "done": "implement rule, with one addition: the accepted good node prints every gate_check number (N1 and N2) and the E4 dev-pilot timing table; a good node missing one is improved, not accepted, until max",
+      "archetype_goals": [
+        "Focus on getting basic working implementation",
+        "Aim for basic functional correctness",
+        "If you are given \"Code To Use\", you can directly use it as a starting point."
+      ],
+      "summary_done": true,
+      "opened": "2026-10-31_12-10-31",
+      "progress": {
+        "total": 2,
+        "good": 1,
+        "buggy": 1,
+        "running": 0,
+        "is_complete": false,
+        "missing": "E4 dev-pilot timing table (s1-i2): every generator on 3 dev reviews, 5 dev CLEF topics, 5 dev LitSearch questions; local-or-hosted decision per Qwen size - required by the stage's completion rule before a good node is accepted"
+      },
+      "best": "s1-d2",
+      "verdict": {
+        "summary": "The second registration's instruments pass every dev checkpoint; the frozen comparator reproduces exactly under two implementations; the checklist follows damage in all 14 dev reviews while embedding and lexical layers do not. One draft was buggy (its own template check), one good. The E4 dev pilot moved to stage 3 (revision 1).",
+        "best": "8acee19c",
+        "at": "2026-10-31_12-36-24"
+      },
+      "closed": "2026-10-31_12-36-24"
+    },
+    {
+      "name": "Stage 2 · 主路徑：融合階梯上的 C1（E5 → E6 → E7 → E9）與 C2（E8），held-out 71 篇",
+      "key": "2_c1_c2_fusion_heldout",
+      "archetype": "extend",
+      "refs": [
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+      ],
+      "touches": [],
+      "hypotheses": [
+        "H1",
+        "H2"
+      ],
+      "multi_seed": false,
+      "min_node_seconds": 60,
+      "goals": [
+        {
+          "id": "g2.1",
+          "text": "E5 positive control: oracle tau_x on held-out with its one-sided 95 % lower bound (gate: >= 0.10)",
+          "check": "npy:metasyn_heldout/oracle/*",
+          "auto": {
+            "node": "8905a9d9",
+            "ok": true,
+            "at": "2026-11-01_19-24-24"
+          },
+          "status": "met",
+          "evidence": "E5 oracle tau_x 0.389 [0.355, 0.423], 70 reviews (node 8905a9d9, EV3): lower bound >= 0.10, gate passes"
+        },
+        {
+          "id": "g2.2",
+          "text": "E6 invariance: D_rw (Claude certified same-span rewordings) and D_re (rerun) with 90 % intervals; per-text absolute shifts beside; every layer's shifts; whole-text paraphrases and GPT / Gemini writers beside",
+          "check": "npy:metasyn_heldout/invariance/*",
+          "auto": {
+            "node": "8905a9d9",
+            "ok": true,
+            "at": "2026-11-01_19-24-24"
+          },
+          "status": "partial",
+          "evidence": "D_rw -0.0002 [-0.0034, 0.0031] over 797 certified rewordings and D_re -0.0004 [-0.0038, 0.0031] over 840 reruns, both inside +-0.02 (met); per-text absolute shifts 0.026 / 0.030. Not run (budget): whole-text paraphrases, GPT / Gemini writers, the other layers' shifts"
+        },
+        {
+          "id": "g2.3",
+          "text": "E7 + E8: Delta_tau(CL - L2) on the real-mix ladders of MetaSyn's 12 configurations and Delta_tau(L3 - L2) with one-sided 95 % bounds (cluster bootstrap over reviews, 10,000), ties as no evidence and ties-half beside; E7's fixed readings (arbitrable vs other, per kind, ladder v3, BGE, abstract reference, Sonnet / Haiku on 14 reviews, L4 and L5 on the same versions)",
+          "check": "npy:metasyn_heldout/ladder/*",
+          "auto": {
+            "node": "8905a9d9",
+            "ok": true,
+            "at": "2026-11-01_19-24-24"
+          },
+          "status": "partial",
+          "evidence": "E7 Delta_tau(CL - L2) 0.152 [0.131, 0.173], 70 reviews: met. Readings beside: BGE 0.164, arbitrable 0.189 / other 0.051, per kind, per family. Not run (budget, recorded in DECISIONS): E8 / C2 (L3), ladder v3, abstract reference, Sonnet / Haiku subset, L4 and L5 on held-out"
+        },
+        {
+          "id": "g2.4",
+          "text": "E9 real errors: Delta_C(CL - L2) with bounds on RAG pairs, cues masked, D0 and direction items dropped, deterministic-only reading, ProtoMA apart; the C1 verdict by the three-condition rule and the C2 verdict, each named with its leaf",
+          "check": "npy:metasyn_heldout/real_errors/*",
+          "auto": {
+            "node": "8905a9d9",
+            "ok": true,
+            "at": "2026-11-01_19-24-24"
+          },
+          "status": "partial",
+          "evidence": "E9 Delta_C 0.029 [-0.062, 0.115], 46 reviews, 638 pairs: undecided; deterministic-only reading empty (no categorical field). C1 = undecided by the three-condition rule (leaf of branch B3). C2 verdict not computed: E8 not run (budget)"
+        }
+      ],
+      "selection": "judged",
+      "outcomes": [
+        "oracle tau_x and lower bound",
+        "D_rw, D_re with 90 % intervals; per-text absolute shifts; every layer's shifts",
+        "Delta_tau(CL-L2), Delta_tau(L3-L2) with one-sided 95 % bounds; tau_x per layer and error kind (heatmap)",
+        "Delta_C with bounds; per-review C per layer",
+        "C1 leaf (L3-L14) and C2 leaf (L20-L22)"
+      ],
+      "completion": "extend rule: all four goals answered with numbers (the C1 and C2 verdicts named by the rule), or max; if the gate fails after E5, E6-E9 are computed as descriptive only and the stage closes",
+      "gate_check": {
+        "text": "Tree N4 (E5): the oracle's one-sided 95 % lower bound of tau_x on held-out >= 0.10. FAIL -> leaf L3 (methods-caveat: differences between reports swamp the damage; no layer comparison is read from the ladders; C1 and C2 undecided). Within the stage the C1 branches are the rule's, not gates: E6 (D_rw, D_re) fail -> L4 / L5; E7 -> L6-L14 with E9; E8 -> L20-L22.",
+        "threshold": "oracle_tau_x_lb95 >= 0.10",
+        "on_fail_leaf": "L3",
+        "status": "pass",
+        "evidence": "oracle tau_x lower bound 0.355 >= 0.10"
+      },
+      "max": 9,
+      "conventions_note": "Held-out ladders are generated here by the frozen E3 operator. Cluster bootstrap over reviews as fixed in the idea; the decision set is MetaSyn's 12 configurations (ideate's held-out reports are added in stage 3 as a reading beside, never re-deciding C1).",
+      "risks": [
+        "realised Delta_tau below ~0.15 makes the supported branch unreachable",
+        "real-error pairs fewer than ~60 reviews",
+        "second-family extractor key missing (Qwen2.5-14B fallback)"
+      ],
+      "feeds": [
+        "F4",
+        "FS3",
+        "FS4",
+        "TS3",
+        "T1"
+      ],
+      "cost": "Claude ~38M subagent tokens (E7 ladder scoring ~35M incl. E5/E6/E8 readings, E9 ~3M); API ~16M (Qwen2.5-72B second-family extractor; else ~30 h local Qwen2.5-14B); local ~13 h (held-out rewordings ~10 h, NLI / embeddings ~3 h)",
+      "label": "2_c1_c2_fusion_heldout",
+      "status": "done",
+      "num_drafts": 0,
+      "summary": "stage_summaries/2_c1_c2_fusion_heldout.json",
+      "shape": "Deep chain: each improve adds one analysis block",
+      "done": "extend rule: all four goals answered with numbers (the C1 and C2 verdicts named by the rule), or max; if the gate fails after E5, E6-E9 are computed as descriptive only and the stage closes",
+      "archetype_goals": [
+        "Come up with experiments to reveal new insights"
+      ],
+      "summary_done": true,
+      "opened": "2026-11-01_19-23-23",
+      "progress": {
+        "total": 2,
+        "good": 2,
+        "buggy": 0,
+        "running": 0
+      },
+      "best": "s2-a3",
+      "verdict": {
+        "summary": "The C1 path ran on all 71 held-out reviews (70 with ladders): 5,499 texts judged by Opus, 0 problems. The positive control passes; the checklist follows planted damage by more than the pre-set margin over L2 (Delta_tau 0.152, lower bound 0.131) and is invariant to rewording and rerun, but its advantage on real direction errors is undecided (Delta_C 0.029, interval [-0.062, 0.115]). C1 = undecided -> branch B3. C2 (L3) and the remaining readings beside were not run for budget; they are reported as not run.",
+        "best": "8905a9d9",
+        "at": "2026-11-01_19-24-37"
+      },
+      "closed": "2026-11-01_19-24-37"
+    },
+    {
+      "name": "Stage 3 · 第一幕：十個生成器對真值（E4 → E18）與搜尋端 C5（E10）",
+      "key": "3_act1_generators_c5",
+      "archetype": "extend",
+      "refs": [
+        "E4",
+        "E18",
+        "E10"
+      ],
+      "touches": [],
+      "hypotheses": [
+        "H5"
+      ],
+      "multi_seed": false,
+      "min_node_seconds": 60,
+      "goals": [
+        {
+          "id": "g3.1",
+          "text": "E4 + E18 (C9): per generator and stage, completion within two retries, failure kinds, completed-only and all-runs quality (search (a) recall / precision, search (b) recall@20, fusion direction accuracy and cited-id validity, planning completion), 95 % cluster intervals; families without a key named as not run",
+          "check": "npy:*/generators/*"
+        },
+        {
+          "id": "g3.2",
+          "text": "E10 (H5): per held-out topic AUC per layer against the content-level label; AUC_L4 - AUC_L2 with one-sided 95 % bounds vs 0.05; the abstract-level between-level figure; the H5 verdict named with its leaf",
+          "check": "npy:clef_tar/search_auc/*"
+        },
+        {
+          "id": "g3.3",
+          "text": "E7's fixed reading WITH Claude-run ideate's completed held-out fusion reports added to the ladders (Delta_tau with bounds), beside the stage-2 decision, never re-deciding C1; if ideate's fusion runs did not complete, the tree's N3-fail route is stated",
+          "check": "npy:metasyn_heldout/ladder_with_ideate/*"
+        }
+      ],
+      "selection": "judged",
+      "outcomes": [
+        "completion and failure-kind shares per generator x stage; exact-match quality with 95 % cluster intervals",
+        "AUC per layer and topic; Delta_AUC with bounds; H5 leaf (L23-L25, L46)",
+        "Delta_tau with ideate's reports added (reading beside C1)"
+      ],
+      "completion": "extend rule: all three goals answered with numbers, or max; E4's batch jobs must have finished (or been stopped with the reason logged) before the stage closes First node: the E4 dev pilot (moved from stage 1): every generator that can run on 3 dev reviews, 5 dev CLEF topics, 5 dev LitSearch questions; local-or-hosted decision per Qwen size, fixed before any held-out generator run.",
+      "gate_check": {
+        "text": "Tree N3 (held-out part) + N23 / N24: Claude-run ideate's fusion block and adapter complete on the 71 held-out reviews (fail -> C1's 'with ideate' reading is dropped, the N3-fail route); every generator that ran has fusion direction accuracy and completion half-width <= 0.12, search (a) recall <= 0.07, recall@20 <= 0.19. FAIL -> leaf L41 (only completion and the all-runs reading precise for the smallest models) or L43 (families missing and small models failing: too thin beyond completion); key-missing route L42. Re-plan, no stop.",
+        "threshold": "claude_fusion_completed == 71 AND gen_fusion_hw <= 0.12 AND gen_recall_hw <= 0.07 AND gen_recall20_hw <= 0.19",
+        "on_fail_leaf": "L41 / L43 (L42 when keys are missing)"
+      },
+      "max": 7,
+      "conventions_note": "Exact match against released ground truth, no scoring layer in E18 (MetaSyn's direction field: xieetal2026#E2; LitSearch recall@k: ajithetal2024#E1; CLEF TAR blind screening: wangetal2024#E1); CLEF TAR content-level labels as the search reference for E10, the abstract-level label a between-level figure.",
+      "risks": [
+        "API keys missing (Act 1 runs Claude + local Qwen only)",
+        "local Qwen 7B / 14B hours",
+        "search (b) queries live sources (one recorded access window)",
+        "planning inputs made by Claude-run ideate"
+      ],
+      "feeds": [
+        "F2",
+        "FS2",
+        "TS1",
+        "T2"
+      ],
+      "cost": "Claude ~179M subagent tokens (E4 Claude Act 1 ~159M after the dev pilot, E10 ~20M); API ~638M if all four keys (+ ~110M fusion / ~169M in all if Qwen2.5-14B moves to hosted); local ~1,465 h for Qwen 0.5B-14B Act 1 (~755 h if 14B moves to hosted)",
+      "label": "3_act1_generators_c5",
+      "status": "gated-off",
+      "num_drafts": 0,
+      "summary": "stage_summaries/3_act1_generators_c5.json",
+      "shape": "Deep chain: each improve adds one analysis block",
+      "done": "extend rule: all three goals answered with numbers, or max; E4's batch jobs must have finished (or been stopped with the reason logged) before the stage closes",
+      "archetype_goals": [
+        "Come up with experiments to reveal new insights"
+      ],
+      "summary_done": false,
+      "gated_off_reason": "not run (budget, keys): ~179M Claude tokens + ~638M API tokens (GPT / Gemini / Qwen-hosted keys not confirmed, K-keys open) + ~1,465 h local Qwen; the storyline closes on stage 2's C1 verdict (branch B3); H5 (C5, search side) untested"
+    },
+    {
+      "name": "Stage 4 · H 與 M（E11）、無金標準處的階梯與管線關卡（E12）、2 × 2 潤飾測試（E19）",
+      "key": "4_gold_ladders_fluency",
+      "archetype": "extend",
+      "refs": [
+        "E11",
+        "E12",
+        "E19"
+      ],
+      "touches": [],
+      "hypotheses": [],
+      "multi_seed": false,
+      "min_node_seconds": 60,
+      "goals": [
+        {
+          "id": "g4.1",
+          "text": "E11 (C4): H and M per layer at fusion and search on the same items, planning M only; concordant / discordant / unclear by the fixed rule; Spearman descriptive; system-level Kendall tau of the L5 judge against the exact-match order of the ten generators (FS1)",
+          "check": "npy:*/h_and_m/*"
+        },
+        {
+          "id": "g4.2",
+          "text": "E12 (C6): search and planning ladders (tau_x, discrimination, rewording ratios per layer); the gates' flag rates on damaged / reworded copies of Claude-run ideate's records and plans",
+          "check": "npy:*/ladders_other/*"
+        },
+        {
+          "id": "g4.3",
+          "text": "E19 manipulation checks per cell and writer (meaning kept: RoBERTa-large MNLI both ways >= 0.9 + lexicon; fluency raised: GPT-2-large perplexity down >= 15 %, Flesch beside; drops counted; drop-rate difference > 10 points flagged) and cell means per layer x correctness x fluency, pooled and per writer",
+          "check": "npy:metasyn_heldout/fluency/cells/*"
+        },
+        {
+          "id": "g4.4",
+          "text": "E19 (C10): FI per layer with 90 % cluster-bootstrap interval (Qwen-polished primary, Claude-polished and pooled beside), hardest-pair AUC, mixed-model interaction with CI, the fixed reading per layer (resists / partly / rewards / blind to the error)",
+          "check": "npy:metasyn_heldout/fluency/fi/*"
+        }
+      ],
+      "selection": "judged",
+      "outcomes": [
+        "H and M per layer x stage with intervals; C4 reading per stage; judge-order Kendall tau (n = 10)",
+        "tau_x / ratios per layer at search and planning; gates' flag rates",
+        "drop rates per cell and writer; cell means with 95 % CIs",
+        "FI with 90 % intervals; hardest-pair AUC; interaction CI; C10 reading per layer"
+      ],
+      "completion": "extend rule: all four goals answered with numbers, or max",
+      "gate_check": {
+        "text": "Tree N12 / N13 / N26 precision targets: every E11 fusion cell half-width <= 0.08 and search cell <= 0.05; E12 tau_x / ratio half-widths <= 0.08; the Qwen-polished FI 90 % half-width <= 0.2 for every layer whose penalty is clear of 0 and the hardest-pair AUC half-width <= 0.05. FAIL -> leaf L27 (layer-by-stage cells too imprecise to compare ladder order with gold order), L30 / L31 (ladders beyond the fusion arm imprecise), L45 (FI too imprecise for some layers). Re-plan, no stop.",
+        "threshold": "h_fusion_hw <= 0.08 AND h_search_hw <= 0.05 AND ladder_hw <= 0.08 AND fi_hw90 <= 0.2 (layers with penalty clear of 0) AND hardest_pair_auc_hw <= 0.05",
+        "on_fail_leaf": "L27 / L30-L31 / L45"
+      },
+      "max": 9,
+      "conventions_note": "H against released human material only (MetaSyn's annotated direction: xieetal2026#E3; CLEF TAR content-level labels); planning has no H. The fluency test is fusion only; polishing is applied after the edit; Claude polishes half the items and judges all, hence the Qwen-polished reading is primary.",
+      "risks": [
+        "generators with few completed fusion outputs thin the fusion H",
+        "drop rates differ by cell in the fluency test",
+        "Claude polisher and judge overlap"
+      ],
+      "feeds": [
+        "F3",
+        "F5",
+        "FS1",
+        "FS5",
+        "FS9",
+        "T2",
+        "T3",
+        "TS2"
+      ],
+      "cost": "Claude ~70M subagent tokens (E11 ~14M, E12 ~10M incl. the rest of the search part, E19 ~46M: polishing ~5M + scoring 5,112 versions x L3-L5 ~41M); API 0; local ~17 h (Qwen2.5-7B polishing ~14 h, GPT-2-large / RoBERTa checks ~2 h, NLI / embeddings ~1 h)",
+      "label": "4_gold_ladders_fluency",
+      "status": "gated-off",
+      "num_drafts": 0,
+      "summary": "stage_summaries/4_gold_ladders_fluency.json",
+      "shape": "Deep chain: each improve adds one analysis block",
+      "done": "extend rule: all four goals answered with numbers, or max",
+      "archetype_goals": [
+        "Come up with experiments to reveal new insights"
+      ],
+      "summary_done": false,
+      "gated_off_reason": "not run (budget): ~70M Claude tokens; E11 (H vs M) only separates B1 from B2, and the rule placed the run in B3; E12 / E19 are estimates beside"
+    },
+    {
+      "name": "Stage 5 · 事後補跑（2026-11-07 決定）：其他判定者與讀文字的層 — GPT-6 Astra / Gemini 4 Argon 清單判定、L5 整體評分（Opus / Astra / Argon）、L3 拆句蘊含（Opus + MNLI）、每位判定者的三張表與逐條讀法；一切報在旁，不決定 C1",
+      "key": "5_scorers_and_practice",
+      "archetype": "extend",
+      "refs": [
+        "E20"
+      ],
+      "touches": [],
+      "hypotheses": [],
+      "multi_seed": false,
+      "min_node_seconds": 60,
+      "goals": [
+        {
+          "id": "g5.1",
+          "text": "E20 post hoc: GPT-6 Astra and Gemini 4 Argon judge the frozen 281 checklist batches (same prompt l4_checklist_v2, API adaptation recorded); per judge heldout_score.py (tau, D_rw, D_re, C), reliability_reads.py and the three tables (levels, invariance, agreement); parse rate and one resend per batch as the frozen rules allow",
+          "check": "npy:metasyn_heldout/scorers/checklist_*",
+          "auto": {
+            "node": "a9572d9a",
+            "ok": false,
+            "at": "2026-11-09_05-57-21"
+          },
+          "status": "unmet",
+          "evidence": "not run (billing): OpenAI credits 0, Gemini paid tier not enabled on 2026-11-08 (story/execution_plan.md 2.1); the frozen batches heldout/judge/tasks/ and code/api_judge.py are ready; recorded as not run, nothing decides C1"
+        },
+        {
+          "id": "g5.2",
+          "text": "E20 post hoc: L5 holistic judge (prompt l5_judge_v1) by Opus, Astra and Argon on the 162 held-out L5 batches (same texts and ids): tau with injected errors, D_rw and D_re, C on the real-error pairs, per judge",
+          "check": "npy:metasyn_heldout/scorers/l5_*",
+          "auto": {
+            "node": "a9572d9a",
+            "ok": false,
+            "at": "2026-11-09_05-57-21"
+          },
+          "status": "partial",
+          "evidence": "Opus run on all 162 L5 batches, 5,499 texts (heldout/l35/results_l5_opus.json): tau_x 0.318 [0.279, 0.356], delta_tau vs L2 0.298 [0.260, 0.336], D_rw -0.0006 [-0.0047, 0.0035], D_re -0.0051 [-0.0089, -0.0013], C 0.630 [0.570, 0.690], delta_C vs L2 0.146 [0.059, 0.232]; Astra / Argon not run (billing)"
+        },
+        {
+          "id": "g5.3",
+          "text": "E20 post hoc with E8's registered contrast: L3 = Opus claim decomposition (prompt l3_decompose_v1, 162 batches incl. the 71 references) + DeBERTa-v3 MNLI both ways on MPS; tau(L3), Delta_tau(L3 - L2) reported under E8's frozen rule (C2: lower bound >= 0.10 supported, upper bound < 0.10 refuted) and marked post hoc; D_rw, D_re, C beside",
+          "check": "npy:metasyn_heldout/scorers/l3_*",
+          "auto": {
+            "node": "a9572d9a",
+            "ok": false,
+            "at": "2026-11-09_05-57-21"
+          },
+          "status": "met",
+          "evidence": "Opus decomposition on 162 batches (5,492 of 5,499 texts; 7 refused by a safeguard, heldout/l35/blocked.json) + DeBERTa-v3 MNLI both ways (heldout/l35/nli_opus.json, results_l3_opus.json): tau_x 0.082 [0.066, 0.099], delta_tau vs L2 0.062 [0.045, 0.080] -> E8's C2 rule reads refuted (upper bound < 0.10), marked post hoc; D_rw 0.002, D_re 0.0001, C 0.467 [0.400, 0.535]"
+        },
+        {
+          "id": "g5.4",
+          "text": "the result files the storyline prints from are registered with their producing chain (exp_plan.py register, RG-I1..RG-I6: levels_table, invariance_table, agreement_table, reliability_opus, certify_reword, the dev table4_levels) and the 18 pending facts of story/facts_spec.json are bound",
+          "check": "file:heldout/*_table*.json",
+          "auto": {
+            "node": "a9572d9a",
+            "ok": true,
+            "at": "2026-11-09_05-57-21"
+          },
+          "status": "partial",
+          "evidence": "evidence_register.json EV4 (data/prior_inputs/table4_levels.json), EV5 reliability_opus, EV6 certify_reword, EV7 levels_table, EV8 invariance_table, EV9 agreement_table, all last-link identical; story/facts_spec.json binds the Opus L5 / L3 facts (ho.l5.*.opus, ho.l3.*, ho.lv/inv.l5|l3.*), 4 of the 18 pending tokens now bound (storyline rev 24-26); the 14 Astra / Argon tokens stay pending (billing)"
+        }
+      ],
+      "selection": "judged",
+      "outcomes": [
+        "per judge x layer: tau, Delta_tau vs L2, D_rw, D_re, C, item change rates, detection rates",
+        "three tables with every row filled that was run; unrun rows stay empty and are listed in TS10",
+        "C2 (E8) read under its frozen rule, marked post hoc"
+      ],
+      "completion": "extend rule: the four goals answered with numbers or recorded as not run (billing), or max",
+      "gate_check": null,
+      "max": 6,
+      "conventions_note": "Post hoc by decision of 2026-11-07 (storyline M6.post): nothing here decides C1; every number lands in the tables beside Opus's and in the storyline's pending tokens. Keys: <run>/.env; providers' batch APIs; prices at the access date recorded in data/batch/*.json.",
+      "risks": [
+        "billing: OpenAI credits, Gemini paid tier, Anthropic key (all three refused on 2026-11-08)",
+        "parse rate of the API judges below Opus's (resend once, rest reported as problems)",
+        "Argon price doubles 2026-12-01"
+      ],
+      "feeds": [
+        "F2",
+        "F3",
+        "F4",
+        "T1",
+        "T2",
+        "T3",
+        "TS10"
+      ],
+      "cost": "USD ~500-700 at list batch prices (Astra ~36M input tokens, Argon ~36M, Opus L5 ~19M + L3 ~15M input and ~5M output); MNLI ~6 h MPS; ~0 Claude Code tokens",
+      "label": "5_posthoc_judges_and_layers",
+      "status": "done",
+      "num_drafts": 0,
+      "summary": "stage_summaries/5_scorers_and_practice.json",
+      "shape": "Deep chain: each improve adds one analysis block",
+      "done": "extend rule: all three goals answered with numbers, or max",
+      "archetype_goals": [
+        "Come up with experiments to reveal new insights"
+      ],
+      "summary_done": true,
+      "gated_off_reason": "not run (keys): its rows compare scorer families through the API keys that are not confirmed (K-keys open); the Claude-only rows (~3.5M) would not answer the stage's question alone",
+      "post_hoc": true,
+      "opened": "2026-11-09_05-54-53",
+      "progress": {
+        "total": 2,
+        "good": 2,
+        "buggy": 0,
+        "running": 0,
+        "is_complete": true,
+        "missing": "g5.1 not run (billing): GPT-6 Astra and Gemini 4 Argon on the checklist batches, Astra / Argon rows of g5.2, 14 of the 18 pending facts (Astra / Argon) stay pending"
+      },
+      "best": "j5-a9572d9a",
+      "verdict": {
+        "summary": "Stage 5 ran off-tree as Claude Code subagent work (344 Opus calls, about 85M tokens) plus DeBERTa MNLI on MPS; node a9572d9a packages the records for the paper slots F2-F4 / T1-T3 / TS10. Two post hoc findings beside the unchanged C1 verdict: the holistic Opus judge follows the injected damage more closely than the checklist (delta_tau 0.298 vs 0.152), which triggers the registered wording exception of M5.10, and it ranks the real wrong-direction reports higher than chance (C 0.630), a reading no rule covers; claim-level entailment barely follows the damage (delta_tau 0.062; E8's C2 rule reads refuted post hoc). The two API judges are not run for billing reasons and their rows stay empty (TS10).",
+        "best": "a9572d9a",
+        "at": "2026-11-09_05-57-53"
+      },
+      "closed": "2026-11-09_05-57-53"
+    },
+    {
+      "name": "Stage 6 · 可信度與第二資料集（消融星形）：雜訊 E15、記憶探針 E14 [RG8]、SurveyBench 調查臂 E16",
+      "key": "6_credibility_and_survey_arm",
+      "archetype": "ablate",
+      "refs": [
+        "E14"
+      ],
+      "touches": [],
+      "hypotheses": [],
+      "multi_seed": false,
+      "goals": [
+        {
+          "id": "g6.2",
+          "text": "E14 reduced to [RG8]: per split the oldest / newest item dates (search end dates; MetaSyn's release bounds publication) against each model's stated training cutoff, and E7 / E9 recomputed on items after the cutoff where at least 5 exist, else 'none exist' stated. The memorisation probe itself is not run (keys, budget)",
+          "check": "npy:*/memorisation/*",
+          "auto": {
+            "node": "0f1227f4+8905a9d9",
+            "ok": true,
+            "at": "2026-11-01_19-27-15"
+          },
+          "status": "partial",
+          "evidence": "node 0f1227f4: held-out search ends 2011-08-31 to 2025-06-25 (47 of 71 dated), dev 2016-03-20 to 2024-01-12 (7 of 15); all reviews precede MetaSyn's June 2026 release = the judge's stated cutoff month, so post-cutoff E7 / E9: none exist. Writer cutoffs not stated; the probe not run (keys, budget)"
+        }
+      ],
+      "selection": "none",
+      "outcomes": [
+        "item dates per split; post-cutoff contrasts or 'none exist'"
+      ],
+      "completion": "ablate rule: max-iters; aim to cover the planned ablations, one per node",
+      "gate_check": {
+        "text": "Tree N22 / N20 / N14-N16: every LLM layer's rerun SD and flip-rate excess half-width <= 0.05 per stage; each model's flagged share half-width <= 0.09; survey-arm tau_x half-width <= 0.13. FAIL -> leaf L37 (credibility imprecise) and / or L29 / L31 (survey arm too imprecise to read); report, no stop.",
+        "threshold": "noise_hw <= 0.05 AND memo_hw <= 0.09 AND survey_tau_hw <= 0.13",
+        "on_fail_leaf": "L37 / L29 / L31",
+        "status": "fail",
+        "evidence": "not measurable: the rerun-noise, memorisation-probe and survey-arm quantities were not run (E15, the probe, E16 dropped for budget and keys) -> leaf L37 (credibility not established) and L29 / L31 (no survey arm), reported, no stop; no later stage to revise"
+      },
+      "max": 2,
+      "conventions_note": "Robustness star off the stage-5 trunk: each node one credibility check or the second dataset; nothing here re-decides C1, C2 or C5.",
+      "risks": [
+        "SurveyBench licence unverified",
+        "memorisation flags few items (flagged-only readings thin)"
+      ],
+      "feeds": [],
+      "cost": "~0 tokens (deterministic analysis of the frozen split and MetaSyn metadata)",
+      "label": "6_credibility_and_survey_arm",
+      "status": "done",
+      "num_drafts": 0,
+      "summary": "stage_summaries/6_credibility_and_survey_arm.json",
+      "shape": "Star: each node does exactly one ablation",
+      "done": "ablate rule: max-iters; aim to cover the planned ablations, one per node",
+      "archetype_goals": [
+        "Conduct systematic component analysis that reveals the contribution of each part",
+        "Use the same datasets you used from the previous stage"
+      ],
+      "summary_done": true,
+      "opened": "2026-11-01_19-26-31",
+      "progress": {
+        "total": 2,
+        "good": 2,
+        "buggy": 0,
+        "running": 0
+      },
+      "verdict": {
+        "summary": "Stage 6 reduced to E14's [RG8] date analysis: no held-out review is certainly later than the checklist judge's training cutoff, so the post-cutoff contrasts do not exist and memorisation by the judge cannot be ruled out; the probe, E15 and E16 were not run.",
+        "best": null,
+        "at": "2026-11-01_19-27-30"
+      },
+      "closed": "2026-11-01_19-27-30"
+    },
+    {
+      "name": "Outside the tree · after the run",
+      "key": null,
+      "label": "release",
+      "color": "#fff06a"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "g-devgate",
+      "stage": 0,
+      "kind": "gate",
+      "title": "dev 關卡：檢查清單（Opus、單篇獨立判）在 dev 真實比例階梯上的 Δτ、改寫位移、重判位移、兩次項目一致度、oracle 指數",
+      "refs": [
+        "E2",
+        "E3",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "rationale": "gen_6 E3: the checklist was measured only on the ladder written against its own items (an upper bound, EV2); its real-mix value decides whether the supported branch is reachable, and it must be known before the lock. Dev only - held-out stays unscored.",
+      "feeds": [
+        "T1"
+      ],
+      "body": "On the 15 dev reviews (14 with a ladder), reusing the first registration's texts: Opus judges, isolated, every version v0-v3 of the real-mix ladder v2, the certified rw_c2 rewordings and a rerun of every v0 against checklists v2 (cached v3-ladder judgements are not reused: other texts). Outputs (registered with `exp_plan.py register`): dev Delta_tau(CL - L2) with its interval and per-review SD; D_rw, D_re and the per-text absolute shifts; two-run item agreement on v0; CL self-check; p_arb (arbitrable share from the edit log) and the oracle index p_arb x d_o / sigma_b. Reading fixed in advance: oracle index < 0.19 -> edit density doubled once (the committed adjustment); item agreement < 0.90 or self-check < 0.95 -> blocked (leaf L1); Delta_tau < 0.15 -> recorded, the supported branch read as unlikely (no rule changes); D_rw or D_re outside +/- 0.02 on dev -> recorded, the invariance branch read as at risk. Cost about 1,000 texts x 8.6k = about 9M Opus-subagent tokens.",
+      "note": "PASS on every reading fixed in advance (dev, 14 reviews, 1,003 texts judged alone by Opus, 0 problems; registered EV1, last-link identical). Real-mix ladder: Delta_tau(CL - L2) 0.169 [0.143, 0.199] (90 %), per-review SD 0.066; tau_x CL 0.164, L2 -0.005. Oracle tau_x 0.336; p_arb 0.666 of 485 edits, d_o 0.079, sigma_b 0.147, index 0.36 (>= 0.19, no density doubling). Invariance: D_rw 0.008 [0.0003, 0.016], D_re 0.005 [-0.002, 0.012], both inside +/- 0.02; per-text absolute shift rewording 0.030 vs rerun 0.034. Two-run item agreement 0.965; self-check 0.997. Readings: supported branch reachable (dev Delta_tau >= 0.15), but its lower bound 0.143 sits below 0.15 and the point estimate is near the 0.15 the rule needs; D_rw's interval excludes 0 (a small systematic drop under rewording, inside the margin).",
+      "status": "good",
+      "updated": "2026-10-31_11-28-01"
+    },
+    {
+      "id": "p-prereg",
+      "stage": 0,
+      "kind": "prereg",
+      "title": "決策規則 decision_rules.md（第二次登錄；任何 held-out 分數之前鎖定）",
+      "refs": [
+        "E0",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E14"
+      ],
+      "rationale": "The idea fixes margins and rules in advance (Delta_tau 0.10, Delta_C > 0, AUC 0.05, the invariance band, the C4 / C10 readings, every precision target) and commits them before any held-out score; locking them here makes every later choice traceable.",
+      "feeds": [
+        "TS8"
+      ],
+      "body": "Write `<run>/prereg/decision_rules.md` from gen_6's step8 (H1 with the checklist, H2, H5 rules; C4, C6, C7, C9, C10 readings and precision targets), the decision tree (N0-N8 and their thresholds, leaves), the split seed and lists (kept from the first registration), the judge subset (`prereg/judge_subset.json`: 14 held-out reviews drawn with seed 20261031 before any score - the earlier run's draw, reused) and E7 / E9's fixed readings. A section 'Prior registration' states the first registration (commit ad33199), its dev-gate outcome (EV8-EV10) and every setting chosen after it (RG14). Section 'Added by the venue criteria (readiness gaps)': [RG8] E14 widened - item dates per split and post-cutoff contrasts (no new experiment, no hypothesis). Then sha256 into `prereg/freeze_manifest.json` and `exp_plan.py lock --run R --node p-prereg --file <run>/prereg/decision_rules.md`. Git commit by hash only with the user's go.",
+      "locked": {
+        "file": "/Users/kyc/PythonProject/AI-Scientist-v2/experiments/2026-10-31_11-00-43_reference_checklist_perturbation_ladders_attempt_1/prereg/dev_freeze.json",
+        "sha1": "1ab246e57a01",
+        "at": "2026-10-31_11-45-54"
+      },
+      "status": "good"
+    },
+    {
+      "id": "g-metasyn",
+      "stage": 0,
+      "kind": "gate",
+      "title": "資料關卡：MetaSyn 86 篇測試回顧、1,032 份報告、評估紀錄與人工標註（下載、雜湊、分割）",
+      "refs": [
+        "E0"
+      ],
+      "rationale": "Tree N0: everything in C1 rests on MetaSyn's released reports matched to their source reviews; the cheapest place to find a defect.",
+      "threshold": "1,032 reports of 12 configurations present and matched to 86 source reviews; Effect_Direction annotated for >= 80 reviews; E9: the held-out reviews that have at least one direction-correct and one direction-wrong RAG report are counted and used whatever their number (user decision 2026-10-24, was '>= 60'; about 46 expected). FAIL (reports unusable) -> leaf L0",
+      "feeds": [
+        "TS8"
+      ],
+      "updated": "2026-10-31_11-08-35",
+      "note": "Passed in the first registration (rev 1, user option b): 1,032 reports, 86/86 Effect_Direction; the same files are linked here unchanged (data/metasyn -> attempt_0), so the gate's result stands; E9 keeps RAG reports, about 46 held-out reviews with pairs.",
+      "status": "good"
+    },
+    {
+      "id": "g-clef",
+      "stage": 0,
+      "kind": "gate",
+      "title": "資料關卡：CLEF TAR 2017–2019 內容層級標籤（5 dev / 30 held-out 主題）",
+      "refs": [
+        "E0",
+        "E10"
+      ],
+      "rationale": "Tree N11 / L46: the C5 test needs content-level labels for the drawn topics; checked before any search scoring.",
+      "threshold": ">= 35 topics (5 dev + 30 held-out) with content-level labels and >= 10 content-relevant records each; else draw replacements from the remaining topics once, and if fewer than 30 held-out remain -> leaf L46 (E10 not run)",
+      "feeds": [
+        "TS8"
+      ],
+      "note": "CLEF TAR 2017-2019 on disk (linked from the first registration); 125 topics with content-level qrels, 83 eligible (>= 5 content-relevant and >= 5 hard negatives, rule fixed before the draw); 5 dev / 30 held-out drawn with seed 20261024 (data/freeze/splits_clef_tar.json, registered EV2); every drawn topic has content-level labels. Drawn after the p-prereg lock, before any score and without reading a topic - not in the locked dev_freeze.json (stated, open to a deviation entry).",
+      "status": "good",
+      "updated": "2026-10-31_11-48-15"
+    },
+    {
+      "id": "g-inputs",
+      "stage": 0,
+      "kind": "gate",
+      "title": "資料關卡：LitSearch（本機）、Si et al. 想法、SurveyBench（每主題最新人類綜述）、16 個規劃問題、授權紀錄",
+      "refs": [
+        "E0",
+        "E4",
+        "E12",
+        "E16"
+      ],
+      "rationale": "Fixed inputs of every stage, frozen with hashes before any score; licences recorded (RG4 stays an external gap).",
+      "threshold": "LitSearch 25 questions drawn (5 / 20); Si 147 ideas (24 / 123); SurveyBench 10 topics, one human survey each by the E0 rule (2 / 8); 16 planning questions copied with their fusion files; item_dates.csv written [RG8]",
+      "feeds": [
+        "TS8"
+      ],
+      "note": "Retake inputs linked read-only from the first registration (2026-10-24_..._attempt_0): data/metasyn, data/clef_tar, data/llm_cache_prior, pilot_dev_prior; data/freeze/splits_metasyn.json copied (sha256 identical: 15 dev / 71 held-out, seed 20261024); prereg/judge_subset.json = the earlier draw (14 held-out reviews, seed 20261031, ids only). New outputs go to this run's own data/llm_cache. Planning inputs, CLEF / LitSearch / SurveyBench / Si items are linked when their stages open.",
+      "status": "good",
+      "updated": "2026-10-31_11-08-35"
+    },
+    {
+      "id": "g-env",
+      "stage": 0,
+      "kind": "gate",
+      "title": "環境關卡：安裝 sentence-transformers / rouge-score / rank-bm25 / datasets；下載 BGE-large、DeBERTa-v3 MNLI、RoBERTa-large MNLI、GPT-2-large、Qwen2.5 0.5B/7B/14B",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E19"
+      ],
+      "rationale": "check_env on the run's interpreter: sentence_transformers, rouge_score, rank_bm25 and datasets are missing; only SPECTER2 base and Qwen2.5 1.5B / 3B are cached.",
+      "threshold": "every package imports with the run's python; every local model loads on MPS and returns one forward pass; free disk >= 60 GB after downloads (Qwen2.5-14B fp16 ~30 GB)",
+      "note": "drug env: sentence-transformers, transformers, torch (MPS), rouge-score, scikit-learn, scipy OK; rank_bm25 installed now; cached: BGE-large-en-v1.5, SPECTER2 base, DeBERTa-v3-large MNLI, RoBERTa-large MNLI, GPT-2-large, Qwen2.5-1.5B / 3B. Not fetched here: Qwen2.5-0.5B / 7B / 14B (~46 GB; 317 GB free) - needed by stage 1's E4 dev timing node (s1-i2), fetched when that node runs (local-or-hosted rule).",
+      "status": "good",
+      "updated": "2026-10-31_11-48-15"
+    },
+    {
+      "id": "g-keys",
+      "stage": 0,
+      "kind": "gate",
+      "title": "金鑰前提（樹 N15 / N23）：GPT、Gemini、Qwen2.5-32B / 72B API；本機 Qwen 超過 6 h／篇時的託管 API",
+      "refs": [
+        "E1",
+        "E4",
+        "E13",
+        "E14",
+        "E20"
+      ],
+      "rationale": "Tree branches N15 / N23 price a missing key; recorded at the freeze (names only, never values).",
+      "threshold": "record only, no stop: keys present at the freeze. Without keys the run still does: Claude (subagents) as generator and as L3-L5 scorer everywhere; local Qwen2.5 0.5B-14B as generators and scorers; all of C1 (Qwen2.5-14B replaces the 72B second-family extractor), C2, C5, C10, the C4 / C6 estimates, E14-E16 for local models. Lost without keys: GPT / Gemini / Qwen-32B / 72B rows of Act 1 (L42 / L43), the four-family matrix (N18 route), API rows of E14 / E15 / E20, and the hosted route for Qwen2.5-14B (it then runs locally on as many reviews as fit, number fixed before held-out). RG6 stays deferred (external).",
+      "feeds": [
+        "TS7"
+      ],
+      "note": "K-keys not confirmed by 2026-11-01: every GPT / Gemini / hosted-Qwen row is not run (never imputed); the storyline closes on Claude-judged results; the cost of the API rows is in the final estimate",
+      "status": "buggy",
+      "updated": "2026-11-01_19-27-44"
+    },
+    {
+      "id": "s1-d1",
+      "stage": 1,
+      "kind": "draft",
+      "title": "路線一：transformers 直連（SPECTER2 token-F1、BGE 均值池化、DeBERTa MNLI）＋ JSONL 快取讀取的六層計分",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E7"
+      ],
+      "rationale": "Direct transformers route keeps every embedding and NLI step inspectable and avoids new library behaviour; Claude-side layers read the subagent cache.",
+      "expected": "dev: direction slot >= 0.90, parse >= 98 %, NLI >= 20 pairs/s; edit pass >= 95 %; dev Delta_tau printed (any value)",
+      "journal_id": "8952b495",
+      "record": {
+        "journal_id": "8952b495",
+        "journal_kind": "draft · route one: frozen scorers + registered checkpoints",
+        "exec_time": 176.77,
+        "created": "2026-10-31_12-13-13",
+        "analysis": "Ran in 177 s, no exception. Recomputed L2 equals EV1's values exactly (max |diff| 0 over 653 dev ladder texts), so dev Delta_tau(CL - L2) reproduces at 0.169 [0.143, 0.199]; NLI re-measured at 55.2 pairs/s; every registered checkpoint passes (self-check 0.997, item agreement 0.965, parse 1.00, edits 1.00, Claude rewordings 0.958, oracle index 0.359, tokens per text 1.05x the estimate). The gate printed FAIL only because the node's own template check counted Effect_Direction as a field to render: the frozen builder (code/pilot_prepare.py line 47) deliberately keeps that label OUT of the reference text (it is E9's label and D0's value; rendering it would be circular). A bug in the check, not …",
+        "plan": "## Plan (s1-d1, route one: direct transformers + the frozen scorer code)\n\nStage 1 must show the instrument checkpoints N1 + N2 on the 15 dev reviews, without changing anything the locked\nprereg/dev_freeze.json fixes. Most numbers already exist as registered or frozen results; this node re-reads them, and\nrecomputes on this machine the parts a script can recompute:\n\n1. L1 (ROUGE-L) and L2 (SPECTER2 greedy token F1) on every dev real-mix ladder text (v0-v3), with the FROZEN scorer\n   code (`code/pilot_score.py`, imported with the run as working directory); cross-check L2 against the values EV1 used\n   (`data/prior_inputs/scores_v2.json`): max |difference| printed. Recompute tau_x per review for CL (from EV1's\n   judgements is not needed: EV1's per-review tau_x is read) and for the fresh L2, and Delta_tau with the fresh L2.\n2. NLI throughput re-measured here: DeBERTa-v3-large MNLI (the frozen L3 model) on 2,048 pairs built from dev reference\n   sentences and dev report sentences, length-sorted batches of 64, fp32, MPS (the frozen batching rule).\n3. Template check: every annotated field of every dev reference (Research_Question, inclusion / exclusion criteria,\n   Statistical_Significance, Effect_Size_Category, Conclusion_Summary, Key_Insights, Effect_Direction) appears in its\n   rendered text.\n4. Checkpoints N1 / N2 assembled with their sources: CL self-check and two-run item agreement, oracle index, Delta_tau,\n   D_rw, D_re, per-review SDs (EV1, registered); decomposition parse…",
+        "term_tail": "every annotated field: False (15 references; missing [(416, 'Effect_Direction'), (206, 'Effect_Direction'), (246, 'Effect_Direction'), (207, 'Effect_Direction'), (401, 'Effect_Direction')])\n\nGATE CHECK (tree N1 + N2):\n  cl_selfcheck                0.997  >= 0.95  PASS   [EV1]\n  cl_item_agree               0.965  >= 0.90  PASS   [EV1]\n  parse                       1.000  >= 0.98  PASS   [frozen L3 dev result]\n  nli_pairs_per_s            55.182  >= 20    PASS   [measured in this node]\n  edit_pass                   1.000  >= 0.95  PASS   [ladder_v2_audit]\n  reword_pass_claude          0.958  >= 0.90  PASS   [certify_reword_v2]\n  oracle_index                0.359  >= 0.19  PASS   [EV1]\n  tokens_per_item_ratio       1.050  <= 2     PASS   [usage log vs 8.6k estimate]\n  template_renders_fields     0.000  == 1     FAIL   [this node]\n  => gate_check FAIL\ndev Delta_tau(CL - L2) 0.169 [0.143, 0.199], per-review SD 0.066 (>= 0.15); D_rw 0.0079 [0.0003, 0.0160], D_re 0.0049 [-0.0023, 0.0118]\nL4 beside: direction 0.929, two-run tuple agreement 0.649\nmodel registry: 18 entries -> data/registry/model_registry.json\nE4 dev pilot: not run in this node (planned node s1-i2)\nsaved experiment_data.npy\n"
+      },
+      "status": "buggy",
+      "note": "All registered checkpoints reproduce (L2 identical to EV1's, Delta_tau 0.169; NLI 55 pairs/s here); gate printed FAIL only from the node's own template check, which wrongly expected the label Effect_Direction in the reference text (the frozen builder keeps it out on purpose) - debug the check.",
+      "updated": "2026-10-31_12-16-34"
+    },
+    {
+      "id": "s1-d2",
+      "stage": 1,
+      "kind": "draft",
+      "title": "路線二：sentence-transformers / rouge-score / rank-bm25 函式庫路線（備選）",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E7"
+      ],
+      "rationale": "Library route for the same layers; kept in reserve if route one passes - drafts differ in route only, thresholds stay the prereg's.",
+      "expected": "same checkpoint numbers as route one within rounding (a cross-check of L1 / L2 implementations)",
+      "journal_id": "8acee19c",
+      "record": {
+        "journal_id": "8acee19c",
+        "journal_kind": "draft · route two: library cross-check, template check fixed",
+        "metric": "delta_tau_CL_minus_L2↑ metasyn_dev 0.1691",
+        "exec_time": 550.07,
+        "created": "2026-10-31_12-17-06",
+        "analysis": "Ran in about 3.5 min, no exception. Gate N1 + N2 PASS on every check: CL self-check 0.997, two-run item agreement 0.965, decomposition parse 1.00, NLI 51.9 pairs/s re-measured here, edits 1.00, Claude same-span rewordings 0.958, oracle index 0.359, tokens per text 1.05x the estimate, template renders every annotated field and keeps the label Effect_Direction out of the reference text. The implementation cross-check holds: SPECTER2 token F1 through sentence-transformers equals the frozen code (max |diff| 0), and the frozen L2 equals EV1's values, so dev Delta_tau(CL - L2) reproduces at 0.169 [0.143, 0.199]; against the BGE comparator read beside 0.159 [0.128, 0.189]. L1 tau_x 0.007. L4 besid…",
+        "plan": "## Plan (s1-d2, route two: library cross-check, template check corrected)\n\nSame checkpoint assembly as s1-d1 (which reproduced every registered number: L2 identical to EV1's, Delta_tau 0.169,\nNLI 55 pairs/s), with two changes:\n\n1. Route two as the stage's implementation cross-check: SPECTER2 greedy token F1 recomputed through sentence-transformers\n   (token embeddings, the same 300-word chunks and 512-token cap) beside the frozen code - max |difference| printed; BGE-\n   large sentence cosine (the comparator read beside, prereg) computed with the frozen l2_bge and Delta_tau(CL - BGE)\n   reported. The frozen implementation still decides; route two only checks it.\n2. The template check fixed: s1-d1 expected the label Effect_Direction inside the reference text, but the frozen builder\n   keeps it out on purpose (it is E9's label and D0's value). Now: every annotated field except the label must appear,\n   and the label must be absent (a leak would make E9 circular).\n\nThe gate numbers are printed; the model registry is rewritten; E4 stays with s1-i2.",
+        "figures": [
+          {
+            "src": "logs/0-run/experiment_results/experiment_8acee19c_proc_0/dev_checkpoints.png",
+            "name": "dev_checkpoints.png",
+            "sha": "5b1be66f14f7",
+            "analysis": "Every checkpoint bar reaches its threshold tick; oracle index 0.36 against 0.19; title carries NLI 52 pairs/s and tokens 1.05x - matches the printed gate."
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8acee19c_proc_0/dev_cl_by_level.png",
+            "name": "dev_cl_by_level.png",
+            "sha": "068d37bb4e15",
+            "analysis": "Mean CL_net falls monotonically with damage (0.443, 0.426, 0.408, 0.351), the steepest step at the third edit; matches EV1."
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8acee19c_proc_0/dev_tau_x_per_review.png",
+            "name": "dev_tau_x_per_review.png",
+            "sha": "449cf27adccf",
+            "analysis": "Per-review tau_x on the dev real-mix ladder: the checklist is positive in all 14 reviews (0.09 to 0.27), L2, BGE and ROUGE-L scatter around 0 (-0.08 to 0.12); consistent with the printed means (CL 0.164, L2 -0.005, L1 0.007)."
+          }
+        ]
+      },
+      "metric": "delta_tau_CL_minus_L2↑ metasyn_dev 0.1691",
+      "status": "good",
+      "note": "Gate N1 + N2 PASS on every check (expected: the registered numbers reproduce): L2 identical to EV1's and to a sentence-transformers re-implementation, dev Delta_tau(CL - L2) 0.169 (vs BGE 0.159), NLI 52 pairs/s here, template keeps the label out. Not yet acceptable as the stage's node: the completion rule also needs the E4 dev-pilot timing table (s1-i2).",
+      "updated": "2026-10-31_12-27-12",
+      "figure_notes": {
+        "dev_tau_x_per_review.png": "dev 真實比例階梯上，每篇回顧各分數層的 τx（橫軸依檢查清單的 τx 排序）。藍點檢查清單在 14 篇全部為正（0.09–0.27），橙方塊 SPECTER2、綠三角 BGE、紅叉 ROUGE-L 都在 0 附近（−0.08 到 0.12）：只有檢查清單跟著損傷走。",
+        "dev_checkpoints.png": "第一階段檢查點：綠條為數值、黑線為門檻，七項全部過門檻；oracle 指數 0.36（門檻 0.19）、NLI 每秒 52 對、token 為估計的 1.05 倍。",
+        "dev_cl_by_level.png": "dev 上檢查清單平均分數隨改錯數下降：完整 0.443、1 處 0.426、2 處 0.408、3 處 0.351，第三處改錯降最多。"
+      }
+    },
+    {
+      "id": "s1-d3",
+      "stage": 1,
+      "kind": "draft",
+      "title": "路線三：最小安全版——先計算並凍結嵌入 npy，再做階梯與 dev Δτ",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E7"
+      ],
+      "rationale": "Minimal-but-safe: precompute embeddings once to npy, then every ladder statistic is numpy-only; robust to MPS time-outs.",
+      "expected": "checkpoint numbers produced inside 45 min per node",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s1-i1",
+      "stage": 1,
+      "kind": "improve",
+      "title": "E3 改寫：沿用 dev 上已認證的 Claude 同段改寫（reword_v2）；有金鑰時 GPT／Gemini 改寫者並列；一次編修密度加倍（如需要）",
+      "refs": [
+        "E3"
+      ],
+      "rationale": "The invariance condition needs two certified writers; Qwen-written versions are never used for tuning.",
+      "expected": "rewordings >= 90 % pass per writer; oracle index >= 0.19 after at most one doubling",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s1-i2",
+      "stage": 3,
+      "kind": "improve",
+      "title": "E4 dev 試跑與 E1 本機／託管決定（自第一階段移入）：每個能跑的生成器在 3 篇 dev 回顧、5 個主題、5 個問題上的完成率與時數",
+      "refs": [
+        "E1",
+        "E4"
+      ],
+      "rationale": "The local-or-hosted rule and the whole compute plan rest on timings that are only assumed now.",
+      "expected": "Qwen2.5-14B above 6 h per dev fusion review, 7B near 3 h; Claude completes all dev items",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s1-i3",
+      "stage": 1,
+      "kind": "improve",
+      "title": "dev 凍結：檢查清單提示與項目、比較嵌入、錯誤種類頻率寫入 dev_freeze.json",
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "rationale": "Nothing held-out may be scored before the dev parameters are hashed.",
+      "expected": "prereg/dev_freeze.json written with sha256",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s1-s1",
+      "stage": 1,
+      "kind": "slot",
+      "title": "預留：除錯／補強",
+      "refs": [],
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s1-s2",
+      "stage": 1,
+      "kind": "slot",
+      "title": "預留：除錯／補強",
+      "refs": [],
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s1-s3",
+      "stage": 1,
+      "kind": "slot",
+      "title": "預留：除錯／補強",
+      "refs": [],
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s2-a1",
+      "stage": 2,
+      "kind": "improve",
+      "title": "E5 正向對照：oracle 檢查清單 τx 的 held-out 單側 95% 下界（本階段關卡）",
+      "refs": [
+        "E5",
+        "H1"
+      ],
+      "rationale": "Without an oracle that clears 0.10 no layer comparison can be read from these ladders.",
+      "expected": "oracle lower bound >= 0.10 (tree prior: likely)",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s2-a2",
+      "stage": 2,
+      "kind": "improve",
+      "title": "E6 不變性：Claude 同段改寫的帶號位移 D_rw 與重判位移 D_re，90% 區間在 ±0.02 內",
+      "refs": [
+        "E6",
+        "H1"
+      ],
+      "rationale": "Condition 2 of C1 and the main check on surface sensitivity (R2).",
+      "expected": "all L4 intervals within -0.5..0.5; one-edit change excludes 0",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s2-a3",
+      "stage": 2,
+      "kind": "improve",
+      "title": "E7 主檢定：真實比例階梯（MetaSyn 12 組設定）上的 Δτ(CL−L2)，群集自助法 10,000 次",
+      "refs": [
+        "E7",
+        "H1"
+      ],
+      "rationale": "Condition 1 of C1 - the primary contrast.",
+      "expected": "no direction assumed; undecided is about as likely as supported",
+      "journal_id": "8905a9d9",
+      "record": {
+        "journal_id": "8905a9d9",
+        "journal_kind": "improve · c1_path_heldout",
+        "metric": "delta_tau_CL_minus_L2↑ metasyn_heldout 0.1516",
+        "exec_time": 0.68,
+        "created": "2026-11-01_19-24-04",
+        "analysis": "The registered C1 scorer (EV3) re-run on the 5,499 cached Opus judgements: complete coverage, 0 problems, reference self-check 0.993, two-run item agreement 0.971. E5 oracle tau_x 0.389 [0.355, 0.423] passes the gate (>= 0.10). E7 Delta_tau(CL - L2) 0.152 [0.131, 0.173] met (lower bound >= 0.10). E6 D_rw -0.0002 [-0.0034, 0.0031] and D_re -0.0004 [-0.0038, 0.0031] met (within +-0.02). E9 Delta_C 0.029 [-0.062, 0.115] on 46 reviews, 638 pairs: undecided (lower bound not > 0, upper bound not <= 0). C1 = undecided by the three-condition rule -> branch B3. Beside: vs BGE 0.164; arbitrable 0.189, other 0.051 (upper 0.168: no scoping); per family GPT 0.164, DeepSeek 0.281, GLM 0.164; DeepSeek lad…",
+        "plan": "C1 path on the 71 held-out reviews (E5 -> E6 -> E7 -> E9): re-run the registered scorer code/heldout_score.py (EV3) on the\n5,499 cached Opus checklist judgements, the L1 / L2 / BGE scores and the edit classes; store the oracle, invariance,\nladder and real-error blocks, the C1 verdict by the frozen three-condition rule and the readings beside; plot the\nper-review tau_x, the four conditions against their thresholds and E9 per review.\n",
+        "figures": [
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_c1_conditions.png",
+            "name": "heldout_c1_conditions.png",
+            "sha": "b7b2516cf9d3"
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_e9_per_review.png",
+            "name": "heldout_e9_per_review.png",
+            "sha": "0efc0d50b928"
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_tau_x_per_review.png",
+            "name": "heldout_tau_x_per_review.png",
+            "sha": "b91994dae721"
+          }
+        ]
+      },
+      "metric": "delta_tau_CL_minus_L2↑ metasyn_heldout 0.1516",
+      "status": "good",
+      "best": true
+    },
+    {
+      "id": "s2-a4",
+      "stage": 2,
+      "kind": "improve",
+      "title": "E7 固定讀法：可仲裁／其他改動、逐種類、v3 上限、BGE、摘要參照、Sonnet／Haiku、L4 與 L5 並列",
+      "refs": [
+        "E7",
+        "H1"
+      ],
+      "rationale": "The fixed readings scope the conclusion (R5 confounding by kind, R6 weak comparator) and are named in advance.",
+      "expected": "per-kind heatmap filled; scope statements by the fixed rules",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s2-a5",
+      "stage": 2,
+      "kind": "improve",
+      "title": "E8 C2：Δτ(L3−L2)",
+      "refs": [
+        "E8",
+        "H2"
+      ],
+      "rationale": "Same ladders; the claim-level layer against embeddings.",
+      "expected": "no direction assumed",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s2-a6",
+      "stage": 2,
+      "kind": "improve",
+      "title": "E9 真實錯誤：遮蔽方向線索、去掉 D0 與方向項目後的 ΔC(CL−L2)；C1 判決",
+      "refs": [
+        "E9",
+        "H1"
+      ],
+      "rationale": "Condition 3 of C1 removes the main rival R1 (the injected kinds decide the result).",
+      "expected": "Delta_C interval likely contains 0 at ~60 reviews (power marginal); verdict by the rule",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s2-s1",
+      "stage": 2,
+      "kind": "debug",
+      "title": "預留：除錯",
+      "refs": [],
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s2-s2",
+      "stage": 2,
+      "kind": "debug",
+      "title": "預留：除錯",
+      "refs": [],
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s3-a1",
+      "stage": 3,
+      "kind": "improve",
+      "title": "E4 整併：十個生成器的批次輸出、失敗種類與完成清單",
+      "refs": [
+        "E4"
+      ],
+      "rationale": "Act 1's data: every later block reads these manifests.",
+      "expected": "Claude and Qwen >= 3B complete most fusion runs; 0.5B / 1.5B fail mostly on schema",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s3-a2",
+      "stage": 3,
+      "kind": "improve",
+      "title": "E18 真值基準：完成率、失敗種類、精確比對品質（C9）",
+      "refs": [
+        "E18"
+      ],
+      "rationale": "Generators against ground truth with no scoring layer.",
+      "expected": "per-generator fusion accuracy half-width about 0.12",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s3-a3",
+      "stage": 3,
+      "kind": "improve",
+      "title": "E10 搜尋端 C5：各層 AUC 與 ΔAUC(L4−L2)",
+      "refs": [
+        "E10",
+        "H5"
+      ],
+      "rationale": "The search test of the structured layer.",
+      "expected": "no direction assumed; abstract-level AUC about 0.75 by construction",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s3-a4",
+      "stage": 3,
+      "kind": "improve",
+      "title": "E7 固定讀法：加入 Claude 執行 ideate 的 held-out 融合報告（不改判 C1）",
+      "refs": [
+        "E7",
+        "E4"
+      ],
+      "rationale": "The idea lets ideate's reports enter the ladders 'where its fusion runs completed'; under the staged order they exist only now.",
+      "expected": "Delta_tau close to the stage-2 value; reported beside it",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s3-s1",
+      "stage": 3,
+      "kind": "debug",
+      "title": "預留：除錯",
+      "refs": [],
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s3-s2",
+      "stage": 3,
+      "kind": "debug",
+      "title": "預留：除錯",
+      "refs": [],
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-a1",
+      "stage": 4,
+      "kind": "improve",
+      "title": "E11 同一題項上的 H 與 M（C4）：融合、搜尋；規劃僅 M",
+      "refs": [
+        "E11"
+      ],
+      "rationale": "Whether damage discrimination orders layers as the human reference does.",
+      "expected": "fusion cells half-width about 0.07, search about 0.04",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-a2",
+      "stage": 4,
+      "kind": "improve",
+      "title": "E11 補：系統層級評審排序對真值排序（FS1）",
+      "refs": [
+        "E11",
+        "E18"
+      ],
+      "rationale": "The judge's ordering of the ten generators against exact-match order.",
+      "expected": "Kendall tau over n = 10, descriptive",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-a3",
+      "stage": 4,
+      "kind": "improve",
+      "title": "E12 搜尋與規劃階梯、管線關卡在受損副本上的旗標率（C6）",
+      "refs": [
+        "E12"
+      ],
+      "rationale": "Ladders where no gold exists, and the pipeline's own checks on damaged copies.",
+      "expected": "half-widths about 0.06",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-a4",
+      "stage": 4,
+      "kind": "improve",
+      "title": "E19 潤飾產製與操弄檢核（意義保留、流暢度提升、剔除率）",
+      "refs": [
+        "E19"
+      ],
+      "rationale": "Without passing manipulation checks the FI cannot be read.",
+      "expected": "drop rates < 15 % per cell; difference between correct and wrong cells < 10 points",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-a5",
+      "stage": 4,
+      "kind": "improve",
+      "title": "E19 各層計分與格均值（彙整與分寫者）",
+      "refs": [
+        "E19"
+      ],
+      "rationale": "Cell means feed the interaction plot.",
+      "expected": "the wrong line below the correct line for every layer except possibly L1",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-a6",
+      "stage": 4,
+      "kind": "improve",
+      "title": "E19 FI、最難配對 AUC、混合模型與固定讀法",
+      "refs": [
+        "E19"
+      ],
+      "rationale": "The C10 estimate.",
+      "expected": "FI 90 % half-width about 0.2 where the penalty is clear of 0",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-s1",
+      "stage": 4,
+      "kind": "debug",
+      "title": "預留：除錯",
+      "refs": [],
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-s2",
+      "stage": 4,
+      "kind": "debug",
+      "title": "預留：除錯",
+      "refs": [],
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s5-a1",
+      "stage": 5,
+      "kind": "improve",
+      "title": "E20 事後：Astra / Argon 判清單（281 批）→ 每位判定者的 τ、位移、C、逐條讀法、三張表",
+      "refs": [
+        "E20"
+      ],
+      "rationale": "The storyline's layer x judge grid: the checklist rows for the two judges added after the claim was scored.",
+      "expected": "both judges parse >= 0.95 of texts; their tau, shifts and C land beside Opus's; nothing decides C1",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s5-a2",
+      "stage": 5,
+      "kind": "improve",
+      "title": "E20 事後：L5 整體評分（Opus / Astra / Argon，162 批）→ τ、位移、C",
+      "refs": [
+        "E20"
+      ],
+      "rationale": "The holistic-judge row of the grid; the frozen rule says a holistic score that meets the ladder condition with a larger gain changes the wording, not the verdict.",
+      "expected": "L5 tau between L2's and the checklist's or above; per-text shifts of the same order as the checklist's",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s5-a3",
+      "stage": 5,
+      "kind": "improve",
+      "title": "E20 事後 + E8 規則：L3 拆句（Opus）+ MNLI 雙向 → τ(L3)、Δτ(L3−L2) 依 C2 凍結規則、位移、C",
+      "refs": [
+        "E20",
+        "E8",
+        "H2"
+      ],
+      "rationale": "The entailment row; E8's registered contrast is computed on it and reported under its frozen rule, marked post hoc.",
+      "expected": "Delta_tau(L3 - L2) positive; whether its lower bound reaches 0.10 is open (dev: L5 0.81 vs checklist 0.64, L3 unknown)",
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "s5-s1",
+      "stage": 5,
+      "kind": "debug",
+      "title": "預留：除錯",
+      "refs": [],
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s6-b4",
+      "stage": 6,
+      "kind": "ablation",
+      "title": "E14 [RG8] 各分割的題項日期；各模型訓練截止後題項上的主要對比",
+      "refs": [
+        "E14",
+        "E7",
+        "E9"
+      ],
+      "rationale": "Readiness gap RG8 (venue criteria): item dates and post-cutoff contrasts.",
+      "expected": "few or no items after the newest model's cutoff; 'none exist' stated where fewer than 5",
+      "match": [
+        "cutoff",
+        "date",
+        "RG8"
+      ],
+      "journal_id": "0f1227f4",
+      "record": {
+        "journal_id": "0f1227f4",
+        "journal_kind": "ablation · rg8_item_dates",
+        "metric": "post_cutoff_items↓ metasyn_heldout 0",
+        "exec_time": 0.51,
+        "created": "2026-11-01_19-26-57",
+        "analysis": "[RG8] Dev: 15 reviews, 7 with a reported search end, 2016-03-20 to 2024-01-12. Held-out: 71 reviews, 47 with a search end, 2011-08-31 to 2025-06-25 (2 in 2025). Every review was published before MetaSyn's release (June 2026), the month of the checklist judge's stated cutoff: no held-out review is certainly later than the judge's cutoff, so E7 / E9 on post-cutoff items: none exist, and every review may be in the judge's training data. The report writers' cutoffs (gpt-5.4, DeepSeek-V4-Pro, GLM-5.1) are not stated in the run's registry. The memorisation probe was not run (keys, budget).",
+        "plan": "[RG8] E14 reduced: item dates per split (search end dates; MetaSyn's release bounds publication) against each model's stated training cutoff; E7 / E9 on post-cutoff items where at least 5 exist, else 'none exist'. The probe is not run.\n",
+        "figures": [
+          {
+            "src": "logs/0-run/experiment_results/experiment_0f1227f4_proc_0/rg8_item_dates.png",
+            "name": "rg8_item_dates.png",
+            "sha": "3fce29d29dcd"
+          }
+        ]
+      },
+      "metric": "post_cutoff_items↓ metasyn_heldout 0",
+      "status": "good"
+    },
+    {
+      "id": "s6-s1",
+      "stage": 6,
+      "kind": "debug",
+      "title": "預留：除錯",
+      "refs": [],
+      "status": "skipped",
+      "note": "The stage has closed; this planned position was not used."
+    },
+    {
+      "id": "r-release",
+      "stage": 7,
+      "kind": "release",
+      "title": "E17 釋出：程式、層實作、提示、編輯紀錄、凍結名單與雜湊、所有分數、模型登錄、成本報告",
+      "refs": [
+        "E17"
+      ],
+      "rationale": "The idea's release; edited MetaSyn texts follow upstream terms (RG4)."
+    },
+    {
+      "id": "s2-root",
+      "stage": 2,
+      "kind": "root",
+      "title": "Stage 2 root (previous stage's best)",
+      "refs": [],
+      "imp": 0.7,
+      "body": "",
+      "journal_id": "8acee19c",
+      "record": {
+        "journal_id": "8acee19c",
+        "journal_kind": "seed-root · best node of 1_instruments_dev",
+        "metric": "delta_tau_CL_minus_L2↑ metasyn_dev 0.1691",
+        "exec_time": 550.07,
+        "created": "2026-11-01_19-23-23",
+        "analysis": "Ran in about 3.5 min, no exception. Gate N1 + N2 PASS on every check: CL self-check 0.997, two-run item agreement 0.965, decomposition parse 1.00, NLI 51.9 pairs/s re-measured here, edits 1.00, Claude same-span rewordings 0.958, oracle index 0.359, tokens per text 1.05x the estimate, template renders every annotated field and keeps the label Effect_Direction out of the reference text. The implementation cross-check holds: SPECTER2 token F1 through sentence-transformers equals the frozen code (max |diff| 0), and the frozen L2 equals EV1's values, so dev Delta_tau(CL - L2) reproduces at 0.169 [0.143, 0.199]; against the BGE comparator read beside 0.159 [0.128, 0.189]. L1 tau_x 0.007. L4 besid…",
+        "plan": "## Plan (s1-d2, route two: library cross-check, template check corrected)\n\nSame checkpoint assembly as s1-d1 (which reproduced every registered number: L2 identical to EV1's, Delta_tau 0.169,\nNLI 55 pairs/s), with two changes:\n\n1. Route two as the stage's implementation cross-check: SPECTER2 greedy token F1 recomputed through sentence-transformers\n   (token embeddings, the same 300-word chunks and 512-token cap) beside the frozen code - max |difference| printed; BGE-\n   large sentence cosine (the comparator read beside, prereg) computed with the frozen l2_bge and Delta_tau(CL - BGE)\n   reported. The frozen implementation still decides; route two only checks it.\n2. The template check fixed: s1-d1 expected the label Effect_Direction inside the reference text, but the frozen builder\n   keeps it out on purpose (it is E9's label and D0's value). Now: every annotated field except the label must appear,\n   and the label must be absent (a leak would make E9 circular).\n\nThe gate numbers are printed; the model registry is rewritten; E4 stays with s1-i2.",
+        "figures": [
+          {
+            "src": "logs/0-run/experiment_results/experiment_8acee19c_proc_0/dev_checkpoints.png",
+            "name": "dev_checkpoints.png",
+            "sha": "5b1be66f14f7",
+            "analysis": "Every checkpoint bar reaches its threshold tick; oracle index 0.36 against 0.19; title carries NLI 52 pairs/s and tokens 1.05x - matches the printed gate."
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8acee19c_proc_0/dev_cl_by_level.png",
+            "name": "dev_cl_by_level.png",
+            "sha": "068d37bb4e15",
+            "analysis": "Mean CL_net falls monotonically with damage (0.443, 0.426, 0.408, 0.351), the steepest step at the third edit; matches EV1."
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8acee19c_proc_0/dev_tau_x_per_review.png",
+            "name": "dev_tau_x_per_review.png",
+            "sha": "449cf27adccf",
+            "analysis": "Per-review tau_x on the dev real-mix ladder: the checklist is positive in all 14 reviews (0.09 to 0.27), L2, BGE and ROUGE-L scatter around 0 (-0.08 to 0.12); consistent with the printed means (CL 0.164, L2 -0.005, L1 0.007)."
+          }
+        ]
+      },
+      "metric": "delta_tau_CL_minus_L2↑ metasyn_dev 0.1691",
+      "status": "good",
+      "note": "Copy of the previous stage's best node (8acee19c); this stage grows from here."
+    },
+    {
+      "id": "s3-root",
+      "stage": 3,
+      "kind": "root",
+      "title": "Stage 3 root (previous stage's best)",
+      "refs": [],
+      "imp": 0.7,
+      "body": "",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s4-root",
+      "stage": 4,
+      "kind": "root",
+      "title": "Stage 4 root (previous stage's best)",
+      "refs": [],
+      "imp": 0.7,
+      "body": "",
+      "status": "skipped",
+      "note": "This stage was closed during re-planning (gated-off)."
+    },
+    {
+      "id": "s5-root",
+      "stage": 5,
+      "kind": "root",
+      "title": "Stage 5 root (previous stage's best)",
+      "refs": [],
+      "imp": 0.7,
+      "body": "",
+      "status": "good",
+      "note": "This stage was closed during re-planning (gated-off).",
+      "journal_id": "8905a9d9",
+      "record": {
+        "journal_id": "8905a9d9",
+        "journal_kind": "seed-root · best node of 2_c1_c2_fusion_heldout",
+        "metric": "delta_tau_CL_minus_L2↑ metasyn_heldout 0.1516",
+        "exec_time": 0.68,
+        "created": "2026-11-09_05-55-15",
+        "analysis": "The registered C1 scorer (EV3) re-run on the 5,499 cached Opus judgements: complete coverage, 0 problems, reference self-check 0.993, two-run item agreement 0.971. E5 oracle tau_x 0.389 [0.355, 0.423] passes the gate (>= 0.10). E7 Delta_tau(CL - L2) 0.152 [0.131, 0.173] met (lower bound >= 0.10). E6 D_rw -0.0002 [-0.0034, 0.0031] and D_re -0.0004 [-0.0038, 0.0031] met (within +-0.02). E9 Delta_C 0.029 [-0.062, 0.115] on 46 reviews, 638 pairs: undecided (lower bound not > 0, upper bound not <= 0). C1 = undecided by the three-condition rule -> branch B3. Beside: vs BGE 0.164; arbitrable 0.189, other 0.051 (upper 0.168: no scoping); per family GPT 0.164, DeepSeek 0.281, GLM 0.164; DeepSeek lad…",
+        "plan": "C1 path on the 71 held-out reviews (E5 -> E6 -> E7 -> E9): re-run the registered scorer code/heldout_score.py (EV3) on the\n5,499 cached Opus checklist judgements, the L1 / L2 / BGE scores and the edit classes; store the oracle, invariance,\nladder and real-error blocks, the C1 verdict by the frozen three-condition rule and the readings beside; plot the\nper-review tau_x, the four conditions against their thresholds and E9 per review.\n",
+        "figures": [
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_c1_conditions.png",
+            "name": "heldout_c1_conditions.png",
+            "sha": "b7b2516cf9d3"
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_e9_per_review.png",
+            "name": "heldout_e9_per_review.png",
+            "sha": "0efc0d50b928"
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_tau_x_per_review.png",
+            "name": "heldout_tau_x_per_review.png",
+            "sha": "b91994dae721"
+          }
+        ]
+      },
+      "metric": "delta_tau_CL_minus_L2↑ metasyn_heldout 0.1516"
+    },
+    {
+      "id": "s6-root",
+      "stage": 6,
+      "kind": "root",
+      "title": "Stage 6 root (previous stage's best)",
+      "refs": [],
+      "imp": 0.7,
+      "body": "",
+      "journal_id": "8905a9d9",
+      "record": {
+        "journal_id": "8905a9d9",
+        "journal_kind": "seed-root · best node of 2_c1_c2_fusion_heldout",
+        "metric": "delta_tau_CL_minus_L2↑ metasyn_heldout 0.1516",
+        "exec_time": 0.68,
+        "created": "2026-11-01_19-26-31",
+        "analysis": "The registered C1 scorer (EV3) re-run on the 5,499 cached Opus judgements: complete coverage, 0 problems, reference self-check 0.993, two-run item agreement 0.971. E5 oracle tau_x 0.389 [0.355, 0.423] passes the gate (>= 0.10). E7 Delta_tau(CL - L2) 0.152 [0.131, 0.173] met (lower bound >= 0.10). E6 D_rw -0.0002 [-0.0034, 0.0031] and D_re -0.0004 [-0.0038, 0.0031] met (within +-0.02). E9 Delta_C 0.029 [-0.062, 0.115] on 46 reviews, 638 pairs: undecided (lower bound not > 0, upper bound not <= 0). C1 = undecided by the three-condition rule -> branch B3. Beside: vs BGE 0.164; arbitrable 0.189, other 0.051 (upper 0.168: no scoping); per family GPT 0.164, DeepSeek 0.281, GLM 0.164; DeepSeek lad…",
+        "plan": "C1 path on the 71 held-out reviews (E5 -> E6 -> E7 -> E9): re-run the registered scorer code/heldout_score.py (EV3) on the\n5,499 cached Opus checklist judgements, the L1 / L2 / BGE scores and the edit classes; store the oracle, invariance,\nladder and real-error blocks, the C1 verdict by the frozen three-condition rule and the readings beside; plot the\nper-review tau_x, the four conditions against their thresholds and E9 per review.\n",
+        "figures": [
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_c1_conditions.png",
+            "name": "heldout_c1_conditions.png",
+            "sha": "b7b2516cf9d3"
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_e9_per_review.png",
+            "name": "heldout_e9_per_review.png",
+            "sha": "0efc0d50b928"
+          },
+          {
+            "src": "logs/0-run/experiment_results/experiment_8905a9d9_proc_0/heldout_tau_x_per_review.png",
+            "name": "heldout_tau_x_per_review.png",
+            "sha": "b91994dae721"
+          }
+        ]
+      },
+      "metric": "delta_tau_CL_minus_L2↑ metasyn_heldout 0.1516",
+      "status": "good",
+      "note": "Copy of the previous stage's best node (8905a9d9); this stage grows from here."
+    },
+    {
+      "id": "j5-a9572d9a",
+      "stage": 5,
+      "kind": "improve",
+      "source": "agent",
+      "title": "e20_opus_l5_l3_package",
+      "refs": [],
+      "imp": 0.55,
+      "body": "",
+      "rationale": "One packaging node instead of the two planned improve positions s5-a2 / s5-a3: both layers were run off-tree by Claude Code subagents (the API route of code/api_judge.py is blocked by billing), their readings already exist as registered-format result files, and the paper slots need one record with every row that was run and every row that was not. s5-a1 (the two API judges on the checklist) is recorded as not run (billing).\n",
+      "journal_id": "a9572d9a",
+      "record": {
+        "journal_id": "a9572d9a",
+        "journal_kind": "improve · e20_opus_l5_l3_package",
+        "metric": "delta_tau_CL_minus_L2↑ metasyn_heldout 0.1516",
+        "exec_time": 0.29,
+        "created": "2026-11-09_05-56-24",
+        "analysis": "[E20 post hoc, Opus] L5 holistic judge on 5,499 held-out texts: tau_x 0.318 [0.279, 0.356], delta_tau vs L2 0.298 [0.260, 0.336] (larger than the checklist's 0.152: M5.10's registered wording exception is triggered), D_rw -0.0006 and D_re -0.0051 inside +/-0.02, C on the real-error pairs 0.630 [0.567, 0.690] with delta_C vs L2 +0.146 [+0.059, +0.232]. L3 claim entailment (Opus decomposition + DeBERTa MNLI) on 5,492 texts (7 refused by a safeguard): tau_x 0.082, delta_tau vs L2 0.062 [0.045, 0.080] (upper bound below 0.10: E8's registered C2 rule reads refuted, post hoc), D_rw +0.002 / D_re +0.0001, C 0.467 [0.400, 0.535]. The three held-out tables now carry the L3 and L5 rows (EV7-EV9). GPT…",
+        "plan": "[E20, post hoc; planned positions s5-a2 (L5) and s5-a3 (L3) answered together; s5-a1 (Astra / Argon checklist) not run: billing] Package the two post hoc text-reading layers judged by Opus on the held-out texts into experiment_data.npy for the paper slots F2–F4 / T1–T3 / TS10: L5 holistic judge (prompt l5_judge_v1, 162 Claude Code subagent batches, 5,499 texts) and L3 claim decomposition (l3_decompose_v1, 5,492 texts; 7 refused by a safeguard) + DeBERTa-v3 MNLI both ways — their E7 / E6 / E9 readings (code/heldout_l35_score.py read), E8's registered C2 rule on L3 marked post hoc, and the three held-out tables (levels, invariance, agreement; EV7–EV9) with the rows that were run; the unrun rows (GPT-6 Astra, Gemini 4 Argon and the other roster judges) are listed for TS10. Nothing is re-judged here; the registered C1 verdict and its metric are carried forward unchanged.\n",
+        "figures": [
+          {
+            "src": "logs/0-run/experiment_results/experiment_a9572d9a_proc_0/s5_layers_opus.png",
+            "name": "s5_layers_opus.png",
+            "sha": "281dfbe15c26"
+          }
+        ]
+      },
+      "metric": "delta_tau_CL_minus_L2↑ metasyn_heldout 0.1516",
+      "status": "good",
+      "best": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "p-prereg",
+      "to": "s1-d1",
+      "type": "flow"
+    },
+    {
+      "from": "p-prereg",
+      "to": "s1-d2",
+      "type": "flow"
+    },
+    {
+      "from": "p-prereg",
+      "to": "s1-d3",
+      "type": "flow"
+    },
+    {
+      "from": "g-devgate",
+      "to": "p-prereg",
+      "type": "gate"
+    },
+    {
+      "from": "g-metasyn",
+      "to": "p-prereg",
+      "type": "gate"
+    },
+    {
+      "from": "g-clef",
+      "to": "p-prereg",
+      "type": "gate"
+    },
+    {
+      "from": "g-inputs",
+      "to": "p-prereg",
+      "type": "gate"
+    },
+    {
+      "from": "g-env",
+      "to": "p-prereg",
+      "type": "gate"
+    },
+    {
+      "from": "g-keys",
+      "to": "p-prereg",
+      "type": "gate"
+    },
+    {
+      "from": "best:1",
+      "to": "s2-root",
+      "type": "trunk"
+    },
+    {
+      "from": "best:2",
+      "to": "s5-root",
+      "type": "trunk"
+    },
+    {
+      "from": "best:5",
+      "to": "s6-root",
+      "type": "trunk"
+    },
+    {
+      "from": "best:5",
+      "to": "r-release",
+      "type": "trunk"
+    },
+    {
+      "from": "s2-root",
+      "to": "s2-a3",
+      "type": "tree"
+    },
+    {
+      "from": "s5-root",
+      "to": "j5-a9572d9a",
+      "type": "tree"
+    },
+    {
+      "from": "s6-root",
+      "to": "s6-b4",
+      "type": "tree"
+    }
+  ],
+  "run_config_suggestion": [
+    {
+      "param": "stage1_max_iters",
+      "value": "10",
+      "why": "implement · E1, E2, E3"
+    },
+    {
+      "param": "stage2_max_iters",
+      "value": "9",
+      "why": "extend · E5, E6, E7, E8, E9"
+    },
+    {
+      "param": "stage3_max_iters",
+      "value": "7",
+      "why": "extend · E4, E18, E10"
+    },
+    {
+      "param": "stage4_max_iters",
+      "value": "9",
+      "why": "extend · E11, E12, E19"
+    },
+    {
+      "param": "stage5_max_iters",
+      "value": "6",
+      "why": "extend · E20, E13, E21"
+    },
+    {
+      "param": "stage6_max_iters",
+      "value": "8",
+      "why": "ablate · E14, E15, E16"
+    }
+  ],
+  "revisions": [
+    {
+      "at": "2026-10-31_12-36-01",
+      "after_stage": 0,
+      "reason": "Delegated by the person (2026-10-31, 'all decisions to you'): the E4 dev-pilot timing table moves from stage 1 to the start of stage 3, where E4 runs. It needs a generator adapter (how a non-Claude model runs ideate), ~46 GB of Qwen weights and ~20M Claude tokens, and it only decides stage 3's local-or-hosted rule; stage 2 (the C1 / C2 test) does not depend on it. Stage 1 closes on its passed instrument gate.",
+      "changes": [
+        "1_instruments_dev: goals, completion",
+        "3_act1_generators_c5: completion",
+        "node s1-i2: title"
+      ]
+    },
+    {
+      "at": "2026-11-01_19-26-31",
+      "after_stage": 2,
+      "reason": "After stage 2 (C1 undecided, branch B3): stages 3-5 gated off (budget ~250M Claude tokens; GPT / Gemini / hosted-Qwen keys not confirmed), E15 / E16 dropped, H5 dropped (C5 untested); stage 6 reduced to E14's [RG8] item-date analysis (deterministic). Every not-run item is reported as not run; costs to run them are in the final estimate.",
+      "changes": [
+        "3_act1_generators_c5: status",
+        "4_gold_ladders_fluency: status",
+        "5_scorers_and_practice: status",
+        "6_credibility_and_survey_arm: refs, goals, max",
+        "E4 placement {'stage': '3_act1_generators_c5'} -> {'dropped': 'stage 3 gated off: not run (budget, keys)'}",
+        "E10 placement {'stage': '3_act1_generators_c5'} -> {'dropped': 'stage 3 gated off: not run (budget, keys)'}",
+        "E11 placement {'stage': '4_gold_ladders_fluency'} -> {'dropped': 'stage 4 gated off: not run (budget)'}",
+        "E12 placement {'stage': '4_gold_ladders_fluency'} -> {'dropped': 'stage 4 gated off: not run (budget)'}",
+        "E13 placement {'stage': '5_scorers_and_practice'} -> {'dropped': 'stage 5 gated off: not run (keys)'}",
+        "E15 placement {'stage': '6_credibility_and_survey_arm'} -> {'dropped': 'not run (budget): E15 ~10M, E16 ~20M Claude tokens; stage 6 reduced to RG8'}",
+        "E16 placement {'stage': '6_credibility_and_survey_arm'} -> {'dropped': 'not run (budget): E15 ~10M, E16 ~20M Claude tokens; stage 6 reduced to RG8'}",
+        "E18 placement {'stage': '3_act1_generators_c5'} -> {'dropped': 'stage 3 gated off: not run (budget, keys)'}",
+        "E19 placement {'stage': '4_gold_ladders_fluency'} -> {'dropped': 'stage 4 gated off: not run (budget)'}",
+        "E20 placement {'stage': '5_scorers_and_practice'} -> {'dropped': 'stage 5 gated off: not run (keys)'}",
+        "E21 placement {'stage': '5_scorers_and_practice'} -> {'dropped': 'stage 5 gated off: not run (keys)'}",
+        "H5 dropped: stage 3 gated off (budget, keys): C5 not tested",
+        "node s6-b4: refs",
+        "nodes removed: s6-b1, s6-b2, s6-b3, s6-b5, s6-b6"
+      ]
+    },
+    {
+      "at": "2026-11-08_01-00-36",
+      "after_stage": 6,
+      "reason": "2026-11-08: stage 5 (gated off for keys) re-purposed for the post hoc judge and layer runs decided on 2026-11-07 (storyline M6.post): E20 runs GPT-6 Astra and Gemini 4 Argon on the frozen checklist batches, L5 by three judges, L3 by Opus + MNLI with E8's registered contrast read under its rule; E13 and E21 dropped (budget); RG16 covered by E20. Nothing decides C1.",
+      "changes": [
+        "readiness imported: RG16",
+        "5_scorers_and_practice: refs, goals, status, gate_check, completion",
+        "E13 placement {'dropped': 'stage 5 gated off: not run (keys)'} -> {'dropped': 'stage 5 re-purposed on 2026-11-08 for the post hoc judge and layer runs; the self-preference matrix (E13) and the practical-choice frontier (E21) are not run (budget); listed in TS10'}",
+        "E20 placement {'dropped': 'stage 5 gated off: not run (keys)'} -> {'stage': '5_scorers_and_practice'}",
+        "E21 placement {'dropped': 'stage 5 gated off: not run (keys)'} -> {'dropped': 'stage 5 re-purposed on 2026-11-08 for the post hoc judge and layer runs; the self-preference matrix (E13) and the practical-choice frontier (E21) are not run (budget); listed in TS10'}",
+        "node s5-a1: title, rationale, expected",
+        "node s5-a2: title, rationale, expected, refs",
+        "node s5-a3: title, rationale, expected, refs"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-10-31_11-05-26",
+      "event": "apply",
+      "scaffolded": [
+        "s2-root",
+        "s3-root",
+        "s4-root",
+        "s5-root",
+        "s6-root"
+      ]
+    },
+    {
+      "at": "2026-10-31_11-08-35",
+      "event": "note",
+      "node": "g-inputs",
+      "journal_id": null,
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_11-08-35",
+      "event": "note",
+      "node": "g-metasyn",
+      "journal_id": null,
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_11-28-01",
+      "event": "note",
+      "node": "g-devgate",
+      "journal_id": null,
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_11-45-54",
+      "event": "lock",
+      "node": "p-prereg",
+      "sha1": "1ab246e57a01"
+    },
+    {
+      "at": "2026-10-31_11-48-15",
+      "event": "note",
+      "node": "g-clef",
+      "journal_id": null,
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_11-48-15",
+      "event": "note",
+      "node": "g-env",
+      "journal_id": null,
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_12-10-31",
+      "event": "stage-open",
+      "stage": "1_instruments_dev"
+    },
+    {
+      "at": "2026-10-31_12-16-34",
+      "event": "node-status",
+      "stage": "1_instruments_dev",
+      "node": "s1-d1",
+      "journal_id": "8952b495",
+      "status": "buggy"
+    },
+    {
+      "at": "2026-10-31_12-16-34",
+      "event": "note",
+      "node": "s1-d1",
+      "journal_id": "8952b495",
+      "status": "buggy"
+    },
+    {
+      "at": "2026-10-31_12-27-11",
+      "event": "node-status",
+      "stage": "1_instruments_dev",
+      "node": "s1-d2",
+      "journal_id": "8acee19c",
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_12-27-12",
+      "event": "note",
+      "node": "s1-d2",
+      "journal_id": "8acee19c",
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_12-27-12",
+      "event": "note",
+      "node": "s1-d2",
+      "journal_id": "8acee19c",
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_12-27-12",
+      "event": "note",
+      "node": "s1-d2",
+      "journal_id": "8acee19c",
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_12-27-12",
+      "event": "note",
+      "node": "s1-d2",
+      "journal_id": "8acee19c",
+      "status": "good"
+    },
+    {
+      "at": "2026-10-31_12-36-01",
+      "event": "revise",
+      "changes": 3
+    },
+    {
+      "at": "2026-10-31_12-36-24",
+      "event": "stage-close",
+      "stage": "1_instruments_dev",
+      "gate": "pass",
+      "skipped": [
+        "s1-d3",
+        "s1-i1",
+        "s1-i3",
+        "s1-s1",
+        "s1-s2",
+        "s1-s3"
+      ]
+    },
+    {
+      "at": "2026-11-01_19-23-23",
+      "event": "stage-open",
+      "stage": "2_c1_c2_fusion_heldout"
+    },
+    {
+      "at": "2026-11-01_19-24-24",
+      "event": "node-status",
+      "stage": "2_c1_c2_fusion_heldout",
+      "node": "s2-a3",
+      "journal_id": "8905a9d9",
+      "status": "good"
+    },
+    {
+      "at": "2026-11-01_19-24-24",
+      "event": "node-status",
+      "stage": "2_c1_c2_fusion_heldout",
+      "node": "s2-root",
+      "journal_id": "8acee19c",
+      "status": "good"
+    },
+    {
+      "at": "2026-11-01_19-24-37",
+      "event": "stage-close",
+      "stage": "2_c1_c2_fusion_heldout",
+      "gate": "pass",
+      "skipped": [
+        "s2-a1",
+        "s2-a2",
+        "s2-a4",
+        "s2-a5",
+        "s2-a6",
+        "s2-s1",
+        "s2-s2"
+      ]
+    },
+    {
+      "at": "2026-11-01_19-26-31",
+      "event": "revise",
+      "changes": 18
+    },
+    {
+      "at": "2026-11-01_19-26-31",
+      "event": "stage-open",
+      "stage": "6_credibility_and_survey_arm"
+    },
+    {
+      "at": "2026-11-01_19-27-15",
+      "event": "node-status",
+      "stage": "6_credibility_and_survey_arm",
+      "node": "s6-b4",
+      "journal_id": "0f1227f4",
+      "status": "good"
+    },
+    {
+      "at": "2026-11-01_19-27-15",
+      "event": "node-status",
+      "stage": "6_credibility_and_survey_arm",
+      "node": "s6-root",
+      "journal_id": "8905a9d9",
+      "status": "good"
+    },
+    {
+      "at": "2026-11-01_19-27-30",
+      "event": "stage-close",
+      "stage": "6_credibility_and_survey_arm",
+      "gate": "fail",
+      "skipped": [
+        "s6-s1"
+      ],
+      "readiness": {
+        "RG8": "partial"
+      }
+    },
+    {
+      "at": "2026-11-01_19-27-44",
+      "event": "note",
+      "node": "g-keys",
+      "journal_id": null,
+      "status": "buggy"
+    },
+    {
+      "at": "2026-11-08_01-00-36",
+      "event": "revise",
+      "changes": 8
+    },
+    {
+      "at": "2026-11-09_05-54-53",
+      "event": "stage-open",
+      "stage": "5_scorers_and_practice"
+    },
+    {
+      "at": "2026-11-09_05-57-21",
+      "event": "node-status",
+      "stage": "5_scorers_and_practice",
+      "node": "s5-root",
+      "journal_id": "8905a9d9",
+      "status": "good"
+    },
+    {
+      "at": "2026-11-09_05-57-21",
+      "event": "node-added",
+      "stage": "5_scorers_and_practice",
+      "node": "j5-a9572d9a",
+      "journal_id": "a9572d9a"
+    },
+    {
+      "at": "2026-11-09_05-57-21",
+      "event": "node-status",
+      "stage": "5_scorers_and_practice",
+      "node": "j5-a9572d9a",
+      "journal_id": "a9572d9a",
+      "status": "good"
+    },
+    {
+      "at": "2026-11-09_05-57-53",
+      "event": "stage-close",
+      "stage": "5_scorers_and_practice",
+      "gate": null,
+      "skipped": [],
+      "readiness": {
+        "RG16": "partial"
+      }
+    }
+  ],
+  "created": "2026-10-31_11-03-25",
+  "updated": "2026-11-09_05-57-53"
+}

@@ -1,0 +1,18 @@
+{
+  "num_workers": 4,
+  "num_drafts": 3,
+  "debug_prob": 0.5,
+  "max_debug_depth": 3,
+  "stages": {
+    "stage1_max_iters": 20,
+    "stage2_max_iters": 12,
+    "stage3_max_iters": 12,
+    "stage4_max_iters": 18
+  },
+  "num_seeds": 3,
+  "exec_timeout": 3600,
+  "max_figures": 12,
+  "idea_name": "reference_checklist_perturbation_ladders",
+  "python": "/opt/anaconda3/envs/drug/bin/python",
+  "created": "2026-11-08_20-34-16"
+}

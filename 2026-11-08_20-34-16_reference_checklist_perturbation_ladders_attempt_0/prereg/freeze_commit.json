@@ -1,0 +1,9 @@
+{
+ "commit": "56c6bea4d2bbe7c9a9fb973798a2c5774b0df5ed",
+ "branch": "freeze/reference-checklist-perturbation-ladders",
+ "locked_file": "prereg/dev_freeze.json",
+ "locked_sha1": "1ab246e57a01",
+ "files_verified": 38,
+ "pushed": false,
+ "note": "committed locally by the agent under the person's delegation (2026-10-31, 'all decisions to you'); not pushed - an external timestamp needs the person's push to their own public remote (RG3)"
+}

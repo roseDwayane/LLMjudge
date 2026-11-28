@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# Allowlist .gitignore: EVERYTHING is ignored unless re-included below.
+# This repo is public. The run folders also hold API keys (.env), copyrighted
+# papers, dataset-derived text, model-call caches and unpublished drafts.
+# Re-include a path only after checking it is safe to publish.
+# ---------------------------------------------------------------------------
+*
+!*/
+
+# --- top level ---
+!/.gitignore
+!/README.md
+!/LICENSE
+!/research_agent_validation_v2.json
+
+# --- main run: reference checklist / perturbation ladders (attempt_0) ---
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/idea.md
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/idea.json
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/experiment_plan.json
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/run_config.json
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/*.py
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/code/*.py
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/prereg/*
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/heldout/*.json
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/heldout/posthoc/*.json
+# contains spans of generated-report text
+/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0/heldout/ladder_audit.json
+
+# --- fork of the main run (_WQ) ---
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0_WQ/idea.md
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0_WQ/idea.json
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0_WQ/experiment_plan.json
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0_WQ/run_config.json
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0_WQ/*.py
+!/2026-11-08_20-34-16_reference_checklist_perturbation_ladders_attempt_0_WQ/code/*.py
+
+# --- literature review: written summaries only (no PDFs / full texts / caches) ---
+!/research_agent_validation_v2_research/STATUS.md
+!/research_agent_validation_v2_research/step1_protocol.md
+!/research_agent_validation_v2_research/step2_search_summary.md
+!/research_agent_validation_v2_research/step3_screening_results.md
+!/research_agent_validation_v2_research/step6_sota_review.md
+!/research_agent_validation_v2_research/step7_gap_analysis.md
+!/research_agent_validation_v2_research/step4_references.bib
+
+# --- never, even if re-included above ---
+**/.env
+**/.env.*
+**/.DS_Store
+**/__pycache__/
+*.pyc
+*.bak*
